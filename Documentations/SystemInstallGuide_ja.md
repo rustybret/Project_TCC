@@ -49,7 +49,7 @@ Visual Scriptingを使用する場合の設定手順です。
 
 ## SceneLoaderの使用
 
-SceneLoaderを使用する前に、Addressableが初期化されている必要があります。  
+SceneLoaderの使用前に、Addressableが初期化されている必要があります。  
 **注意:** Addressableが初期化されていない場合、SceneLoaderにシーンを登録する事ができません。
 
 1. **Addressableの有効化**  

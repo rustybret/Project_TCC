@@ -31,9 +31,9 @@
 -  PlayerにMoveControlスクリプトを追加します。これは、プレイヤーの移動を制御するカスタムスクリプトです。
 -  ScriptMachineコンポーネントをPlayerに追加し、このコンポーネントでEdit Graphボタンを押して、ビジュアルスクリプティング環境を開きます。
 -  グラフビュー内で、プレイヤーの入力に応じて移動処理を行うためのノードを配置し設定します。具体的には、OnInputSystemEventVector2ノードを使用して入力イベントを捉え、それをMoveControlの移動ロジックに接続します。
-    -  OnInputSystemEventVector2ノードを追加。動作のタイミングはOnHold、InputActionはMoveを指定。
+    -  OnInputSystemEventVector2ノードを追加. 動作のタイミングはOnHold、InputActionはMoveを指定。
     -  MoveControlのMoveを追加し、OnInputSystemEventVector2のタイミングで動作するように接続。また入力結果も接続する。
-    -  OnInputSystemEventVector2ノードを追加。動作のタイミングはOnRelease、InputActionはMoveを指定。
+    -  OnInputSystemEventVector2ノードを追加. 動作のタイミングはOnRelease、InputActionはMoveを指定。
     -  同様に、MoveControlのMoveを追加し追加したノードに接続。
 
 >Tips : キャラクターの移動方向はスクリーンの方向を参考に変化します。
@@ -56,7 +56,7 @@ Move以外のControlを追加します。
 -  プレイヤーがジャンプできるようにするため、PlayerにJumpControlスクリプトを追加します。
 -  頭上の障害物の検出にはHeadContactCheckまたはReachHeightCheckスクリプトを使用します。
 -  グラフビュー内で、プレイヤーの入力に応じて移動処理を行うためのノードを配置し設定します。具体的には、OnInputSystemEventButtonノードを使用して入力イベントを捉え、それをJumpControlのロジックに接続します。
-    -  OnInputSystemEventButtonノードを追加。動作のタイミングはOnPressed、InputActionはFireを指定。
+    -  OnInputSystemEventButtonノードを追加. 動作のタイミングはOnPressed、InputActionはFireを指定。
     -  追加したノードにJumpControlのJumpを設定。
 
 >Tips : TCCはオールインワンの全てが揃う機能ではなく、組み合わせて挙動を実装します。
@@ -76,7 +76,7 @@ Move以外のControlを追加します。
 プレイヤーがTargetオブジェクトの近くにいる時だけ（Triggerに入った時のみ）向くようにする処理を追加します。
 
 -  グラフビュー内で、プレイヤーの入力に応じて移動処理を行うためのノードを配置し設定します。具体的には、OnTriggerEnter/OnTriggerExitのタイミングで、LookTargetControlのプライオリティを変更します。
-    -  OnTriggerEnterノードを追加。LookTargetControlのSetPriorityノードを追加しOnTriggerEnterノードと接続。SetPriorityの値は10とする。
-    -  OnTriggerExitノードを追加。LookTargetControlのSetPriorityノードを追加しOnTriggerEnterノードと接続。SetPriorityの値は0とする。
+    -  OnTriggerEnterノードを追加. LookTargetControlのSetPriorityノードを追加しOnTriggerEnterノードと接続. SetPriorityの値は10とする。
+    -  OnTriggerExitノードを追加. LookTargetControlのSetPriorityノードを追加しOnTriggerEnterノードと接続. SetPriorityの値は0とする。
 
 >Tips : プライオリティを切り替えてキャラクターの取るべき挙動を切り替えます。
