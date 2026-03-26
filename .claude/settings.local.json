@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"interface\\\\|public class\\\\|public struct\" /Users/brethoffman/Git/Project_TCC/Packages/com.utj.charactercontroller/Runtime/Components/Interfaces/*.cs)"
+    ]
+  }
+}
