@@ -1,6 +1,4 @@
-﻿Certainly! I will now provide the English translation of the analysis for the `ManualControl` code.
-
-# ManualControl
+﻿# ManualControl
 
 #### **Namespace**: Unity.TinyCharacterController.Control
 ---

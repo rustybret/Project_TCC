@@ -1,6 +1,4 @@
-﻿Certainly! Now, I'll provide the English translation of the analysis for the `LookTargetControl` code.
-
-# LookTargetControl
+﻿# LookTargetControl
 
 #### **Namespace**: Unity.TinyCharacterController.Control
 ---
