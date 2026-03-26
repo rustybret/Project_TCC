@@ -11,10 +11,10 @@
 |---|---|
 | repo overview | `../README.md` |
 | component index | `Componentlist_en.md`, `Componentlist_ja.md` |
-| installation | `SystemInstallGuide.md` |
-| first tutorial | `My_First_TCC.md` |
-| scene loading tutorial | `SceneLoader_Tutorial.md` |
-| custom control tutorial | `Create_your_own_ctrl.md` |
+| installation | `SystemInstallGuide_en.md`, `SystemInstallGuide_JP.md` |
+| first tutorial | `My_First_TCC_en.md`, `My_First_TCC_JP.md` |
+| scene loading tutorial | `SceneLoader_Tutorial_en.md`, `SceneLoader_Tutorial_JP.md` |
+| custom control tutorial | `Create_your_own_ctrl_en.md`, `Create_your_own_ctrl_JP.md` |
 
 ## LOCAL RULES
 - `Componentlist_en.md` and `Componentlist_ja.md` are the real entry indices for runtime component docs.
