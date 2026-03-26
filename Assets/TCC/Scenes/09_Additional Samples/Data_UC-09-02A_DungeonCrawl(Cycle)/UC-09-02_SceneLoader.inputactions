@@ -1,5 +1,6 @@
 {
-    "name": "UC-01_SceneLoader",
+    "version": 1,
+    "name": "UC-09-02_SceneLoader",
     "maps": [
         {
             "name": "Field_Standing",

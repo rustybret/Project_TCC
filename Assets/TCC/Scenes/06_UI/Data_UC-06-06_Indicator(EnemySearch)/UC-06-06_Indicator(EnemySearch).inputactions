@@ -1,5 +1,6 @@
 {
-    "name": "UC-01_SimpleText",
+    "version": 1,
+    "name": "UC-06-06_Indicator(EnemySearch)",
     "maps": [
         {
             "name": "Player",

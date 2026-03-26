@@ -1,5 +1,6 @@
 {
-    "name": "UC-03_Attack_and_Guard",
+    "version": 1,
+    "name": "UC-03-03_Attack_and_Guard",
     "maps": [
         {
             "name": "Player",

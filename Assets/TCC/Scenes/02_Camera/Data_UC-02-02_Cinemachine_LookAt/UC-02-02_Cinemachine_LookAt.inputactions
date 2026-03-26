@@ -1,5 +1,6 @@
 {
-    "name": "UC-02_Cinemachine_LookAt",
+    "version": 1,
+    "name": "UC-02-02_Cinemachine_LookAt",
     "maps": [
         {
             "name": "Player",

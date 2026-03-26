@@ -1,5 +1,6 @@
 {
-    "name": "UC-05-08_SequentialCollisionDetector",
+    "version": 1,
+    "name": "UC-09-03_MetroidVania",
     "maps": [
         {
             "name": "Player",

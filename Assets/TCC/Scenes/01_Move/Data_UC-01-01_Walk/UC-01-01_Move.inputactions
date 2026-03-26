@@ -1,5 +1,6 @@
 {
-    "name": "UC01-Move",
+    "version": 1,
+    "name": "UC-01-01_Move",
     "maps": [
         {
             "name": "Player",

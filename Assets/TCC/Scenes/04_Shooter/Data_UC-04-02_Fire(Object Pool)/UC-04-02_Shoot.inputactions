@@ -1,5 +1,6 @@
 {
-    "name": "UC-02_Shoot",
+    "version": 1,
+    "name": "UC-04-02_Shoot",
     "maps": [
         {
             "name": "Player",

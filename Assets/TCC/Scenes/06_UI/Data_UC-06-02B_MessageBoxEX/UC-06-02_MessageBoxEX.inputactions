@@ -1,5 +1,6 @@
 {
-    "name": "UC-02_MessageBox",
+    "version": 1,
+    "name": "UC-06-02_MessageBoxEX",
     "maps": [
         {
             "name": "Default",

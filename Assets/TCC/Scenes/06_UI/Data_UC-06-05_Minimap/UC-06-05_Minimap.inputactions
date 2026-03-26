@@ -1,5 +1,6 @@
 {
-    "name": "UC-04_Minimap",
+    "version": 1,
+    "name": "UC-06-05_Minimap",
     "maps": [
         {
             "name": "Player",

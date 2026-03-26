@@ -444,7 +444,7 @@ namespace Cinemachine
             {
                 case Heading.HeadingDefinition.Velocity:
 #if CINEMACHINE_PHYSICS
-                    velocity = m_TargetRigidBody.velocity;
+                    velocity = m_TargetRigidBody.linearVelocity;
                     break;
 #endif
                 case Heading.HeadingDefinition.PositionDelta:

@@ -1,5 +1,6 @@
 {
-    "name": "UC-03_TPS",
+    "version": 1,
+    "name": "UC-02-03_TPS",
     "maps": [
         {
             "name": "Player",

@@ -1,5 +1,6 @@
 {
-    "name": "UC-03_ScoringSystem",
+    "version": 1,
+    "name": "UC-05-03_ScoringSystem",
     "maps": [
         {
             "name": "Player",

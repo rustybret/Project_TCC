@@ -1,0 +1,88 @@
+Scene Validation Report — 2026-03-26 06:49:02
+Unity 6000.3.9f1
+Total: 81 | Passed: 81 | Failed: 0
+================================================================================
+
+ALL RESULTS:
+----------------------------------------
+  [PASS] UC-01-01_Walk — Assets/TCC/Scenes/01_Move/UC-01-01_Walk.unity
+  [PASS] UC-01-02_Walk_and_Run — Assets/TCC/Scenes/01_Move/UC-01-02_Walk_and_Run.unity
+  [PASS] UC-01-03_Move_and_Jump — Assets/TCC/Scenes/01_Move/UC-01-03_Move_and_Jump.unity
+  [PASS] UC-01-04_Move_and_DoubleJump — Assets/TCC/Scenes/01_Move/UC-01-04_Move_and_DoubleJump.unity
+  [PASS] UC-01-05_Move_Jump_Crouch — Assets/TCC/Scenes/01_Move/UC-01-05_Move_Jump_Crouch.unity
+  [PASS] UC-01-06_TwinStick_Control — Assets/TCC/Scenes/01_Move/UC-01-06_TwinStick_Control.unity
+  [PASS] UC-02-01A_Simple_LookAt — Assets/TCC/Scenes/02_Camera/UC-02-01A_Simple_LookAt.unity
+  [PASS] UC-02-01B_Simple_LookAt_and_Trace — Assets/TCC/Scenes/02_Camera/UC-02-01B_Simple_LookAt_and_Trace.unity
+  [PASS] UC-02-02_Cinemachine_LookAt — Assets/TCC/Scenes/02_Camera/UC-02-02_Cinemachine_LookAt.unity
+  [PASS] UC-02-03_Cinemachine_TPS_Control — Assets/TCC/Scenes/02_Camera/UC-02-03_Cinemachine_TPS_Control.unity
+  [PASS] UC-02-04_Cinemachine_2D_Control — Assets/TCC/Scenes/02_Camera/UC-02-04_Cinemachine_2D_Control.unity
+  [PASS] UC-03-01_Dash — Assets/TCC/Scenes/03_Action/UC-03-01_Dash.unity
+  [PASS] UC-03-02_Rolling(TPS) — Assets/TCC/Scenes/03_Action/UC-03-02_Rolling(TPS).unity
+  [PASS] UC-03-03_Attack_and_Guard — Assets/TCC/Scenes/03_Action/UC-03-03_Attack_and_Guard.unity
+  [PASS] UC-03-04_Damage_and_Dodge — Assets/TCC/Scenes/03_Action/UC-03-04_Damage_and_Dodge.unity
+  [PASS] UC-03-05_Down_and_Wakeup — Assets/TCC/Scenes/03_Action/UC-03-05_Down_and_Wakeup.unity
+  [PASS] UC-03-06_Sliding — Assets/TCC/Scenes/03_Action/UC-03-06_Sliding.unity
+  [PASS] UC-03-07_AerialKick — Assets/TCC/Scenes/03_Action/UC-03-07_AerialKick.unity
+  [PASS] UC-03-08_WallJump — Assets/TCC/Scenes/03_Action/UC-03-08_WallJump.unity
+  [PASS] UC-03-09_Elude_and_Climb — Assets/TCC/Scenes/03_Action/UC-03-09_Elude_and_Climb.unity
+  [PASS] UC-03-10_Ambrella(Gravity) — Assets/TCC/Scenes/03_Action/UC-03-10_Ambrella(Gravity).unity
+  [PASS] UC-04-01_RifleControl(IK Brain) — Assets/TCC/Scenes/04_Shooter/UC-04-01_RifleControl(IK Brain).unity
+  [PASS] UC-04-02_Fire(Object Pool) — Assets/TCC/Scenes/04_Shooter/UC-04-02_Fire(Object Pool).unity
+  [PASS] UC-04-03_Hit — Assets/TCC/Scenes/04_Shooter/UC-04-03_Hit.unity
+  [PASS] UC-04-04_WeaponChange_and_Reload — Assets/TCC/Scenes/04_Shooter/UC-04-04_WeaponChange_and_Reload.unity
+  [PASS] UC-05-01A_Platform(CharacterBrain) — Assets/TCC/Scenes/05_Mechanics/UC-05-01A_Platform(CharacterBrain).unity
+  [PASS] UC-05-01B_Platform(RigidBodyBrain) — Assets/TCC/Scenes/05_Mechanics/UC-05-01B_Platform(RigidBodyBrain).unity
+  [PASS] UC-05-02_CheckpointSystem(RigidBodyBrain) — Assets/TCC/Scenes/05_Mechanics/UC-05-02_CheckpointSystem(RigidBodyBrain).unity
+  [PASS] UC-05-03_ScoreSystem(RigidBodyBrain) — Assets/TCC/Scenes/05_Mechanics/UC-05-03_ScoreSystem(RigidBodyBrain).unity
+  [PASS] UC-05-04_FlagSystem(RigidBodyBrain) — Assets/TCC/Scenes/05_Mechanics/UC-05-04_FlagSystem(RigidBodyBrain).unity
+  [PASS] UC-05-05_MobSystem1(MovePositionControl) — Assets/TCC/Scenes/05_Mechanics/UC-05-05_MobSystem1(MovePositionControl).unity
+  [PASS] UC-05-06_MobSystem2(SightCheck) — Assets/TCC/Scenes/05_Mechanics/UC-05-06_MobSystem2(SightCheck).unity
+  [PASS] UC-05-07_MobSystem3(ManualControl) — Assets/TCC/Scenes/05_Mechanics/UC-05-07_MobSystem3(ManualControl).unity
+  [PASS] UC-05-08_SequentialCollisionDetector — Assets/TCC/Scenes/05_Mechanics/UC-05-08_SequentialCollisionDetector.unity
+  [PASS] UC-06-01_SimpleText — Assets/TCC/Scenes/06_UI/UC-06-01_SimpleText.unity
+  [PASS] UC-06-02A_MessageBox — Assets/TCC/Scenes/06_UI/UC-06-02A_MessageBox.unity
+  [PASS] UC-06-02B_MessageBoxEX — Assets/TCC/Scenes/06_UI/UC-06-02B_MessageBoxEX.unity
+  [PASS] UC-06-03_LifeBar — Assets/TCC/Scenes/06_UI/UC-06-03_LifeBar.unity
+  [PASS] UC-06-04_StaminaBar — Assets/TCC/Scenes/06_UI/UC-06-04_StaminaBar.unity
+  [PASS] UC-06-05_Minimap — Assets/TCC/Scenes/06_UI/UC-06-05_Minimap.unity
+  [PASS] UC-06-06_Indicator(EnemySearch) — Assets/TCC/Scenes/06_UI/UC-06-06_Indicator(EnemySearch).unity
+  [PASS] UC-06-07_Indicator(PopUp) — Assets/TCC/Scenes/06_UI/UC-06-07_Indicator(PopUp).unity
+  [PASS] UC-06-08_ShowInputKeys — Assets/TCC/Scenes/06_UI/UC-06-08_ShowInputKeys.unity
+  [PASS] UC-06-09_IndicatorPin(GameObjectPooling) — Assets/TCC/Scenes/06_UI/UC-06-09_IndicatorPin(GameObjectPooling).unity
+  [PASS] UC-06-10_LifeBar(ObjectPooling) — Assets/TCC/Scenes/06_UI/UC-06-10_LifeBar(ObjectPooling).unity
+  [PASS] 07-01_Field_01 — Assets/TCC/Scenes/07_Scene/Data_UC-07-01_SceneLoader_Introduction/Scenes/07-01_Field_01.unity
+  [PASS] 07-01_GameRoot 1 — Assets/TCC/Scenes/07_Scene/Data_UC-07-01_SceneLoader_Introduction/Scenes/07-01_GameRoot 1.unity
+  [PASS] 07-01_Town_01 — Assets/TCC/Scenes/07_Scene/Data_UC-07-01_SceneLoader_Introduction/Scenes/07-01_Town_01.unity
+  [PASS] Field — Assets/TCC/Scenes/07_Scene/Data_UC-07-02_SceneLoader_Function/Scenes/Field.unity
+  [PASS] Title — Assets/TCC/Scenes/07_Scene/Data_UC-07-02_SceneLoader_Function/Scenes/Title.unity
+  [PASS] UC-07-01_SceneLoader_Introduction — Assets/TCC/Scenes/07_Scene/UC-07-01_SceneLoader_Introduction.unity
+  [PASS] UC-07-02_SceneLoader_Function — Assets/TCC/Scenes/07_Scene/UC-07-02_SceneLoader_Function.unity
+  [PASS] Field_01 — Assets/TCC/Scenes/08_Cycle/Data_UC-08-02_Save_and_Load_Advanced/Scenes/Field_01.unity
+  [PASS] GameRoot — Assets/TCC/Scenes/08_Cycle/Data_UC-08-02_Save_and_Load_Advanced/Scenes/GameRoot.unity
+  [PASS] Option — Assets/TCC/Scenes/08_Cycle/Data_UC-08-02_Save_and_Load_Advanced/Scenes/Option.unity
+  [PASS] Title — Assets/TCC/Scenes/08_Cycle/Data_UC-08-02_Save_and_Load_Advanced/Scenes/Title.unity
+  [PASS] Town_01 — Assets/TCC/Scenes/08_Cycle/Data_UC-08-02_Save_and_Load_Advanced/Scenes/Town_01.unity
+  [PASS] Town_02 — Assets/TCC/Scenes/08_Cycle/Data_UC-08-02_Save_and_Load_Advanced/Scenes/Town_02.unity
+  [PASS] UC-08-01A_Save_and_Load_Basic — Assets/TCC/Scenes/08_Cycle/UC-08-01A_Save_and_Load_Basic.unity
+  [PASS] UC-08-01B_Save_and_Load_Function — Assets/TCC/Scenes/08_Cycle/UC-08-01B_Save_and_Load_Function.unity
+  [PASS] UC-08-02_Save_and_Load_Advanced — Assets/TCC/Scenes/08_Cycle/UC-08-02_Save_and_Load_Advanced.unity
+  [PASS] 1.1 GameRoot — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1 GameRoot.unity
+  [PASS] 1.1.1 Loader Level 1-1 — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.1 Loader Level 1-1.unity
+  [PASS] 1.1.1 Loader Level 1-2 — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.1 Loader Level 1-2.unity
+  [PASS] 1.1.1 Loader Level 1-3 — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.1 Loader Level 1-3.unity
+  [PASS] 1.1.1 Loader Level 1-4 — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.1 Loader Level 1-4.unity
+  [PASS] 1.1.1.1 Result — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.1.1 Result.unity
+  [PASS] 1.1.2 Loader Player — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.2 Loader Player.unity
+  [PASS] 1.1.3 Loader Menu — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.3 Loader Menu.unity
+  [PASS] 1.1.4 Loader Level_Room1 — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.1.4 Loader Level_Room1.unity
+  [PASS] 1.2 Loader_Ending — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.2 Loader_Ending.unity
+  [PASS] 1.2 Loader_Title — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.2 Loader_Title.unity
+  [PASS] 1.2.1 Loader Title Option — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/1.2.1 Loader Title Option.unity
+  [PASS] Itemlist — Assets/TCC/Scenes/09_Additional Samples/Data_UC-09-02A_DungeonCrawl(Cycle)/Scenes/Itemlist.unity
+  [PASS] UC-09-01_MaterialPropertyBlock — Assets/TCC/Scenes/09_Additional Samples/UC-09-01_MaterialPropertyBlock.unity
+  [PASS] UC-09-02A_DungeonCrawl(Cycle) — Assets/TCC/Scenes/09_Additional Samples/UC-09-02A_DungeonCrawl(Cycle).unity
+  [PASS] UC-09-02B_DungeonCrawl(Advanced) — Assets/TCC/Scenes/09_Additional Samples/UC-09-02B_DungeonCrawl(Advanced).unity
+  [PASS] UC-09-03_MetroidVania — Assets/TCC/Scenes/09_Additional Samples/UC-09-03_MetroidVania.unity
+  [PASS] UC-09-04_2D 3D — Assets/TCC/Scenes/09_Additional Samples/UC-09-04_2D 3D.unity
+  [PASS] UC-09-05_Drone — Assets/TCC/Scenes/09_Additional Samples/UC-09-05_Drone.unity
+  [PASS] UC-09-07_CubePuzzle — Assets/TCC/Scenes/09_Additional Samples/UC-09-07_CubePuzzle.unity
