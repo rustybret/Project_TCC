@@ -1,4 +1,4 @@
-﻿using System.Linq;
+using System.Linq;
 using UnityEditor;
 using UnityEngine;
 
@@ -6,10 +6,13 @@ namespace UTJ
 {
     public class SpringBoneWindow : EditorWindow
     {
-        [MenuItem("UTJ/スプリングボーン窓")]
+        private const string MenuItemPath = "UTJ/SpringBone Window/Open Window";
+
+        [MenuItem(MenuItemPath)]
         public static void ShowWindow()
         {
-            var window = GetWindow<SpringBoneWindow>("スプリングボーン");
+            var window = GetWindow<SpringBoneWindow>();
+            window.titleContent = SpringBoneEditorLocalization.Content("スプリングボーン", "SpringBone");
             window.OnShow();
         }
 
@@ -29,6 +32,8 @@ namespace UTJ
         private Texture panelIcon;
 
         private SpringBoneSettings settings;
+        private SpringBoneEditorLanguage cachedLanguage;
+        private bool hasAttemptedIconInitialization;
 
         private static Texture LoadIcon(string iconDirectory, string filename)
         {
@@ -36,14 +41,24 @@ namespace UTJ
             var iconTexture = AssetDatabase.LoadAssetAtPath<Texture>(iconPath);
             if (iconTexture == null)
             {
-                Debug.LogWarning("アイコン読み込み失敗:\n" + iconPath);
+                Debug.LogWarning(SpringBoneEditorLocalization.Format("アイコン読み込み失敗:\n{0}", "Failed to load icon:\n{0}", iconPath));
             }
             return iconTexture;
         }
 
         private static string FindIconAssetDirectory()
         {
-            // Try to find the icons in a way such that the user can put the Dynamics folder anywhere
+            var packageInfo = UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(SpringBoneWindow).Assembly);
+            if (packageInfo != null)
+            {
+                var packageIconDirectory = PathUtil.CombinePath(packageInfo.assetPath, "Editor/SpringBone/GUI/Icons");
+                var capsuleIconPath = PathUtil.CombinePath(packageIconDirectory, "SpringCapsuleIcon.tga");
+                if (AssetDatabase.LoadAssetAtPath<Texture>(capsuleIconPath) != null)
+                {
+                    return packageIconDirectory;
+                }
+            }
+
             return DirectoryUtil.GetFilesRecursively(Application.dataPath, "SpringCapsuleIcon.tga")
                 .Select(path => PathUtil.NormalizePath(path))
                 .Where(path => path.ToLowerInvariant().Contains("editor/springbone/gui/icons/"))
@@ -53,12 +68,14 @@ namespace UTJ
 
         private void InitializeIcons()
         {
-            if (headerIcon != null) { return; }
+            if (headerIcon != null || hasAttemptedIconInitialization) { return; }
+
+            hasAttemptedIconInitialization = true;
 
             var iconDirectory = FindIconAssetDirectory();
             if (iconDirectory == null)
             {
-                Debug.LogWarning("SpringBoneWindowのアイコンディレクトリーが見つかりません");
+                Debug.LogWarning(SpringBoneEditorLocalization.T("SpringBoneWindowのアイコンディレクトリーが見つかりません", "SpringBoneWindow icon directory was not found."));
                 return;
             }
 
@@ -75,7 +92,10 @@ namespace UTJ
 
         private void InitializeButtonGroups()
         {
-            if (mainUI != null) { return; }
+            var currentLanguage = SpringBoneEditorLocalization.CurrentLanguage;
+            if (mainUI != null && cachedLanguage == currentLanguage) { return; }
+
+            cachedLanguage = currentLanguage;
 
             const float BigButtonHeight = 60f;
 
@@ -86,48 +106,48 @@ namespace UTJ
             {
                 new GUIElements.Column(new GUIElements.IElement[]
                 {
-                    new GUIElements.Label("ダイナミクスCSV", headerLabelStyleProvider),
+                    new GUIElements.Label(SpringBoneEditorLocalization.T("ダイナミクスCSV", "Dynamics CSV"), headerLabelStyleProvider),
                     new GUIElements.Row(new GUIElements.IElement[]
                     {
-                        new GUIElements.Button("読み込む", LoadSpringBoneSetupWindow.ShowWindow, openDocumentIcon, buttonLabelStyleProvider),
-                        new GUIElements.Button("保存", SaveSpringBoneSetupWindow.ShowWindow, saveDocumentIcon, buttonLabelStyleProvider)
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("読み込む", "Load"), LoadSpringBoneSetupWindow.ShowWindow, openDocumentIcon, buttonLabelStyleProvider),
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("保存", "Save"), SaveSpringBoneSetupWindow.ShowWindow, saveDocumentIcon, buttonLabelStyleProvider)
                     },
                     BigButtonHeight)
                 }),
 
                 new GUIElements.Column(new GUIElements.IElement[]
                 {
-                    new GUIElements.Label("スプリングボーン", headerLabelStyleProvider),
+                    new GUIElements.Label(SpringBoneEditorLocalization.T("スプリングボーン", "Spring Bones"), headerLabelStyleProvider),
                     new GUIElements.Row(new GUIElements.IElement[]
                     {
-                        new GUIElements.Button("スプリング\nボーン追加", SpringBoneEditorActions.AssignSpringBonesRecursively, headerIcon, buttonLabelStyleProvider),
-                        new GUIElements.Button("基点作成", SpringBoneEditorActions.CreatePivotForSpringBones, pivotIcon, buttonLabelStyleProvider)
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("スプリング\nボーン追加", "Add Spring\nBones"), SpringBoneEditorActions.AssignSpringBonesRecursively, headerIcon, buttonLabelStyleProvider),
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("基点作成", "Create Pivot"), SpringBoneEditorActions.CreatePivotForSpringBones, pivotIcon, buttonLabelStyleProvider)
                     },
                     BigButtonHeight),
-                    new GUIElements.Button("マネージャーを作成／更新", SpringBoneEditorActions.AddToOrUpdateSpringManagerInSelection, newDocumentIcon, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("マネージャーを作成／更新", "Create / Update Manager"), SpringBoneEditorActions.AddToOrUpdateSpringManagerInSelection, newDocumentIcon, buttonLabelStyleProvider),
                     //new GUIElements.Button("初期セットアップを行う", SpringBoneAutoSetupWindow.ShowWindow, newDocumentIcon, buttonLabelStyleProvider),
                     //new GUIElements.Button("初期ボーンリストに合わせる", SpringBoneEditorActions.PromptToUpdateSpringBonesFromList, null, buttonLabelStyleProvider),
                     new GUIElements.Separator(),
-                    new GUIElements.Button("スプリングボーンをミラー", MirrorSpringBoneWindow.ShowWindow, null, buttonLabelStyleProvider),
-                    new GUIElements.Button("選択と子供のスプリングボーンを選択", SpringBoneEditorActions.SelectChildSpringBones, null, buttonLabelStyleProvider),
-                    new GUIElements.Button("選択スプリングボーンを削除", SpringBoneEditorActions.DeleteSelectedBones, deleteIcon, buttonLabelStyleProvider),
-                    new GUIElements.Button("選択と子供のマネージャーとボーンを削除", SpringBoneEditorActions.DeleteSpringBonesAndManagers, deleteIcon, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("スプリングボーンをミラー", "Mirror SpringBones"), MirrorSpringBoneWindow.ShowWindow, null, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("選択と子供のスプリングボーンを選択", "Select Selected SpringBones + Children"), SpringBoneEditorActions.SelectChildSpringBones, null, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("選択スプリングボーンを削除", "Delete Selected SpringBones"), SpringBoneEditorActions.DeleteSelectedBones, deleteIcon, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("選択と子供のマネージャーとボーンを削除", "Delete Selected Managers + Bones"), SpringBoneEditorActions.DeleteSpringBonesAndManagers, deleteIcon, buttonLabelStyleProvider),
                 }),
 
                 new GUIElements.Column(new GUIElements.IElement[]
                 {
-                    new GUIElements.Label("コリジョン", headerLabelStyleProvider),
+                    new GUIElements.Label(SpringBoneEditorLocalization.T("コリジョン", "Collision"), headerLabelStyleProvider),
                     new GUIElements.Row(new GUIElements.IElement[]
                     {
-                        new GUIElements.Button("球体", SpringColliderEditorActions.CreateSphereColliderBeneathSelectedObjects, sphereIcon, buttonLabelStyleProvider),
-                        new GUIElements.Button("カプセル", SpringColliderEditorActions.CreateCapsuleColliderBeneathSelectedObjects, capsuleIcon, buttonLabelStyleProvider),
-                        new GUIElements.Button("板", SpringColliderEditorActions.CreatePanelColliderBeneathSelectedObjects, panelIcon, buttonLabelStyleProvider),
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("球体", "Sphere"), SpringColliderEditorActions.CreateSphereColliderBeneathSelectedObjects, sphereIcon, buttonLabelStyleProvider),
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("カプセル", "Capsule"), SpringColliderEditorActions.CreateCapsuleColliderBeneathSelectedObjects, capsuleIcon, buttonLabelStyleProvider),
+                        new GUIElements.Button(SpringBoneEditorLocalization.T("板", "Panel"), SpringColliderEditorActions.CreatePanelColliderBeneathSelectedObjects, panelIcon, buttonLabelStyleProvider),
                     },
                     BigButtonHeight),
-                    new GUIElements.Button("カプセルの位置を親に合わせる", SpringColliderEditorActions.AlignSelectedCapsulesToParents, capsuleIcon, buttonLabelStyleProvider),
-                    new GUIElements.Button("スプリングボーンからコリジョンを外す", SpringColliderEditorActions.DeleteCollidersFromSelectedSpringBones, deleteIcon, buttonLabelStyleProvider),
-                    new GUIElements.Button("選択と子供のコライダーを削除", SpringColliderEditorActions.DeleteAllChildCollidersFromSelection, deleteIcon, buttonLabelStyleProvider),
-                    new GUIElements.Button("クリーンナップ", SpringColliderEditorActions.CleanUpDynamics, deleteIcon, buttonLabelStyleProvider)
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("カプセルの位置を親に合わせる", "Align Capsules To Parents"), SpringColliderEditorActions.AlignSelectedCapsulesToParents, capsuleIcon, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("スプリングボーンからコリジョンを外す", "Remove Collisions From SpringBones"), SpringColliderEditorActions.DeleteCollidersFromSelectedSpringBones, deleteIcon, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("選択と子供のコライダーを削除", "Delete Selected + Child Colliders"), SpringColliderEditorActions.DeleteAllChildCollidersFromSelection, deleteIcon, buttonLabelStyleProvider),
+                    new GUIElements.Button(SpringBoneEditorLocalization.T("クリーンナップ", "Cleanup"), SpringColliderEditorActions.CleanUpDynamics, deleteIcon, buttonLabelStyleProvider)
                 })
             },
             false,
@@ -145,6 +165,8 @@ namespace UTJ
         private void OnGUI()
         {
             if (settings == null) { LoadSettings(); }
+
+            titleContent = SpringBoneEditorLocalization.Content("スプリングボーン", "SpringBone");
 
             SpringBoneGUIStyles.ReacquireStyles();
             InitializeIcons();
@@ -190,17 +212,17 @@ namespace UTJ
             System.Func<GUIStyle> toggleStyleProvider = () => SpringBoneGUIStyles.ToggleStyle;
             var headerColumn = new GUIElements.Column(
                 new GUIElements.IElement[] {
-                    new GUIElements.Label("表示", headerLabelStyleProvider),
+                    new GUIElements.Label(SpringBoneEditorLocalization.T("表示", "Display"), headerLabelStyleProvider),
                     new GUIElements.Row(new GUIElements.IElement[]
                         {
-                            new GUIElements.Toggle("選択ボーンのみ表示", () => settings.onlyShowSelectedBones, newValue => { settings.onlyShowSelectedBones = newValue; needToRepaint = true; }, toggleStyleProvider),
-                            new GUIElements.Toggle("ボーンのコリジョンを表示", () => settings.showBoneSpheres, newValue => { settings.showBoneSpheres = newValue; needToRepaint = true; }, toggleStyleProvider),
+                            new GUIElements.Toggle(SpringBoneEditorLocalization.T("選択ボーンのみ表示", "Only Show Selected Bones"), () => settings.onlyShowSelectedBones, newValue => { settings.onlyShowSelectedBones = newValue; needToRepaint = true; }, toggleStyleProvider),
+                            new GUIElements.Toggle(SpringBoneEditorLocalization.T("ボーンのコリジョンを表示", "Show Bone Collision"), () => settings.showBoneSpheres, newValue => { settings.showBoneSpheres = newValue; needToRepaint = true; }, toggleStyleProvider),
                         },
                         GUIElements.RowHeight),
                     new GUIElements.Row(new GUIElements.IElement[]
                         {
-                            new GUIElements.Toggle("選択コライダーのみ表示", () => settings.onlyShowSelectedColliders, newValue => { settings.onlyShowSelectedColliders = newValue; needToRepaint = true; }, toggleStyleProvider),
-                            new GUIElements.Toggle("ボーン名を表示", () => settings.showBoneNames, newValue => { settings.showBoneNames = newValue; needToRepaint = true; }, toggleStyleProvider)
+                            new GUIElements.Toggle(SpringBoneEditorLocalization.T("選択コライダーのみ表示", "Only Show Selected Colliders"), () => settings.onlyShowSelectedColliders, newValue => { settings.onlyShowSelectedColliders = newValue; needToRepaint = true; }, toggleStyleProvider),
+                            new GUIElements.Toggle(SpringBoneEditorLocalization.T("ボーン名を表示", "Show Bone Names"), () => settings.showBoneNames, newValue => { settings.showBoneNames = newValue; needToRepaint = true; }, toggleStyleProvider)
                         },
                         GUIElements.RowHeight),
                 },

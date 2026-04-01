@@ -20,15 +20,17 @@ namespace UTJ
             {
                 affectedBoneGroups = affectedSpringBones,
                 totalBoneCount = totalBoneCount,
-                springBoneTitle = string.Format("Spring Bones : {0}", totalBoneCount)
+                springBoneTitle = SpringBoneEditorLocalization.Format("スプリングボーン : {0}", "Spring Bones : {0}", totalBoneCount)
             };
         }
 
         public void ShowInspector()
         {
+            RebuildDisplayStrings();
+
             if (totalBoneCount == 0) { return; }
 
-            const string SelectAllLabel = "全選択";
+            var selectAllLabel = SpringBoneEditorLocalization.T("全選択", "Select All");
 
             SpringBoneGUIStyles.ReacquireStyles();
 
@@ -40,7 +42,7 @@ namespace UTJ
             var groupCount = affectedBoneGroups.Length;
             if (groupCount >= 2)
             {
-                if (GUILayout.Button(SelectAllLabel, SpringBoneGUIStyles.ButtonStyle))
+                if (GUILayout.Button(selectAllLabel, SpringBoneGUIStyles.ButtonStyle))
                 {
                     Selection.objects = affectedBoneGroups
                         .SelectMany(group => group.bones)
@@ -59,7 +61,7 @@ namespace UTJ
                 EditorGUILayout.Space();
                 EditorGUILayout.ObjectField("Manager", affectedBoneGroups[groupIndex].manager, typeof(SpringManager), true);
                 GUILayout.Label(affectedBoneGroups[groupIndex].boneCountLabel);
-                if (boneCount >= 2 && GUILayout.Button(SelectAllLabel))
+                if (boneCount >= 2 && GUILayout.Button(selectAllLabel))
                 {
                     Selection.objects = bones.Select(bone => bone.gameObject).ToArray();
                 }
@@ -84,6 +86,23 @@ namespace UTJ
         private SpringManagerBoneGroup[] affectedBoneGroups;
         private int totalBoneCount;
         private string springBoneTitle;
+
+        private void RebuildDisplayStrings()
+        {
+            springBoneTitle = SpringBoneEditorLocalization.Format("スプリングボーン : {0}", "Spring Bones : {0}", totalBoneCount);
+
+            if (affectedBoneGroups == null)
+            {
+                return;
+            }
+
+            for (var i = 0; i < affectedBoneGroups.Length; i++)
+            {
+                var group = affectedBoneGroups[i];
+                group.boneCountLabel = SpringBoneEditorLocalization.Format("ボーン数: {0}", "Bones: {0}", group.bones.Length);
+                affectedBoneGroups[i] = group;
+            }
+        }
 
         private struct SpringManagerBoneGroup
         {
@@ -125,7 +144,7 @@ namespace UTJ
                     {
                         manager = manager,
                         bones = bonesForManager,
-                        boneCountLabel = string.Format("Bones: {0}", bonesForManager.Length)
+                        boneCountLabel = SpringBoneEditorLocalization.Format("ボーン数: {0}", "Bones: {0}", bonesForManager.Length)
                     });
                 }
             }
@@ -140,7 +159,7 @@ namespace UTJ
                 {
                     manager = null,
                     bones = bonesWithNoManager,
-                    boneCountLabel = string.Format("Bones: {0}", bonesWithNoManager.Length)
+                    boneCountLabel = SpringBoneEditorLocalization.Format("ボーン数: {0}", "Bones: {0}", bonesWithNoManager.Length)
                 });
             }
 

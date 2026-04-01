@@ -8,10 +8,10 @@ namespace UTJ
     {
         public static void ShowWindow()
         {
-            var editorWindow = GetWindow<SaveSpringBoneSetupWindow>(
-                "スプリングボーンセットアップを保存");
+            var editorWindow = GetWindow<SaveSpringBoneSetupWindow>();
             if (editorWindow != null)
             {
+                editorWindow.titleContent = SpringBoneEditorLocalization.Content("スプリングボーンセットアップを保存", "Save SpringBone Setup");
                 editorWindow.SelectObjectsFromSelection();
             }
         }
@@ -52,17 +52,18 @@ namespace UTJ
                 exportSettings = new SpringBoneSerialization.ExportSettings();
             }
 
-            GUI.Label(uiRect, "書き出し設定", SpringBoneGUIStyles.HeaderLabelStyle);
+            GUI.Label(uiRect, SpringBoneEditorLocalization.T("書き出し設定", "Export Settings"), SpringBoneGUIStyles.HeaderLabelStyle);
             uiRect.y += uiRect.height;
-            exportSettings.ExportSpringBones = GUI.Toggle(uiRect, exportSettings.ExportSpringBones, "スプリングボーン", SpringBoneGUIStyles.ToggleStyle);
+            exportSettings.ExportSpringBones = GUI.Toggle(uiRect, exportSettings.ExportSpringBones, SpringBoneEditorLocalization.T("スプリングボーン", "Spring Bones"), SpringBoneGUIStyles.ToggleStyle);
             uiRect.y += uiRect.height;
-            exportSettings.ExportCollision = GUI.Toggle(uiRect, exportSettings.ExportCollision, "コライダー", SpringBoneGUIStyles.ToggleStyle);
+            exportSettings.ExportCollision = GUI.Toggle(uiRect, exportSettings.ExportCollision, SpringBoneEditorLocalization.T("コライダー", "Colliders"), SpringBoneGUIStyles.ToggleStyle);
             uiRect.y += uiRect.height;
         }
 
         private void OnGUI()
         {
             SpringBoneGUIStyles.ReacquireStyles();
+            titleContent = SpringBoneEditorLocalization.Content("スプリングボーンセットアップを保存", "Save SpringBone Setup");
 
             const int ButtonHeight = 30;
             const int UISpacing = 8;
@@ -72,9 +73,9 @@ namespace UTJ
             var yPos = UISpacing;
 
             springBoneRoot = LoadSpringBoneSetupWindow.DoObjectPicker(
-                "スプリングボーンのルート", springBoneRoot, uiWidth, UIRowHeight, ref yPos);
+                SpringBoneEditorLocalization.T("スプリングボーンのルート", "SpringBone Root"), springBoneRoot, uiWidth, UIRowHeight, ref yPos);
             var buttonRect = new Rect(UISpacing, yPos, uiWidth, ButtonHeight);
-            if (GUI.Button(buttonRect, "選択からルートを取得", SpringBoneGUIStyles.ButtonStyle))
+            if (GUI.Button(buttonRect, SpringBoneEditorLocalization.T("選択からルートを取得", "Use Root From Selection"), SpringBoneGUIStyles.ButtonStyle))
             {
                 SelectObjectsFromSelection();
             }
@@ -84,7 +85,7 @@ namespace UTJ
             ShowExportSettingsUI(ref buttonRect);
             if (springBoneRoot != null)
             {
-                if (GUI.Button(buttonRect, "CSVを保存", SpringBoneGUIStyles.ButtonStyle))
+                if (GUI.Button(buttonRect, SpringBoneEditorLocalization.T("CSVを保存", "Save CSV"), SpringBoneGUIStyles.ButtonStyle))
                 {
                     BrowseAndSaveSpringSetup();
                 }
@@ -98,13 +99,13 @@ namespace UTJ
             var initialFileName = springBoneRoot.name + "_Dynamics.csv";
 
             var path = EditorUtility.SaveFilePanel(
-                "スプリングボーンセットアップを保存", "", initialFileName, "csv");
+                SpringBoneEditorLocalization.T("スプリングボーンセットアップを保存", "Save SpringBone Setup"), "", initialFileName, "csv");
             if (path.Length == 0) { return; }
 
             if (System.IO.File.Exists(path))
             {
-                var overwriteMessage = "ファイルは既に存在します。上書きしますか？\n\n" + path;
-                if (!EditorUtility.DisplayDialog("スプリングボーン保存", overwriteMessage, "上書き", "キャンセル"))
+                var overwriteMessage = SpringBoneEditorLocalization.Format("ファイルは既に存在します。上書きしますか？\n\n{0}", "The file already exists. Overwrite it?\n\n{0}", path);
+                if (!EditorUtility.DisplayDialog(SpringBoneEditorLocalization.T("スプリングボーン保存", "Save SpringBone"), overwriteMessage, SpringBoneEditorLocalization.T("上書き", "Overwrite"), SpringBoneEditorLocalization.T("キャンセル", "Cancel")))
                 {
                     return;
                 }
@@ -114,7 +115,7 @@ namespace UTJ
             if (FileUtil.WriteAllText(path, sourceText))
             {
                 AssetDatabase.Refresh();
-                Debug.Log("保存しました: " + path);
+                Debug.Log(SpringBoneEditorLocalization.Format("保存しました: {0}", "Saved: {0}", path));
             }
         }
     }

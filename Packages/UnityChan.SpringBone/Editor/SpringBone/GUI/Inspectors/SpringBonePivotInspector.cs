@@ -13,7 +13,7 @@ namespace UTJ
         {
             InitializeData();
 
-            if (GUILayout.Button("ボーンを選択", SpringBoneGUIStyles.ButtonStyle))
+            if (GUILayout.Button(SpringBoneEditorLocalization.T("ボーンを選択", "Select Bones"), SpringBoneGUIStyles.ButtonStyle))
             {
                 Selection.objects = bones.Select(bone => bone.gameObject).ToArray();
             }
@@ -23,13 +23,13 @@ namespace UTJ
             var managerCount = managers.Length;
             for (int managerIndex = 0; managerIndex < managerCount; managerIndex++)
             {
-                EditorGUILayout.ObjectField("Manager", managers[managerIndex], typeof(SpringManager), true);
+                EditorGUILayout.ObjectField(SpringBoneEditorLocalization.T("マネージャー", "Manager"), managers[managerIndex], typeof(SpringManager), true);
             }
 
             var boneCount = bones.Length;
             for (int boneIndex = 0; boneIndex < boneCount; boneIndex++)
             {
-                EditorGUILayout.ObjectField("Bone", bones[boneIndex], typeof(SpringBone), true);
+                EditorGUILayout.ObjectField(SpringBoneEditorLocalization.T("ボーン", "Bone"), bones[boneIndex], typeof(SpringBone), true);
             }
         }
 

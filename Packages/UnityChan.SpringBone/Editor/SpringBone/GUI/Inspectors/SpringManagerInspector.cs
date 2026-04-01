@@ -32,14 +32,11 @@ namespace UTJ
             if (targets.Length == 1)
             {
                 // Only show buttons if one component is selected
-                if (actionButtons == null || actionButtons.Length == 0)
-                {
-                    actionButtons = new[] {
-                        new SpringManagerButton("窓を表示", ShowSpringWindow),
-                        new SpringManagerButton("SpringBoneを全て選択", SelectAllBones),
-                        new SpringManagerButton("SpringBoneリストを更新", UpdateBoneList)
-                    };
-                }
+                actionButtons = new[] {
+                    new SpringManagerButton(SpringBoneEditorLocalization.T("窓を表示", "Open Window"), ShowSpringWindow),
+                    new SpringManagerButton(SpringBoneEditorLocalization.T("SpringBoneを全て選択", "Select All SpringBones"), SelectAllBones),
+                    new SpringManagerButton(SpringBoneEditorLocalization.T("SpringBoneリストを更新", "Update SpringBone List"), UpdateBoneList)
+                };
 
                 EditorGUILayout.Space();
                 var manager = (SpringManager)target;
@@ -49,7 +46,7 @@ namespace UTJ
                 }
                 EditorGUILayout.Space();
                 var boneCount = (manager.springBones != null) ? manager.springBones.Length : 0;
-                GUILayout.Label("Bones: " + boneCount);
+                GUILayout.Label(SpringBoneEditorLocalization.Format("ボーン数: {0}", "Bones: {0}", boneCount));
                 EditorGUILayout.Space();
             }
 

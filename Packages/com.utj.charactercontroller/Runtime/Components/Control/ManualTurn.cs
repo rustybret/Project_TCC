@@ -7,11 +7,7 @@ using UnityEngine.Serialization;
 
 namespace Unity.TinyCharacterController.Control
 {
-    /// <summary>
-    /// キャラクターの向きを手動で設定するコンポーネント
-    /// ManualControl推奨
-    /// </summary>
-    [Obsolete("Recommends Manual Control")]
+    [Obsolete("ManualControl recommended / ManualControl推奨")]
     [AddComponentMenu(MenuList.MenuControl + nameof(ManualTurn))]
     [RequireComponent(typeof(CharacterSettings))]
     [RenamedFrom("TinyCharacterController.ManualCharacterTurn")]
@@ -24,7 +20,7 @@ namespace Unity.TinyCharacterController.Control
 
         [FormerlySerializedAs("_turnPriority")]
         [Space]
-        [Header("キャラクターの向きの設定")]
+        [Header("Character facing settings / キャラクターの向きの設定")]
         [SerializeField]
         public int TurnPriority;
 

@@ -21,7 +21,8 @@ namespace UTJ
             IConfirmAction onConfirm
         )
         {
-            var window = GetWindow<SpringBoneSetupErrorWindow>("ダイナミクスセットアップ");
+            var window = GetWindow<SpringBoneSetupErrorWindow>();
+            window.titleContent = SpringBoneEditorLocalization.Content("ダイナミクスセットアップ", "Dynamics Setup");
             window.springBoneRoot = springBoneRoot;
             window.colliderRoot = colliderRoot;
             window.filePath = path;
@@ -40,24 +41,25 @@ namespace UTJ
 
         private void OnGUI()
         {
+            titleContent = SpringBoneEditorLocalization.Content("ダイナミクスセットアップ", "Dynamics Setup");
             EditorGUILayout.Space();
-            GUILayout.Label("ダイナミクスセットアップに一部エラーが出ているものがあります。正常なものだけ作成しますか？");
+            GUILayout.Label(SpringBoneEditorLocalization.T("ダイナミクスセットアップに一部エラーが出ているものがあります。正常なものだけ作成しますか？", "Some dynamics setup entries contain errors. Create only the valid entries?"));
             EditorGUILayout.Space();
-            EditorGUILayout.ObjectField("スプリングボーンのルート", springBoneRoot, typeof(GameObject), true);
-            EditorGUILayout.ObjectField("コライダーのルート", colliderRoot, typeof(GameObject), true);
-            EditorGUILayout.TextField("パス", filePath);
+            EditorGUILayout.ObjectField(SpringBoneEditorLocalization.T("スプリングボーンのルート", "SpringBone Root"), springBoneRoot, typeof(GameObject), true);
+            EditorGUILayout.ObjectField(SpringBoneEditorLocalization.T("コライダーのルート", "Collider Root"), colliderRoot, typeof(GameObject), true);
+            EditorGUILayout.TextField(SpringBoneEditorLocalization.T("パス", "Path"), filePath);
             EditorGUILayout.Space();
             GUILayout.BeginHorizontal();
-            if (GUILayout.Button("作成"))
+            if (GUILayout.Button(SpringBoneEditorLocalization.T("作成", "Create")))
             {
                 onConfirmAction.Perform();
                 Close();
             }
-            if (GUILayout.Button("キャンセル")) { Close(); }
+            if (GUILayout.Button(SpringBoneEditorLocalization.T("キャンセル", "Cancel"))) { Close(); }
             GUILayout.EndHorizontal();
             EditorGUILayout.Space();
 
-            GUILayout.Label("エラー");
+            GUILayout.Label(SpringBoneEditorLocalization.T("エラー", "Errors"));
             scrollPosition = GUILayout.BeginScrollView(scrollPosition, false, true);
             foreach (var error in errors)
             {

@@ -8,10 +8,10 @@ namespace UTJ
     {
         public static void ShowWindow()
         {
-            var editorWindow = GetWindow<LoadSpringBoneSetupWindow>(
-                "スプリングボーンセットアップを読み込む");
+            var editorWindow = GetWindow<LoadSpringBoneSetupWindow>();
             if (editorWindow != null)
             {
+                editorWindow.titleContent = SpringBoneEditorLocalization.Content("スプリングボーンセットアップを読み込む", "Load SpringBone Setup");
                 editorWindow.SelectObjectsFromSelection();
             }
         }
@@ -35,8 +35,6 @@ namespace UTJ
 
         // private
 
-        private const string StopPlayModeMessage = "再生モードでセットアップしないでください。";
-        private const string SelectObjectRootsMessage = "スプリングボーンの親オブジェクトを指定してください。";
         private const int UIRowHeight = 24;
         private const int UISpacing = 8;
         private const int LabelWidth = 200;
@@ -74,25 +72,26 @@ namespace UTJ
                 importSettings = new DynamicsSetup.ImportSettings();
             }
 
-            GUI.Label(uiRect, "読み込み設定", SpringBoneGUIStyles.HeaderLabelStyle);
+            GUI.Label(uiRect, SpringBoneEditorLocalization.T("読み込み設定", "Import Settings"), SpringBoneGUIStyles.HeaderLabelStyle);
             uiRect.y += uiRect.height;
-            importSettings.ImportSpringBones = GUI.Toggle(uiRect, importSettings.ImportSpringBones, "スプリングボーン", SpringBoneGUIStyles.ToggleStyle);
+            importSettings.ImportSpringBones = GUI.Toggle(uiRect, importSettings.ImportSpringBones, SpringBoneEditorLocalization.T("スプリングボーン", "Spring Bones"), SpringBoneGUIStyles.ToggleStyle);
             uiRect.y += uiRect.height;
-            importSettings.ImportCollision = GUI.Toggle(uiRect, importSettings.ImportCollision, "コライダー", SpringBoneGUIStyles.ToggleStyle);
+            importSettings.ImportCollision = GUI.Toggle(uiRect, importSettings.ImportCollision, SpringBoneEditorLocalization.T("コライダー", "Colliders"), SpringBoneGUIStyles.ToggleStyle);
             uiRect.y += uiRect.height;
         }
 
         private void OnGUI()
         {
             SpringBoneGUIStyles.ReacquireStyles();
+            titleContent = SpringBoneEditorLocalization.Content("スプリングボーンセットアップを読み込む", "Load SpringBone Setup");
 
             const int ButtonHeight = 30;
 
             var uiWidth = (int)position.width - UISpacing * 2;
             var yPos = UISpacing;
-            springBoneRoot = DoObjectPicker("スプリングボーンのルート", springBoneRoot, uiWidth, UIRowHeight, ref yPos);
+            springBoneRoot = DoObjectPicker(SpringBoneEditorLocalization.T("スプリングボーンのルート", "SpringBone Root"), springBoneRoot, uiWidth, UIRowHeight, ref yPos);
             var buttonRect = new Rect(UISpacing, yPos, uiWidth, ButtonHeight);
-            if (GUI.Button(buttonRect, "選択からルートを取得", SpringBoneGUIStyles.ButtonStyle))
+            if (GUI.Button(buttonRect, SpringBoneEditorLocalization.T("選択からルートを取得", "Use Root From Selection"), SpringBoneGUIStyles.ButtonStyle))
             {
                 SelectObjectsFromSelection();
             }
@@ -104,7 +103,7 @@ namespace UTJ
             string errorMessage;
             if (IsOkayToSetup(out errorMessage))
             {
-                if (GUI.Button(buttonRect, "CSVを読み込んでセットアップ", SpringBoneGUIStyles.ButtonStyle))
+                if (GUI.Button(buttonRect, SpringBoneEditorLocalization.T("CSVを読み込んでセットアップ", "Load CSV And Set Up"), SpringBoneGUIStyles.ButtonStyle))
                 {
                     BrowseAndLoadSpringSetup();
                 }
@@ -122,13 +121,13 @@ namespace UTJ
             errorMessage = "";
             if (EditorApplication.isPlaying)
             {
-                errorMessage = StopPlayModeMessage;
+                errorMessage = SpringBoneEditorLocalization.T("再生モードでセットアップしないでください。", "Do not run setup in Play Mode.");
                 return false;
             }
 
             if (springBoneRoot == null)
             {
-                errorMessage = SelectObjectRootsMessage;
+                errorMessage = SpringBoneEditorLocalization.T("スプリングボーンの親オブジェクトを指定してください。", "Please choose a SpringBone root object.");
                 return false;
             }
             return true;
@@ -169,11 +168,11 @@ namespace UTJ
                 setup.Build();
                 AssetDatabase.Refresh();
 
-                const string ResultFormat = "セットアップ完了: {0}\nボーン数: {1} コライダー数: {2}";
+                var resultFormat = SpringBoneEditorLocalization.T("セットアップ完了: {0}\nボーン数: {1} コライダー数: {2}", "Setup complete: {0}\nBones: {1} Colliders: {2}");
                 var boneCount = springBoneRoot.GetComponentsInChildren<SpringBone>(true).Length;
                 var colliderCount = SpringColliderSetup.GetColliderTypes()
                     .Sum(type => springBoneRoot.GetComponentsInChildren(type, true).Length);
-                var resultMessage = string.Format(ResultFormat, path, boneCount, colliderCount);
+                var resultMessage = string.Format(resultFormat, path, boneCount, colliderCount);
                 Debug.Log(resultMessage);
             }
 
@@ -193,9 +192,9 @@ namespace UTJ
 
             // var initialPath = "";
             var initialDirectory = ""; // System.IO.Path.GetDirectoryName(initialPath);
-            var fileFilters = new string[] { "CSVファイル", "csv", "テキストファイル", "txt" };
+            var fileFilters = new string[] { SpringBoneEditorLocalization.T("CSVファイル", "CSV Files"), "csv", SpringBoneEditorLocalization.T("テキストファイル", "Text Files"), "txt" };
             var path = EditorUtility.OpenFilePanelWithFilters(
-                "スプリングボーンセットアップを読み込む", initialDirectory, fileFilters);
+                SpringBoneEditorLocalization.T("スプリングボーンセットアップを読み込む", "Load SpringBone Setup"), initialDirectory, fileFilters);
             if (path.Length == 0) { return; }
 
             var sourceText = FileUtil.ReadAllText(path);
@@ -216,16 +215,12 @@ namespace UTJ
             }
             else
             {
-                const string ErrorFormat =
-                    "スプリングボーンセットアップが失敗しました。\n"
-                    + "元データにエラーがあるか、もしくは\n"
-                    + "キャラクターにデータが一致しません。\n"
-                    + "詳しくはConsoleのログをご覧下さい。\n\n"
-                    + "キャラクター: {0}\n\n"
-                    + "パス: {1}";
-                var resultErrorMessage = string.Format(ErrorFormat, springBoneRoot.name, path);
-                EditorUtility.DisplayDialog("スプリングボーンセットアップ", resultErrorMessage, "OK");
-                Debug.LogError("スプリングボーンセットアップ失敗: " + springBoneRoot.name + "\n" + path);
+                var errorFormat = SpringBoneEditorLocalization.T(
+                    "スプリングボーンセットアップが失敗しました。\n元データにエラーがあるか、もしくは\nキャラクターにデータが一致しません。\n詳しくはConsoleのログをご覧下さい。\n\nキャラクター: {0}\n\nパス: {1}",
+                    "SpringBone setup failed.\nThe source data contains errors, or the data does not match the character.\nSee the Console for details.\n\nCharacter: {0}\n\nPath: {1}");
+                var resultErrorMessage = string.Format(errorFormat, springBoneRoot.name, path);
+                EditorUtility.DisplayDialog(SpringBoneEditorLocalization.T("スプリングボーンセットアップ", "SpringBone Setup"), resultErrorMessage, "OK");
+                Debug.LogError(SpringBoneEditorLocalization.Format("スプリングボーンセットアップ失敗: {0}\n{1}", "SpringBone setup failed: {0}\n{1}", springBoneRoot.name, path));
             }
             Close();
         }

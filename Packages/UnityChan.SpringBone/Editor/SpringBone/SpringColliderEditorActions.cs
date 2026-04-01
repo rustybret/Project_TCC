@@ -12,7 +12,7 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return new List<GameObject>();
             }
 
@@ -96,7 +96,7 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
@@ -105,10 +105,10 @@ namespace UTJ
                 .Where(bone => bone != null);
             if (!selectedBones.Any()) { return; }
 
-            var queryMessage = "本当に選択SpringBoneのコリジョンを削除しますか？";
-            if (EditorUtility.DisplayDialog("コリジョンを削除", queryMessage, "削除", "キャンセル"))
+            var queryMessage = SpringBoneEditorLocalization.T("本当に選択SpringBoneのコリジョンを削除しますか？", "Delete collisions from the selected SpringBones?");
+            if (EditorUtility.DisplayDialog(SpringBoneEditorLocalization.T("コリジョンを削除", "Delete Collision"), queryMessage, SpringBoneEditorLocalization.T("削除", "Delete"), SpringBoneEditorLocalization.T("キャンセル", "Cancel")))
             {
-                Undo.RecordObjects(selectedBones.ToArray(), "コリジョンを削除");
+                Undo.RecordObjects(selectedBones.ToArray(), SpringBoneEditorLocalization.T("コリジョンを削除", "Delete Collision"));
                 foreach (var springBone in selectedBones)
                 {
                     springBone.RemoveAllColliders();
@@ -120,14 +120,14 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
             if (Selection.gameObjects.Length == 0) { return; }
 
-            var queryMessage = "本当に選択中のオブジェクトの全子供のコライダーを削除しますか？";
-            if (!EditorUtility.DisplayDialog("選択コライダーを削除", queryMessage, "削除", "キャンセル"))
+            var queryMessage = SpringBoneEditorLocalization.T("本当に選択中のオブジェクトの全子供のコライダーを削除しますか？", "Delete all child colliders from the selected objects?");
+            if (!EditorUtility.DisplayDialog(SpringBoneEditorLocalization.T("選択コライダーを削除", "Delete Selected Colliders"), queryMessage, SpringBoneEditorLocalization.T("削除", "Delete"), SpringBoneEditorLocalization.T("キャンセル", "Cancel")))
             {
                 return;
             }
@@ -182,15 +182,15 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
             var springManagers = GameObjectUtil.FindComponentsOfType<SpringManager>();
             if (!springManagers.Any()) { return; }
 
-            var queryMessage = "本当にダイナミクスのクリーンナップを行いますか？";
-            if (EditorUtility.DisplayDialog("ダイナミクスクリーンナップ", queryMessage, "削除", "キャンセル"))
+            var queryMessage = SpringBoneEditorLocalization.T("本当にダイナミクスのクリーンナップを行いますか？", "Run dynamics cleanup?");
+            if (EditorUtility.DisplayDialog(SpringBoneEditorLocalization.T("ダイナミクスクリーンナップ", "Dynamics Cleanup"), queryMessage, SpringBoneEditorLocalization.T("削除", "Delete"), SpringBoneEditorLocalization.T("キャンセル", "Cancel")))
             {
                 RemoveDuplicateComponents<SpringBone>();
                 RemoveDuplicateComponents<DynamicsNull>();

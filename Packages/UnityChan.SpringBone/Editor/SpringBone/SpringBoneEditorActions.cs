@@ -17,13 +17,13 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
             if (Selection.gameObjects.Length < 1)
             {
-                Debug.LogError("一つ以上のオブジェクトを選択してください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("一つ以上のオブジェクトを選択してください。", "Please select one or more objects."));
                 return;
             }
 
@@ -50,13 +50,13 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
             if (Selection.gameObjects.Length < 1)
             {
-                Debug.LogError("一つ以上のオブジェクトを選択してください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("一つ以上のオブジェクトを選択してください。", "Please select one or more objects."));
                 return;
             }
 
@@ -73,13 +73,13 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
             if (Selection.gameObjects.Length <= 0)
             {
-                Debug.LogError("一つ以上のオブジェクトを選択してください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("一つ以上のオブジェクトを選択してください。", "Please select one or more objects."));
                 return;
             }
 
@@ -105,22 +105,23 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生モードを止めてください。");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生モードを止めてください。", "Please exit Play Mode first."));
                 return;
             }
 
             if (Selection.gameObjects.Length != 1)
             {
-                Debug.LogError("一つだけのルートオブジェクトを選択してください");
+                Debug.LogError(SpringBoneEditorLocalization.T("一つだけのルートオブジェクトを選択してください", "Please select exactly one root object."));
                 return;
             }
 
             var rootObject = Selection.gameObjects.First();
-            var queryMessage = "本当にこのオブジェクトとその子供に入っている全ての\n"
-                + "スプリングボーンとスプリングマネージャーを削除しますか？\n\n"
-                + rootObject.name;
+            var queryMessage = SpringBoneEditorLocalization.Format(
+                "本当にこのオブジェクトとその子供に入っている全ての\nスプリングボーンとスプリングマネージャーを削除しますか？\n\n{0}",
+                "Delete all SpringBones and SpringManagers on this object and its children?\n\n{0}",
+                rootObject.name);
             if (EditorUtility.DisplayDialog(
-                "スプリングボーンとマネージャーを削除", queryMessage, "削除", "キャンセル"))
+                SpringBoneEditorLocalization.T("スプリングボーンとマネージャーを削除", "Delete SpringBones And Managers"), queryMessage, SpringBoneEditorLocalization.T("削除", "Delete"), SpringBoneEditorLocalization.T("キャンセル", "Cancel")))
             {
                 SpringBoneSetup.DestroySpringManagersAndBones(rootObject);
                 AssetDatabase.Refresh();
@@ -150,7 +151,7 @@ namespace UTJ
         {
             if (Application.isPlaying)
             {
-                Debug.LogError("再生中に更新できません");
+                Debug.LogError(SpringBoneEditorLocalization.T("再生中に更新できません", "Cannot update while in Play Mode."));
                 return;
             }
 
@@ -165,16 +166,16 @@ namespace UTJ
 
             if (selectedSpringManagers.Count() != 1)
             {
-                Debug.LogError("一つだけのSpringManagerを選択してください");
+                Debug.LogError(SpringBoneEditorLocalization.T("一つだけのSpringManagerを選択してください", "Please select exactly one SpringManager."));
                 return;
             }
 
             var springManager = selectedSpringManagers.First();
-            var queryMessage = "ボーンリストから揺れものボーンを更新しますか？\n\n"
-                + "リストにないSpringBone情報は削除され、\n"
-                + "モデルにないSpringBone情報は追加されます。\n\n"
-                + "SpringManager: " + springManager.name;
-            if (EditorUtility.DisplayDialog("ボーンリストから更新", queryMessage, "更新", "キャンセル"))
+            var queryMessage = SpringBoneEditorLocalization.Format(
+                "ボーンリストから揺れものボーンを更新しますか？\n\nリストにないSpringBone情報は削除され、\nモデルにないSpringBone情報は追加されます。\n\nSpringManager: {0}",
+                "Update dynamic bones from the bone list?\n\nSpringBone entries not in the list will be removed,\nand SpringBone entries missing from the model will be added.\n\nSpringManager: {0}",
+                springManager.name);
+            if (EditorUtility.DisplayDialog(SpringBoneEditorLocalization.T("ボーンリストから更新", "Update From Bone List"), queryMessage, SpringBoneEditorLocalization.T("更新", "Update"), SpringBoneEditorLocalization.T("キャンセル", "Cancel")))
             {
                 AutoSpringBoneSetup.UpdateSpringManagerFromBoneList(springManager);
             }

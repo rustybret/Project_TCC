@@ -16,12 +16,13 @@ namespace UTJ
         public override void OnInspectorGUI()
         {
             serializedObject.Update();
+            RebuildLocalizedData();
 
             SpringBoneGUIStyles.ReacquireStyles();
 
             var bone = (SpringBone)target;
 
-            if (GUILayout.Button("基点を選択", SpringBoneGUIStyles.ButtonStyle))
+            if (GUILayout.Button(SpringBoneEditorLocalization.T("基点を選択", "Select Pivot"), SpringBoneGUIStyles.ButtonStyle))
             {
                 Selection.objects = targets
                     .Select(item => ((SpringBone)item).pivotNode)
@@ -34,9 +35,9 @@ namespace UTJ
             var managerCount = managers.Length;
             for (int managerIndex = 0; managerIndex < managerCount; managerIndex++)
             {
-                EditorGUILayout.ObjectField("マネージャー", managers[managerIndex], typeof(SpringManager), true);
+                EditorGUILayout.ObjectField(SpringBoneEditorLocalization.T("マネージャー", "Manager"), managers[managerIndex], typeof(SpringManager), true);
             }
-            var newEnabled = EditorGUILayout.Toggle("有効", bone.enabled);
+            var newEnabled = EditorGUILayout.Toggle(SpringBoneEditorLocalization.T("有効", "Enabled"), bone.enabled);
             GUILayout.EndVertical();
 
             if (newEnabled != bone.enabled)
@@ -46,7 +47,7 @@ namespace UTJ
                     .Where(targetBone => targetBone != null);
                 if (targetBones.Any())
                 {
-                    Undo.RecordObjects(targetBones.ToArray(), "SpringBoneの有効状態を変更");
+                    Undo.RecordObjects(targetBones.ToArray(), SpringBoneEditorLocalization.T("SpringBoneの有効状態を変更", "Change SpringBone Enabled State"));
                     foreach (var targetBone in targetBones)
                     {
                         targetBone.enabled = newEnabled;
@@ -68,7 +69,7 @@ namespace UTJ
                 RenderAngleLimitVisualization();
             }
 
-            showOriginalInspector = EditorGUILayout.Toggle("標準インスペクター表示", showOriginalInspector);
+            showOriginalInspector = EditorGUILayout.Toggle(SpringBoneEditorLocalization.T("標準インスペクター表示", "Show Default Inspector"), showOriginalInspector);
             GUILayout.Space(Spacing);
             if (showOriginalInspector)
             {
@@ -85,6 +86,54 @@ namespace UTJ
         private PropertySet[] propertySets;
         private bool showOriginalInspector = false;
         private Inspector3DRenderer renderer;
+        private SpringBoneEditorLanguage? localizedLanguage;
+
+        private void RebuildLocalizedData()
+        {
+            if (localizedLanguage == SpringBoneEditorLocalization.CurrentLanguage && propertySets != null)
+            {
+                return;
+            }
+
+            localizedLanguage = SpringBoneEditorLocalization.CurrentLanguage;
+
+            var forceProperties = new PropertyInfo[] {
+                new PropertyInfo("stiffnessForce", SpringBoneEditorLocalization.T("硬さ", "Stiffness")),
+                new PropertyInfo("dragForce", SpringBoneEditorLocalization.T("空気抵抗", "Drag")),
+                new PropertyInfo("springForce", SpringBoneEditorLocalization.T("重力", "Gravity")),
+                new PropertyInfo("windInfluence", SpringBoneEditorLocalization.T("風の影響値", "Wind Influence"))
+            };
+
+            var angleLimitProperties = new PropertyInfo[] {
+                new PropertyInfo("pivotNode", SpringBoneEditorLocalization.T("基点", "Pivot")),
+                new PropertyInfo("angularStiffness", SpringBoneEditorLocalization.T("回転の硬さ", "Angular Stiffness")),
+                new AngleLimitPropertyInfo("yAngleLimits", SpringBoneEditorLocalization.T("Y 軸角度制限", "Y Axis Angle Limits")),
+                new AngleLimitPropertyInfo("zAngleLimits", SpringBoneEditorLocalization.T("Z 軸角度制限", "Z Axis Angle Limits"))
+            };
+
+            var lengthLimitProperties = new PropertyInfo[] {
+                new PropertyInfo("lengthLimitTargets", SpringBoneEditorLocalization.T("ターゲット", "Targets"))
+            };
+
+            var collisionProperties = new PropertyInfo[] {
+                new PropertyInfo("radius", SpringBoneEditorLocalization.T("半径", "Radius")),
+                new PropertyInfo("sphereColliders", SpringBoneEditorLocalization.T("球体", "Sphere")),
+                new PropertyInfo("capsuleColliders", SpringBoneEditorLocalization.T("カプセル", "Capsule")),
+                new PropertyInfo("panelColliders", SpringBoneEditorLocalization.T("板", "Panel"))
+            };
+
+            propertySets = new PropertySet[] {
+                new PropertySet(SpringBoneEditorLocalization.T("力", "Forces"), forceProperties),
+                new PropertySet(SpringBoneEditorLocalization.T("角度制限", "Angle Limits"), angleLimitProperties),
+                new PropertySet(SpringBoneEditorLocalization.T("距離制限", "Length Limits"), lengthLimitProperties),
+                new PropertySet(SpringBoneEditorLocalization.T("当たり判定", "Collision"), collisionProperties),
+            };
+
+            foreach (var set in propertySets)
+            {
+                set.Initialize(serializedObject);
+            }
+        }
 
         private void RenderAngleLimits
         (
@@ -134,8 +183,8 @@ namespace UTJ
             
             GUILayout.BeginVertical("box");
             GUILayout.BeginHorizontal();
-            GUILayout.Label("Y 軸角度制限");
-            GUILayout.Label("Z 軸角度制限");
+            GUILayout.Label(SpringBoneEditorLocalization.T("Y 軸角度制限", "Y Axis Angle Limits"));
+            GUILayout.Label(SpringBoneEditorLocalization.T("Z 軸角度制限", "Z Axis Angle Limits"));
             GUILayout.EndHorizontal();
             EditorGUILayout.Space();
             const float DefaultRectHeight = 100f;
@@ -228,43 +277,7 @@ namespace UTJ
         private void OnEnable()
         {
             InitializeData();
-
-            var forceProperties = new PropertyInfo[] {
-                new PropertyInfo("stiffnessForce", "硬さ"),
-                new PropertyInfo("dragForce", "空気抵抗"),
-                new PropertyInfo("springForce", "重力"),
-                new PropertyInfo("windInfluence", "風の影響値")
-            };
-
-            var angleLimitProperties = new PropertyInfo[] {
-                new PropertyInfo("pivotNode", "基点"),
-                new PropertyInfo("angularStiffness", "回転の硬さ"),
-                new AngleLimitPropertyInfo("yAngleLimits", "Y 軸角度制限"),
-                new AngleLimitPropertyInfo("zAngleLimits", "Z 軸角度制限")
-            };
-
-            var lengthLimitProperties = new PropertyInfo[] {
-                new PropertyInfo("lengthLimitTargets", "ターゲット")
-            };
-
-            var collisionProperties = new PropertyInfo[] {
-                new PropertyInfo("radius", "半径"),
-                new PropertyInfo("sphereColliders", "球体"),
-                new PropertyInfo("capsuleColliders", "カプセル"),
-                new PropertyInfo("panelColliders", "板")
-            };
-
-            propertySets = new PropertySet[] {
-                new PropertySet("力", forceProperties), 
-                new PropertySet("角度制限", angleLimitProperties),
-                new PropertySet("距離制限", lengthLimitProperties),
-                new PropertySet("当たり判定", collisionProperties),
-            };
-
-            foreach (var set in propertySets)
-            {
-                set.Initialize(serializedObject);
-            }
+            RebuildLocalizedData();
         }
 
         private static void SelectSpringManager(SpringBone bone)

@@ -53,7 +53,7 @@ namespace UTJ
                     }
                     else
                     {
-                        Debug.LogWarning("ダイナミクス骨が見つかりません: " + boneName);
+                        Debug.LogWarning(SpringBoneEditorLocalization.Format("ダイナミクス骨が見つかりません: {0}", "Dynamics bone not found: {0}", boneName));
                     }
                 }
                 return dynamicsBones;

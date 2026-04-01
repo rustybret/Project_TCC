@@ -6,10 +6,13 @@ namespace UTJ
 {
     public class SetObjectParentWindow : EditorWindow
     {
-        [MenuItem("UTJ/親子付け")]
+        private const string MenuItemPath = "UTJ/Set Parent/Open Window";
+
+        [MenuItem(MenuItemPath)]
         public static void ShowWindow()
         {
-            GetWindow<SetObjectParentWindow>("親子付け");
+            var window = GetWindow<SetObjectParentWindow>();
+            window.titleContent = SpringBoneEditorLocalization.Content("親子付け", "Set Parent");
         }
 
         // private
@@ -30,10 +33,11 @@ namespace UTJ
 
         private void OnGUI()
         {
+            titleContent = SpringBoneEditorLocalization.Content("親子付け", "Set Parent");
             EditorGUILayout.Space();
-            newParent = EditorGUILayout.ObjectField("新しい親", newParent, typeof(Transform), true) as Transform;
+            newParent = EditorGUILayout.ObjectField(SpringBoneEditorLocalization.T("新しい親", "New Parent"), newParent, typeof(Transform), true) as Transform;
             EditorGUILayout.Space();
-            if (GUILayout.Button("親子付け"))
+            if (GUILayout.Button(SpringBoneEditorLocalization.T("親子付け", "Set Parent")))
             {
                 ReparentSelectedObjects();
             }
