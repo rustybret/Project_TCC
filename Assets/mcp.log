@@ -234,3 +234,24 @@
 {"ts":"2026-03-26T13:48:18.073Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":1,"params":{}}
 {"ts":"2026-03-26T13:48:18.171Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":1,"params":{}}
 {"ts":"2026-03-26T13:49:02.677Z","tool":"execute_menu_item","type":"tool","status":"SUCCESS","ms":33206,"params":{"menuPath":"TCC/Validate All Scenes (Open Only)"}}
+{"ts":"2026-03-30T01:33:28.231Z","event":"session_start","unity":"6000.4.0f1"}
+{"ts":"2026-03-30T01:33:28.230Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":3,"params":{}}
+{"ts":"2026-03-30T01:33:28.331Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":5,"params":{}}
+{"ts":"2026-03-30T01:33:36.826Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:36.926Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:37.127Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:37.326Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:37.427Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:37.526Z","tool":"get_editor_state","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:37.727Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:37.926Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:38.127Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:38.227Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:38.426Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:38.626Z","tool":"get_project_info","type":"resource","status":"SUCCESS","ms":0,"params":{}}
+{"ts":"2026-03-30T01:33:38.739Z","tool":"manage_scene","type":"tool","status":"SUCCESS","ms":12,"action":"get_loaded_scenes","params":{"action":"get_loaded_scenes"}}
+{"ts":"2026-03-30T01:33:38.928Z","tool":"manage_scene","type":"tool","status":"SUCCESS","ms":1,"action":"get_active","params":{"action":"get_active"}}
+{"ts":"2026-03-30T01:33:39.138Z","tool":"find_gameobjects","type":"tool","status":"SUCCESS","ms":11,"params":{"searchMethod":"by_name","searchTerm":"BaseCanvas","includeInactive":true,"pageSize":50,"cursor":0}}
+{"ts":"2026-03-30T01:33:39.230Z","tool":"find_gameobjects","type":"tool","status":"SUCCESS","ms":3,"params":{"searchMethod":"by_name","searchTerm":"MainMenuCanvas","includeInactive":true,"pageSize":50,"cursor":0}}
+{"ts":"2026-03-30T01:33:39.431Z","tool":"find_gameobjects","type":"tool","status":"SUCCESS","ms":4,"params":{"searchMethod":"by_name","searchTerm":"RaidCanvas","includeInactive":true,"pageSize":50,"cursor":0}}
+{"ts":"2026-03-30T01:33:39.531Z","tool":"find_gameobjects","type":"tool","status":"SUCCESS","ms":4,"params":{"searchMethod":"by_name","searchTerm":"EventSystem","includeInactive":true,"pageSize":50,"cursor":0}}
