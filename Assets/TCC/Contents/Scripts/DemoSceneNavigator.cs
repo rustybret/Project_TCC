@@ -7,6 +7,15 @@ using UnityEngine.ResourceManagement.ResourceProviders;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
+#endif
+
+#if CINEMACHINE_UNITY_INPUTSYSTEM
+using Cinemachine;
+#endif
+
 namespace TCC.Demo
 {
     [DefaultExecutionOrder(-1000)]
@@ -42,6 +51,10 @@ namespace TCC.Demo
 
         private void OnEnable()
         {
+#if CINEMACHINE_UNITY_INPUTSYSTEM && ENABLE_INPUT_SYSTEM
+            CinemachineCore.GetInputAxis = ReadCinemachineAxis;
+#endif
+
             SceneManager.activeSceneChanged += OnActiveSceneChanged;
             SceneManager.sceneLoaded += OnSceneLoaded;
         }
@@ -55,6 +68,31 @@ namespace TCC.Demo
         {
             SceneManager.activeSceneChanged -= OnActiveSceneChanged;
             SceneManager.sceneLoaded -= OnSceneLoaded;
+        }
+
+        private void Update()
+        {
+#if ENABLE_INPUT_SYSTEM
+            if (_isLoading || _registry == null)
+            {
+                return;
+            }
+
+            var keyboard = Keyboard.current;
+            if (keyboard == null)
+            {
+                return;
+            }
+
+            if (keyboard.pKey.wasPressedThisFrame)
+            {
+                LoadPreviousScene();
+            }
+            else if (keyboard.nKey.wasPressedThisFrame)
+            {
+                LoadNextScene();
+            }
+#endif
         }
 
         private void OnActiveSceneChanged(Scene _, Scene next)
@@ -77,20 +115,42 @@ namespace TCC.Demo
                 return;
             }
 
-            if (!_registry.Contains(scene))
+            if (!TryGetNavigationScene(scene, out var navigationScene))
             {
                 return;
             }
 
-            EnsureEventSystem(scene);
+            EnsureEventSystem(navigationScene);
 
-            var canvas = FindOverlayCanvas(scene);
+            var canvas = FindOverlayCanvas(navigationScene);
             if (canvas == null)
             {
-                canvas = CreateOverlayCanvas(scene);
+                canvas = CreateOverlayCanvas(navigationScene);
             }
 
-            CreateNavigationUi(canvas.transform, scene);
+            CreateNavigationUi(canvas.transform, navigationScene);
+        }
+
+        private bool TryGetNavigationScene(Scene scene, out Scene navigationScene)
+        {
+            if (_registry.Contains(scene))
+            {
+                navigationScene = scene;
+                return true;
+            }
+
+            for (var i = 0; i < SceneManager.sceneCount; i++)
+            {
+                var candidate = SceneManager.GetSceneAt(i);
+                if (candidate.isLoaded && _registry.Contains(candidate))
+                {
+                    navigationScene = candidate;
+                    return true;
+                }
+            }
+
+            navigationScene = default;
+            return false;
         }
 
         private void DestroyExistingUi()
@@ -116,20 +176,69 @@ namespace TCC.Demo
                     existing = systems[0];
                 }
             }
-            
+
             if (existing == null)
             {
                 var eventSystem = new GameObject("EventSystem");
                 SceneManager.MoveGameObjectToScene(eventSystem, scene);
                 eventSystem.AddComponent<EventSystem>();
-                
+
 #if ENABLE_INPUT_SYSTEM
-                eventSystem.AddComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
+                eventSystem.AddComponent<InputSystemUIInputModule>();
 #else
                 eventSystem.AddComponent<StandaloneInputModule>();
 #endif
+
+                return;
             }
+
+#if ENABLE_INPUT_SYSTEM
+            var standaloneInputModule = existing.GetComponent<StandaloneInputModule>();
+            if (standaloneInputModule != null)
+            {
+                standaloneInputModule.enabled = false;
+                Destroy(standaloneInputModule);
+            }
+
+            if (existing.GetComponent<InputSystemUIInputModule>() == null)
+            {
+                existing.gameObject.AddComponent<InputSystemUIInputModule>();
+            }
+#endif
         }
+
+#if CINEMACHINE_UNITY_INPUTSYSTEM && ENABLE_INPUT_SYSTEM
+        private static float ReadCinemachineAxis(string axisName)
+        {
+            if (string.IsNullOrEmpty(axisName))
+            {
+                return 0f;
+            }
+
+            var mouse = Mouse.current;
+            if (mouse == null)
+            {
+                return 0f;
+            }
+
+            if (string.Equals(axisName, "Mouse X", StringComparison.Ordinal))
+            {
+                return mouse.delta.ReadValue().x;
+            }
+
+            if (string.Equals(axisName, "Mouse Y", StringComparison.Ordinal))
+            {
+                return mouse.delta.ReadValue().y;
+            }
+
+            if (string.Equals(axisName, "Mouse ScrollWheel", StringComparison.Ordinal))
+            {
+                return mouse.scroll.ReadValue().y;
+            }
+
+            return 0f;
+        }
+#endif
 
         private static Canvas FindOverlayCanvas(Scene scene)
         {
@@ -234,7 +343,9 @@ namespace TCC.Demo
 
         private void LoadPreviousScene()
         {
-            if (_registry != null && _registry.TryGetAdjacent(SceneManager.GetActiveScene(), -1, out var entry))
+            if (_registry != null
+                && TryGetNavigationScene(SceneManager.GetActiveScene(), out var navigationScene)
+                && _registry.TryGetAdjacent(navigationScene, -1, out var entry))
             {
                 StartSceneLoad(entry);
             }
@@ -242,7 +353,9 @@ namespace TCC.Demo
 
         private void LoadNextScene()
         {
-            if (_registry != null && _registry.TryGetAdjacent(SceneManager.GetActiveScene(), 1, out var entry))
+            if (_registry != null
+                && TryGetNavigationScene(SceneManager.GetActiveScene(), out var navigationScene)
+                && _registry.TryGetAdjacent(navigationScene, 1, out var entry))
             {
                 StartSceneLoad(entry);
             }
