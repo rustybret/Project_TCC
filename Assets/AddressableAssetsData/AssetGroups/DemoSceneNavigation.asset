@@ -1,0 +1,308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: DemoSceneNavigation
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: DemoSceneNavigation
+  m_GUID: 803dfda1ef7684d4ca88294b2f83d5b7
+  m_SerializeEntries:
+  - m_GUID: 00c04e3e17a1a4a43bc794425c37bb43
+    m_Address: UC-03-08_WallJump
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 05aea080780a0b24f853f409f7f03758
+    m_Address: UC-03-06_Sliding
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12b534a3ba97b5a42a6b53d753ec8b78
+    m_Address: UC-04-04_WeaponChange_and_Reload
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12eefd535f002c34f8523749558b9016
+    m_Address: UC-01-04_Move_and_DoubleJump
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15911e2355cef914ebaec30ac805dd06
+    m_Address: UC-02-01B_Simple_LookAt_and_Trace
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ffbdfae4fd7af741bc42184c167a572
+    m_Address: UC-05-03_ScoreSystem(RigidBodyBrain)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23a4988813288574881771951027faef
+    m_Address: UC-09-01_MaterialPropertyBlock
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f4a7eaf478bc7f4290ee53528012d7e
+    m_Address: UC-04-02_Fire(Object Pool)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f7895e1e0f756f4a8d937635fd80459
+    m_Address: UC-06-06_Indicator(EnemySearch)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35d53bd4d83e05c4d814000c6648510b
+    m_Address: UC-06-10_LifeBar(ObjectPooling)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37887752500b017438126723e7f92a90
+    m_Address: UC-09-03_MetroidVania
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ad8f1194d341a748a43e3a206b44b9b
+    m_Address: UC-06-02A_MessageBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3bd4ea4da2d4aed4caef456f0937e74d
+    m_Address: UC-07-01_SceneLoader_Introduction
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d72ee2e792535c49ba687c6e4a57cec
+    m_Address: UC-03-05_Down_and_Wakeup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 433866177e298cf46881821b2252af8b
+    m_Address: UC-02-03_Cinemachine_TPS_Control
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ac5d14bc0341b940b6f01198e363560
+    m_Address: UC-09-07_CubePuzzle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54e4f4b9492b57a4da65c74448735e3f
+    m_Address: UC-05-04_FlagSystem(RigidBodyBrain)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64517f204fda070459fa609a26910e31
+    m_Address: UC-08-01B_Save_and_Load_Function
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66330eec0ddb5d94aa147f195a816a95
+    m_Address: UC-04-01_RifleControl(IK Brain)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ae529a164cb06e4eb9ad9debc77f78d
+    m_Address: UC-05-01B_Platform(RigidBodyBrain)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d6c9ecb25d48de4f88badd7c7f36460
+    m_Address: UC-02-04_Cinemachine_2D_Control
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f9071f75b4d0b54e8a1033f25aab9ba
+    m_Address: UC-01-01_Walk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 759a99affb6618c44abc86e95a157af5
+    m_Address: UC-03-03_Attack_and_Guard
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8389e584936cbea44a194207b876329d
+    m_Address: UC-04-03_Hit
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9115767c6b5557b46bbbcedfa03ac6eb
+    m_Address: UC-03-10_Ambrella(Gravity)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91418f33b37d309498762bff85a30673
+    m_Address: UC-03-07_AerialKick
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9840f62ed37959f439d30b4686af464d
+    m_Address: UC-01-05_Move_Jump_Crouch
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b514d7f0dd45d442b0602038aa27628
+    m_Address: UC-05-02_CheckpointSystem(RigidBodyBrain)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d9fa1faa782552498fa76f7d1766021
+    m_Address: UC-06-08_ShowInputKeys
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ec9b550de8db1b40afc839a5ab301d7
+    m_Address: UC-07-02_SceneLoader_Function
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0b38f21ca57d4a81a60ae3bad91196c
+    m_Address: UC-05-01A_Platform(CharacterBrain)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b343aa6696abbd043a3a5efaa1044598
+    m_Address: UC-02-01A_Simple_LookAt
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4f285c2de1208245bd0afd5e77c94a2
+    m_Address: UC-01-03_Move_and_Jump
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba19959e7e1d86348afa742ad16cb94b
+    m_Address: UC-05-05_MobSystem1(MovePositionControl)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb2f314ad0fa3154d9af7e8027553f0b
+    m_Address: UC-06-02B_MessageBoxEX
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bca80796e2c134c48b160faf46421f94
+    m_Address: UC-06-03_LifeBar
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd6a60a5bd4f1b04890abfabc1897ba9
+    m_Address: UC-06-05_Minimap
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1502a94e70fa2d4fae9ac9814837cd0
+    m_Address: UC-01-02_Walk_and_Run
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1f8389c4a988124aa9d802d56258d74
+    m_Address: UC-06-09_IndicatorPin(GameObjectPooling)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2938bccc44f245488e06b2d48a76c41
+    m_Address: UC-09-04_2D 3D
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c43fe1f8431e8cf4ea6fbd0c7070b55e
+    m_Address: UC-02-02_Cinemachine_LookAt
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5fc951aa12c5464faaeeae2ee79a905
+    m_Address: UC-06-01_SimpleText
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7dc55716dec51b4498cb6d7aaa1869e
+    m_Address: UC-06-04_StaminaBar
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca53e5cf7517c6149b77f1fa5ab07d1f
+    m_Address: UC-05-06_MobSystem2(SightCheck)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cad1e11dec72e4c49a81f227fad217ac
+    m_Address: UC-09-05_Drone
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd08bf0b33f37a348971aea45f7a8f09
+    m_Address: UC-03-09_Elude_and_Climb
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd87987c42df3d847a2cdd980ada7744
+    m_Address: UC-06-07_Indicator(PopUp)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d05578a71477b5b4eba6ffc901313c82
+    m_Address: UC-01-06_TwinStick_Control
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9cf1c3ebc73578499cbfd3bb5864d0c
+    m_Address: UC-09-02B_DungeonCrawl(Advanced)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9d4ab09c1af5134e92256501333d8fd
+    m_Address: UC-03-04_Damage_and_Dodge
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddfc428633dcec444a288db0c30cf7f0
+    m_Address: UC-03-02_Rolling(TPS)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de5b20ad27654f849b18f960870eb9ae
+    m_Address: UC-05-08_SequentialCollisionDetector
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0fc8e7a88775e14ea56228b40af7677
+    m_Address: UC-08-02_Save_and_Load_Advanced
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1567d32014586249a9720df00b4fc56
+    m_Address: UC-03-01_Dash
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f15e76275f8647340a62d2f505dc490a
+    m_Address: UC-05-07_MobSystem3(ManualControl)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f30fab33e55ba4a568aa2846d3e5da0a
+    m_Address: UC-09-02A_DungeonCrawl(Cycle)
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe335293832806145a97122c005448a7
+    m_Address: UC-08-01A_Save_and_Load_Basic
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 7839b1d77868b4aa9ada60b03f2a55ef, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 88012f82ba2584d58bf7005760dd1e0a, type: 2}
+    - {fileID: 11400000, guid: 9a582e5a88b514b28bf4c4f4dd4520dd, type: 2}

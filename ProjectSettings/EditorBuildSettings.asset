@@ -4,8 +4,178 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/TCC/Scenes/01_Move/UC-01-01_Walk.unity
+    guid: 6f9071f75b4d0b54e8a1033f25aab9ba
+  - enabled: 1
+    path: Assets/TCC/Scenes/01_Move/UC-01-02_Walk_and_Run.unity
+    guid: c1502a94e70fa2d4fae9ac9814837cd0
+  - enabled: 1
+    path: Assets/TCC/Scenes/01_Move/UC-01-03_Move_and_Jump.unity
+    guid: b4f285c2de1208245bd0afd5e77c94a2
+  - enabled: 1
+    path: Assets/TCC/Scenes/01_Move/UC-01-04_Move_and_DoubleJump.unity
+    guid: 12eefd535f002c34f8523749558b9016
+  - enabled: 1
+    path: Assets/TCC/Scenes/01_Move/UC-01-05_Move_Jump_Crouch.unity
+    guid: 9840f62ed37959f439d30b4686af464d
+  - enabled: 1
+    path: Assets/TCC/Scenes/01_Move/UC-01-06_TwinStick_Control.unity
+    guid: d05578a71477b5b4eba6ffc901313c82
+  - enabled: 1
+    path: Assets/TCC/Scenes/02_Camera/UC-02-01A_Simple_LookAt.unity
+    guid: b343aa6696abbd043a3a5efaa1044598
+  - enabled: 1
+    path: Assets/TCC/Scenes/02_Camera/UC-02-01B_Simple_LookAt_and_Trace.unity
+    guid: 15911e2355cef914ebaec30ac805dd06
+  - enabled: 1
+    path: Assets/TCC/Scenes/02_Camera/UC-02-02_Cinemachine_LookAt.unity
+    guid: c43fe1f8431e8cf4ea6fbd0c7070b55e
+  - enabled: 1
+    path: Assets/TCC/Scenes/02_Camera/UC-02-03_Cinemachine_TPS_Control.unity
+    guid: 433866177e298cf46881821b2252af8b
+  - enabled: 1
+    path: Assets/TCC/Scenes/02_Camera/UC-02-04_Cinemachine_2D_Control.unity
+    guid: 6d6c9ecb25d48de4f88badd7c7f36460
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-01_Dash.unity
+    guid: f1567d32014586249a9720df00b4fc56
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-02_Rolling(TPS).unity
+    guid: ddfc428633dcec444a288db0c30cf7f0
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-03_Attack_and_Guard.unity
+    guid: 759a99affb6618c44abc86e95a157af5
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-04_Damage_and_Dodge.unity
+    guid: d9d4ab09c1af5134e92256501333d8fd
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-05_Down_and_Wakeup.unity
+    guid: 3d72ee2e792535c49ba687c6e4a57cec
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-06_Sliding.unity
+    guid: 05aea080780a0b24f853f409f7f03758
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-07_AerialKick.unity
+    guid: 91418f33b37d309498762bff85a30673
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-08_WallJump.unity
+    guid: 00c04e3e17a1a4a43bc794425c37bb43
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-09_Elude_and_Climb.unity
+    guid: cd08bf0b33f37a348971aea45f7a8f09
+  - enabled: 1
+    path: Assets/TCC/Scenes/03_Action/UC-03-10_Ambrella(Gravity).unity
+    guid: 9115767c6b5557b46bbbcedfa03ac6eb
+  - enabled: 1
+    path: Assets/TCC/Scenes/04_Shooter/UC-04-01_RifleControl(IK Brain).unity
+    guid: 66330eec0ddb5d94aa147f195a816a95
+  - enabled: 1
+    path: Assets/TCC/Scenes/04_Shooter/UC-04-02_Fire(Object Pool).unity
+    guid: 2f4a7eaf478bc7f4290ee53528012d7e
+  - enabled: 1
+    path: Assets/TCC/Scenes/04_Shooter/UC-04-03_Hit.unity
+    guid: 8389e584936cbea44a194207b876329d
+  - enabled: 1
+    path: Assets/TCC/Scenes/04_Shooter/UC-04-04_WeaponChange_and_Reload.unity
+    guid: 12b534a3ba97b5a42a6b53d753ec8b78
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-01A_Platform(CharacterBrain).unity
+    guid: b0b38f21ca57d4a81a60ae3bad91196c
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-01B_Platform(RigidBodyBrain).unity
+    guid: 6ae529a164cb06e4eb9ad9debc77f78d
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-02_CheckpointSystem(RigidBodyBrain).unity
+    guid: 9b514d7f0dd45d442b0602038aa27628
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-03_ScoreSystem(RigidBodyBrain).unity
+    guid: 1ffbdfae4fd7af741bc42184c167a572
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-04_FlagSystem(RigidBodyBrain).unity
+    guid: 54e4f4b9492b57a4da65c74448735e3f
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-05_MobSystem1(MovePositionControl).unity
+    guid: ba19959e7e1d86348afa742ad16cb94b
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-06_MobSystem2(SightCheck).unity
+    guid: ca53e5cf7517c6149b77f1fa5ab07d1f
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-07_MobSystem3(ManualControl).unity
+    guid: f15e76275f8647340a62d2f505dc490a
+  - enabled: 1
+    path: Assets/TCC/Scenes/05_Mechanics/UC-05-08_SequentialCollisionDetector.unity
+    guid: de5b20ad27654f849b18f960870eb9ae
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-01_SimpleText.unity
+    guid: c5fc951aa12c5464faaeeae2ee79a905
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-02A_MessageBox.unity
+    guid: 3ad8f1194d341a748a43e3a206b44b9b
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-02B_MessageBoxEX.unity
+    guid: bb2f314ad0fa3154d9af7e8027553f0b
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-03_LifeBar.unity
+    guid: bca80796e2c134c48b160faf46421f94
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-04_StaminaBar.unity
+    guid: c7dc55716dec51b4498cb6d7aaa1869e
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-05_Minimap.unity
+    guid: bd6a60a5bd4f1b04890abfabc1897ba9
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-06_Indicator(EnemySearch).unity
+    guid: 2f7895e1e0f756f4a8d937635fd80459
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-07_Indicator(PopUp).unity
+    guid: cd87987c42df3d847a2cdd980ada7744
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-08_ShowInputKeys.unity
+    guid: 9d9fa1faa782552498fa76f7d1766021
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-09_IndicatorPin(GameObjectPooling).unity
+    guid: c1f8389c4a988124aa9d802d56258d74
+  - enabled: 1
+    path: Assets/TCC/Scenes/06_UI/UC-06-10_LifeBar(ObjectPooling).unity
+    guid: 35d53bd4d83e05c4d814000c6648510b
+  - enabled: 1
+    path: Assets/TCC/Scenes/07_Scene/UC-07-01_SceneLoader_Introduction.unity
+    guid: 3bd4ea4da2d4aed4caef456f0937e74d
+  - enabled: 1
+    path: Assets/TCC/Scenes/07_Scene/UC-07-02_SceneLoader_Function.unity
+    guid: 9ec9b550de8db1b40afc839a5ab301d7
+  - enabled: 1
+    path: Assets/TCC/Scenes/08_Cycle/UC-08-01A_Save_and_Load_Basic.unity
+    guid: fe335293832806145a97122c005448a7
+  - enabled: 1
+    path: Assets/TCC/Scenes/08_Cycle/UC-08-01B_Save_and_Load_Function.unity
+    guid: 64517f204fda070459fa609a26910e31
+  - enabled: 1
+    path: Assets/TCC/Scenes/08_Cycle/UC-08-02_Save_and_Load_Advanced.unity
+    guid: f0fc8e7a88775e14ea56228b40af7677
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-01_MaterialPropertyBlock.unity
+    guid: 23a4988813288574881771951027faef
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-02A_DungeonCrawl(Cycle).unity
+    guid: f30fab33e55ba4a568aa2846d3e5da0a
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-02B_DungeonCrawl(Advanced).unity
+    guid: d9cf1c3ebc73578499cbfd3bb5864d0c
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-03_MetroidVania.unity
+    guid: 37887752500b017438126723e7f92a90
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-04_2D 3D.unity
+    guid: c2938bccc44f245488e06b2d48a76c41
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-05_Drone.unity
+    guid: cad1e11dec72e4c49a81f227fad217ac
+  - enabled: 1
+    path: Assets/TCC/Scenes/09_Additional Samples/UC-09-07_CubePuzzle.unity
+    guid: 4ac5d14bc0341b940b6f01198e363560
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 6ba09a1e263bc4b338364dbb56d3b6bd, type: 2}
     com.unity.input.settings: {fileID: 11400000, guid: 03c58a100ca87ff4e90370551419f8e0, type: 2}
-  m_UseUCBPForAssetBundles: 0

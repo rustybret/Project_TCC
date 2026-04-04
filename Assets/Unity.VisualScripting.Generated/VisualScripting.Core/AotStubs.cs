@@ -34,6 +34,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Animator.op_Implicit
 	// UnityEngine.Animator.op_Equality
 	// UnityEngine.Animator.op_Inequality
+	// UnityEngine.StateMachineBehaviour.op_Implicit
+	// UnityEngine.StateMachineBehaviour.op_Equality
+	// UnityEngine.StateMachineBehaviour.op_Inequality
 	// UnityEngine.Animation.op_Implicit
 	// UnityEngine.Animation.op_Equality
 	// UnityEngine.Animation.op_Inequality
@@ -115,6 +118,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.WebCamTexture.op_Implicit
 	// UnityEngine.WebCamTexture.op_Equality
 	// UnityEngine.WebCamTexture.op_Inequality
+	// UnityEngine.Audio.AudioResource.op_Implicit
+	// UnityEngine.Audio.AudioResource.op_Equality
+	// UnityEngine.Audio.AudioResource.op_Inequality
 	// UnityEngine.Audio.AudioMixer.op_Implicit
 	// UnityEngine.Audio.AudioMixer.op_Equality
 	// UnityEngine.Audio.AudioMixer.op_Inequality
@@ -127,6 +133,12 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Cloth.op_Implicit
 	// UnityEngine.Cloth.op_Equality
 	// UnityEngine.Cloth.op_Inequality
+	// UnityEngine.SpriteRenderer.op_Implicit
+	// UnityEngine.SpriteRenderer.op_Equality
+	// UnityEngine.SpriteRenderer.op_Inequality
+	// UnityEngine.Sprite.op_Implicit
+	// UnityEngine.Sprite.op_Equality
+	// UnityEngine.Sprite.op_Inequality
 	// UnityEngine.Camera.op_Implicit
 	// UnityEngine.Camera.op_Equality
 	// UnityEngine.Camera.op_Inequality
@@ -149,6 +161,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.BillboardRenderer.op_Implicit
 	// UnityEngine.BillboardRenderer.op_Equality
 	// UnityEngine.BillboardRenderer.op_Inequality
+	// UnityEngine.D3D12DeviceFilterLists.op_Implicit
+	// UnityEngine.D3D12DeviceFilterLists.op_Equality
+	// UnityEngine.D3D12DeviceFilterLists.op_Inequality
 	// UnityEngine.LightmapSettings.op_Implicit
 	// UnityEngine.LightmapSettings.op_Equality
 	// UnityEngine.LightmapSettings.op_Inequality
@@ -194,9 +209,6 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.LensFlare.op_Implicit
 	// UnityEngine.LensFlare.op_Equality
 	// UnityEngine.LensFlare.op_Inequality
-	// UnityEngine.Light.op_Implicit
-	// UnityEngine.Light.op_Equality
-	// UnityEngine.Light.op_Inequality
 	// UnityEngine.Skybox.op_Implicit
 	// UnityEngine.Skybox.op_Equality
 	// UnityEngine.Skybox.op_Inequality
@@ -212,6 +224,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.MeshRenderer.op_Implicit
 	// UnityEngine.MeshRenderer.op_Equality
 	// UnityEngine.MeshRenderer.op_Inequality
+	// UnityEngine.Light.op_Implicit
+	// UnityEngine.Light.op_Equality
+	// UnityEngine.Light.op_Inequality
 	// UnityEngine.LightProbeGroup.op_Implicit
 	// UnityEngine.LightProbeGroup.op_Equality
 	// UnityEngine.LightProbeGroup.op_Inequality
@@ -245,8 +260,12 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.CustomRenderTexture.op_Implicit
 	// UnityEngine.CustomRenderTexture.op_Equality
 	// UnityEngine.CustomRenderTexture.op_Inequality
+	// UnityEngine.VulkanDeviceFilterLists.op_Implicit
+	// UnityEngine.VulkanDeviceFilterLists.op_Equality
+	// UnityEngine.VulkanDeviceFilterLists.op_Inequality
 	// UnityEngine.Color.op_Addition
 	// UnityEngine.Color.op_Subtraction
+	// UnityEngine.Color.op_Multiply
 	// UnityEngine.Color.op_Multiply
 	// UnityEngine.Color.op_Multiply
 	// UnityEngine.Color.op_Multiply
@@ -333,29 +352,38 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Transform.op_Implicit
 	// UnityEngine.Transform.op_Equality
 	// UnityEngine.Transform.op_Inequality
-	// UnityEngine.SpriteRenderer.op_Implicit
-	// UnityEngine.SpriteRenderer.op_Equality
-	// UnityEngine.SpriteRenderer.op_Inequality
-	// UnityEngine.Sprite.op_Implicit
-	// UnityEngine.Sprite.op_Equality
-	// UnityEngine.Sprite.op_Inequality
-	// UnityEngine.U2D.SpriteAtlas.op_Implicit
-	// UnityEngine.U2D.SpriteAtlas.op_Equality
-	// UnityEngine.U2D.SpriteAtlas.op_Inequality
 	// UnityEngine.SceneManagement.Scene.op_Equality
 	// UnityEngine.SceneManagement.Scene.op_Inequality
 	// UnityEngine.Networking.PlayerConnection.PlayerConnection.op_Implicit
 	// UnityEngine.Networking.PlayerConnection.PlayerConnection.op_Equality
 	// UnityEngine.Networking.PlayerConnection.PlayerConnection.op_Inequality
-	// UnityEngine.Rendering.GraphicsSettings.op_Implicit
-	// UnityEngine.Rendering.GraphicsSettings.op_Equality
-	// UnityEngine.Rendering.GraphicsSettings.op_Inequality
-	// UnityEngine.Rendering.RayTracingShader.op_Implicit
-	// UnityEngine.Rendering.RayTracingShader.op_Equality
-	// UnityEngine.Rendering.RayTracingShader.op_Inequality
+	// UnityEngine.Playables.PlayableAsset.op_Implicit
+	// UnityEngine.Playables.PlayableAsset.op_Equality
+	// UnityEngine.Playables.PlayableAsset.op_Inequality
 	// UnityEngine.Rendering.SortingGroup.op_Implicit
 	// UnityEngine.Rendering.SortingGroup.op_Equality
 	// UnityEngine.Rendering.SortingGroup.op_Inequality
+	// UnityEngine.Rendering.GraphicsSettings.op_Implicit
+	// UnityEngine.Rendering.GraphicsSettings.op_Equality
+	// UnityEngine.Rendering.GraphicsSettings.op_Inequality
+	// UnityEngine.Rendering.RenderPipelineAsset.op_Implicit
+	// UnityEngine.Rendering.RenderPipelineAsset.op_Equality
+	// UnityEngine.Rendering.RenderPipelineAsset.op_Inequality
+	// UnityEngine.Rendering.RenderPipelineGlobalSettings.op_Implicit
+	// UnityEngine.Rendering.RenderPipelineGlobalSettings.op_Equality
+	// UnityEngine.Rendering.RenderPipelineGlobalSettings.op_Inequality
+	// UnityEngine.Rendering.RayTracingShader.op_Implicit
+	// UnityEngine.Rendering.RayTracingShader.op_Equality
+	// UnityEngine.Rendering.RayTracingShader.op_Inequality
+	// UnityEngine.Experimental.Rendering.GraphicsStateCollection.op_Implicit
+	// UnityEngine.Experimental.Rendering.GraphicsStateCollection.op_Equality
+	// UnityEngine.Experimental.Rendering.GraphicsStateCollection.op_Inequality
+	// UnityEngine.U2D.Light2DBase.op_Implicit
+	// UnityEngine.U2D.Light2DBase.op_Equality
+	// UnityEngine.U2D.Light2DBase.op_Inequality
+	// UnityEngine.U2D.SpriteAtlas.op_Implicit
+	// UnityEngine.U2D.SpriteAtlas.op_Equality
+	// UnityEngine.U2D.SpriteAtlas.op_Inequality
 	// UnityEngine.Playables.PlayableDirector.op_Implicit
 	// UnityEngine.Playables.PlayableDirector.op_Equality
 	// UnityEngine.Playables.PlayableDirector.op_Inequality
@@ -374,51 +402,51 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.ArticulationBody.op_Implicit
 	// UnityEngine.ArticulationBody.op_Equality
 	// UnityEngine.ArticulationBody.op_Inequality
-	// UnityEngine.PhysicMaterial.op_Implicit
-	// UnityEngine.PhysicMaterial.op_Equality
-	// UnityEngine.PhysicMaterial.op_Inequality
-	// UnityEngine.Rigidbody.op_Implicit
-	// UnityEngine.Rigidbody.op_Equality
-	// UnityEngine.Rigidbody.op_Inequality
-	// UnityEngine.Collider.op_Implicit
-	// UnityEngine.Collider.op_Equality
-	// UnityEngine.Collider.op_Inequality
-	// UnityEngine.CharacterController.op_Implicit
-	// UnityEngine.CharacterController.op_Equality
-	// UnityEngine.CharacterController.op_Inequality
-	// UnityEngine.MeshCollider.op_Implicit
-	// UnityEngine.MeshCollider.op_Equality
-	// UnityEngine.MeshCollider.op_Inequality
-	// UnityEngine.CapsuleCollider.op_Implicit
-	// UnityEngine.CapsuleCollider.op_Equality
-	// UnityEngine.CapsuleCollider.op_Inequality
 	// UnityEngine.BoxCollider.op_Implicit
 	// UnityEngine.BoxCollider.op_Equality
 	// UnityEngine.BoxCollider.op_Inequality
-	// UnityEngine.SphereCollider.op_Implicit
-	// UnityEngine.SphereCollider.op_Equality
-	// UnityEngine.SphereCollider.op_Inequality
-	// UnityEngine.ConstantForce.op_Implicit
-	// UnityEngine.ConstantForce.op_Equality
-	// UnityEngine.ConstantForce.op_Inequality
-	// UnityEngine.Joint.op_Implicit
-	// UnityEngine.Joint.op_Equality
-	// UnityEngine.Joint.op_Inequality
-	// UnityEngine.HingeJoint.op_Implicit
-	// UnityEngine.HingeJoint.op_Equality
-	// UnityEngine.HingeJoint.op_Inequality
-	// UnityEngine.SpringJoint.op_Implicit
-	// UnityEngine.SpringJoint.op_Equality
-	// UnityEngine.SpringJoint.op_Inequality
-	// UnityEngine.FixedJoint.op_Implicit
-	// UnityEngine.FixedJoint.op_Equality
-	// UnityEngine.FixedJoint.op_Inequality
+	// UnityEngine.CapsuleCollider.op_Implicit
+	// UnityEngine.CapsuleCollider.op_Equality
+	// UnityEngine.CapsuleCollider.op_Inequality
+	// UnityEngine.CharacterController.op_Implicit
+	// UnityEngine.CharacterController.op_Equality
+	// UnityEngine.CharacterController.op_Inequality
 	// UnityEngine.CharacterJoint.op_Implicit
 	// UnityEngine.CharacterJoint.op_Equality
 	// UnityEngine.CharacterJoint.op_Inequality
+	// UnityEngine.Collider.op_Implicit
+	// UnityEngine.Collider.op_Equality
+	// UnityEngine.Collider.op_Inequality
 	// UnityEngine.ConfigurableJoint.op_Implicit
 	// UnityEngine.ConfigurableJoint.op_Equality
 	// UnityEngine.ConfigurableJoint.op_Inequality
+	// UnityEngine.ConstantForce.op_Implicit
+	// UnityEngine.ConstantForce.op_Equality
+	// UnityEngine.ConstantForce.op_Inequality
+	// UnityEngine.FixedJoint.op_Implicit
+	// UnityEngine.FixedJoint.op_Equality
+	// UnityEngine.FixedJoint.op_Inequality
+	// UnityEngine.HingeJoint.op_Implicit
+	// UnityEngine.HingeJoint.op_Equality
+	// UnityEngine.HingeJoint.op_Inequality
+	// UnityEngine.Joint.op_Implicit
+	// UnityEngine.Joint.op_Equality
+	// UnityEngine.Joint.op_Inequality
+	// UnityEngine.MeshCollider.op_Implicit
+	// UnityEngine.MeshCollider.op_Equality
+	// UnityEngine.MeshCollider.op_Inequality
+	// UnityEngine.PhysicsMaterial.op_Implicit
+	// UnityEngine.PhysicsMaterial.op_Equality
+	// UnityEngine.PhysicsMaterial.op_Inequality
+	// UnityEngine.Rigidbody.op_Implicit
+	// UnityEngine.Rigidbody.op_Equality
+	// UnityEngine.Rigidbody.op_Inequality
+	// UnityEngine.SphereCollider.op_Implicit
+	// UnityEngine.SphereCollider.op_Equality
+	// UnityEngine.SphereCollider.op_Inequality
+	// UnityEngine.SpringJoint.op_Implicit
+	// UnityEngine.SpringJoint.op_Equality
+	// UnityEngine.SpringJoint.op_Inequality
 	// UnityEngine.RaycastHit2D.op_Implicit
 	// UnityEngine.Rigidbody2D.op_Implicit
 	// UnityEngine.Rigidbody2D.op_Equality
@@ -507,6 +535,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.PhysicsMaterial2D.op_Implicit
 	// UnityEngine.PhysicsMaterial2D.op_Equality
 	// UnityEngine.PhysicsMaterial2D.op_Inequality
+	// UnityEngine.LowLevelPhysics2D.PhysicsLowLevelSettings2D.op_Implicit
+	// UnityEngine.LowLevelPhysics2D.PhysicsLowLevelSettings2D.op_Equality
+	// UnityEngine.LowLevelPhysics2D.PhysicsLowLevelSettings2D.op_Inequality
 	// UnityEngine.SpriteMask.op_Implicit
 	// UnityEngine.SpriteMask.op_Equality
 	// UnityEngine.SpriteMask.op_Inequality
@@ -516,6 +547,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Tree.op_Implicit
 	// UnityEngine.Tree.op_Equality
 	// UnityEngine.Tree.op_Inequality
+	// UnityEngine.SpeedTreeWindAsset.op_Implicit
+	// UnityEngine.SpeedTreeWindAsset.op_Equality
+	// UnityEngine.SpeedTreeWindAsset.op_Inequality
 	// UnityEngine.TerrainData.op_Implicit
 	// UnityEngine.TerrainData.op_Equality
 	// UnityEngine.TerrainData.op_Inequality
@@ -531,9 +565,15 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Font.op_Implicit
 	// UnityEngine.Font.op_Equality
 	// UnityEngine.Font.op_Inequality
+	// UnityEngine.GridBrushBase.op_Implicit
+	// UnityEngine.GridBrushBase.op_Equality
+	// UnityEngine.GridBrushBase.op_Inequality
 	// UnityEngine.Tilemaps.Tile.op_Implicit
 	// UnityEngine.Tilemaps.Tile.op_Equality
 	// UnityEngine.Tilemaps.Tile.op_Inequality
+	// UnityEngine.Tilemaps.TileBase.op_Implicit
+	// UnityEngine.Tilemaps.TileBase.op_Equality
+	// UnityEngine.Tilemaps.TileBase.op_Inequality
 	// UnityEngine.Tilemaps.Tilemap.op_Implicit
 	// UnityEngine.Tilemaps.Tilemap.op_Equality
 	// UnityEngine.Tilemaps.Tilemap.op_Inequality
@@ -552,6 +592,12 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Canvas.op_Implicit
 	// UnityEngine.Canvas.op_Equality
 	// UnityEngine.Canvas.op_Inequality
+	// UnityEngine.UIElements.FilterFunctionDefinition.op_Implicit
+	// UnityEngine.UIElements.FilterFunctionDefinition.op_Equality
+	// UnityEngine.UIElements.FilterFunctionDefinition.op_Inequality
+	// UnityEngine.UIElements.PanelInputConfiguration.op_Implicit
+	// UnityEngine.UIElements.PanelInputConfiguration.op_Equality
+	// UnityEngine.UIElements.PanelInputConfiguration.op_Inequality
 	// UnityEngine.UIElements.PanelSettings.op_Implicit
 	// UnityEngine.UIElements.PanelSettings.op_Equality
 	// UnityEngine.UIElements.PanelSettings.op_Inequality
@@ -576,9 +622,6 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.UIElements.VectorImage.op_Implicit
 	// UnityEngine.UIElements.VectorImage.op_Equality
 	// UnityEngine.UIElements.VectorImage.op_Inequality
-	// UnityEngine.UIElements.InputSystem.InputSystemEventSystem.op_Implicit
-	// UnityEngine.UIElements.InputSystem.InputSystemEventSystem.op_Equality
-	// UnityEngine.UIElements.InputSystem.InputSystemEventSystem.op_Inequality
 	// UnityEngine.WheelCollider.op_Implicit
 	// UnityEngine.WheelCollider.op_Equality
 	// UnityEngine.WheelCollider.op_Inequality
@@ -642,6 +685,12 @@ namespace Unity.VisualScripting.Generated.Aot
 	// Unitychan.LockCursor.op_Implicit
 	// Unitychan.LockCursor.op_Equality
 	// Unitychan.LockCursor.op_Inequality
+	// TCC.Demo.DemoSceneNavigationRegistry.op_Implicit
+	// TCC.Demo.DemoSceneNavigationRegistry.op_Equality
+	// TCC.Demo.DemoSceneNavigationRegistry.op_Inequality
+	// TCC.Demo.DemoSceneNavigator.op_Implicit
+	// TCC.Demo.DemoSceneNavigator.op_Equality
+	// TCC.Demo.DemoSceneNavigator.op_Inequality
 	// CinemachineCameraOffset.op_Implicit
 	// CinemachineCameraOffset.op_Equality
 	// CinemachineCameraOffset.op_Inequality
@@ -756,9 +805,24 @@ namespace Unity.VisualScripting.Generated.Aot
 	// Cinemachine.CinemachineBlenderSettings.op_Implicit
 	// Cinemachine.CinemachineBlenderSettings.op_Equality
 	// Cinemachine.CinemachineBlenderSettings.op_Inequality
+	// Cinemachine.CinemachineComponentBase.op_Implicit
+	// Cinemachine.CinemachineComponentBase.op_Equality
+	// Cinemachine.CinemachineComponentBase.op_Inequality
+	// Cinemachine.CinemachineExtension.op_Implicit
+	// Cinemachine.CinemachineExtension.op_Equality
+	// Cinemachine.CinemachineExtension.op_Inequality
+	// Cinemachine.CinemachinePathBase.op_Implicit
+	// Cinemachine.CinemachinePathBase.op_Equality
+	// Cinemachine.CinemachinePathBase.op_Inequality
+	// Cinemachine.CinemachineVirtualCameraBase.op_Implicit
+	// Cinemachine.CinemachineVirtualCameraBase.op_Equality
+	// Cinemachine.CinemachineVirtualCameraBase.op_Inequality
 	// Cinemachine.NoiseSettings.op_Implicit
 	// Cinemachine.NoiseSettings.op_Equality
 	// Cinemachine.NoiseSettings.op_Inequality
+	// Cinemachine.SignalSourceAsset.op_Implicit
+	// Cinemachine.SignalSourceAsset.op_Equality
+	// Cinemachine.SignalSourceAsset.op_Inequality
 	// Cinemachine.CinemachineInputProvider.op_Implicit
 	// Cinemachine.CinemachineInputProvider.op_Equality
 	// Cinemachine.CinemachineInputProvider.op_Inequality
@@ -823,21 +887,18 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.InputSystem.OnScreen.OnScreenButton.op_Implicit
 	// UnityEngine.InputSystem.OnScreen.OnScreenButton.op_Equality
 	// UnityEngine.InputSystem.OnScreen.OnScreenButton.op_Inequality
+	// UnityEngine.InputSystem.OnScreen.OnScreenControl.op_Implicit
+	// UnityEngine.InputSystem.OnScreen.OnScreenControl.op_Equality
+	// UnityEngine.InputSystem.OnScreen.OnScreenControl.op_Inequality
 	// UnityEngine.InputSystem.OnScreen.OnScreenStick.op_Implicit
 	// UnityEngine.InputSystem.OnScreen.OnScreenStick.op_Equality
 	// UnityEngine.InputSystem.OnScreen.OnScreenStick.op_Inequality
 	// UnityEngine.InputSystem.EnhancedTouch.TouchSimulation.op_Implicit
 	// UnityEngine.InputSystem.EnhancedTouch.TouchSimulation.op_Equality
 	// UnityEngine.InputSystem.EnhancedTouch.TouchSimulation.op_Inequality
-	// TMPro.TextContainer.op_Implicit
-	// TMPro.TextContainer.op_Equality
-	// TMPro.TextContainer.op_Inequality
-	// TMPro.TextMeshPro.op_Implicit
-	// TMPro.TextMeshPro.op_Equality
-	// TMPro.TextMeshPro.op_Inequality
-	// TMPro.TextMeshProUGUI.op_Implicit
-	// TMPro.TextMeshProUGUI.op_Equality
-	// TMPro.TextMeshProUGUI.op_Inequality
+	// TMPro.TMP_Asset.op_Implicit
+	// TMPro.TMP_Asset.op_Equality
+	// TMPro.TMP_Asset.op_Inequality
 	// TMPro.TMP_ColorGradient.op_Implicit
 	// TMPro.TMP_ColorGradient.op_Equality
 	// TMPro.TMP_ColorGradient.op_Inequality
@@ -850,6 +911,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// TMPro.TMP_InputField.op_Implicit
 	// TMPro.TMP_InputField.op_Equality
 	// TMPro.TMP_InputField.op_Inequality
+	// TMPro.TMP_InputValidator.op_Implicit
+	// TMPro.TMP_InputValidator.op_Equality
+	// TMPro.TMP_InputValidator.op_Inequality
 	// TMPro.TMP_PackageResourceImporterWindow.op_Implicit
 	// TMPro.TMP_PackageResourceImporterWindow.op_Equality
 	// TMPro.TMP_PackageResourceImporterWindow.op_Inequality
@@ -877,6 +941,18 @@ namespace Unity.VisualScripting.Generated.Aot
 	// TMPro.TMP_SubMeshUI.op_Implicit
 	// TMPro.TMP_SubMeshUI.op_Equality
 	// TMPro.TMP_SubMeshUI.op_Inequality
+	// TMPro.TMP_Text.op_Implicit
+	// TMPro.TMP_Text.op_Equality
+	// TMPro.TMP_Text.op_Inequality
+	// TMPro.TextContainer.op_Implicit
+	// TMPro.TextContainer.op_Equality
+	// TMPro.TextContainer.op_Inequality
+	// TMPro.TextMeshPro.op_Implicit
+	// TMPro.TextMeshPro.op_Equality
+	// TMPro.TextMeshPro.op_Inequality
+	// TMPro.TextMeshProUGUI.op_Implicit
+	// TMPro.TextMeshProUGUI.op_Equality
+	// TMPro.TextMeshProUGUI.op_Inequality
 	// UnityEngine.Timeline.ActivationTrack.op_Implicit
 	// UnityEngine.Timeline.ActivationTrack.op_Equality
 	// UnityEngine.Timeline.ActivationTrack.op_Inequality
@@ -889,6 +965,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Timeline.TimelineAsset.op_Implicit
 	// UnityEngine.Timeline.TimelineAsset.op_Equality
 	// UnityEngine.Timeline.TimelineAsset.op_Inequality
+	// UnityEngine.Timeline.TrackAsset.op_Implicit
+	// UnityEngine.Timeline.TrackAsset.op_Equality
+	// UnityEngine.Timeline.TrackAsset.op_Inequality
 	// UnityEngine.Timeline.AudioPlayableAsset.op_Implicit
 	// UnityEngine.Timeline.AudioPlayableAsset.op_Equality
 	// UnityEngine.Timeline.AudioPlayableAsset.op_Inequality
@@ -901,9 +980,15 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Timeline.ControlTrack.op_Implicit
 	// UnityEngine.Timeline.ControlTrack.op_Equality
 	// UnityEngine.Timeline.ControlTrack.op_Inequality
+	// UnityEngine.Timeline.Marker.op_Implicit
+	// UnityEngine.Timeline.Marker.op_Equality
+	// UnityEngine.Timeline.Marker.op_Inequality
 	// UnityEngine.Timeline.MarkerTrack.op_Implicit
 	// UnityEngine.Timeline.MarkerTrack.op_Equality
 	// UnityEngine.Timeline.MarkerTrack.op_Inequality
+	// UnityEngine.Timeline.SignalTrack.op_Implicit
+	// UnityEngine.Timeline.SignalTrack.op_Equality
+	// UnityEngine.Timeline.SignalTrack.op_Inequality
 	// UnityEngine.Timeline.SignalAsset.op_Implicit
 	// UnityEngine.Timeline.SignalAsset.op_Equality
 	// UnityEngine.Timeline.SignalAsset.op_Inequality
@@ -913,9 +998,6 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.Timeline.SignalReceiver.op_Implicit
 	// UnityEngine.Timeline.SignalReceiver.op_Equality
 	// UnityEngine.Timeline.SignalReceiver.op_Inequality
-	// UnityEngine.Timeline.SignalTrack.op_Implicit
-	// UnityEngine.Timeline.SignalTrack.op_Equality
-	// UnityEngine.Timeline.SignalTrack.op_Inequality
 	// UnityEngine.Timeline.GroupTrack.op_Implicit
 	// UnityEngine.Timeline.GroupTrack.op_Equality
 	// UnityEngine.Timeline.GroupTrack.op_Inequality
@@ -931,6 +1013,12 @@ namespace Unity.VisualScripting.Generated.Aot
 	// Unity.VisualScripting.AnimatorMessageListener.op_Implicit
 	// Unity.VisualScripting.AnimatorMessageListener.op_Equality
 	// Unity.VisualScripting.AnimatorMessageListener.op_Inequality
+	// Unity.VisualScripting.LudiqBehaviour.op_Implicit
+	// Unity.VisualScripting.LudiqBehaviour.op_Equality
+	// Unity.VisualScripting.LudiqBehaviour.op_Inequality
+	// Unity.VisualScripting.LudiqScriptableObject.op_Implicit
+	// Unity.VisualScripting.LudiqScriptableObject.op_Equality
+	// Unity.VisualScripting.LudiqScriptableObject.op_Inequality
 	// Unity.VisualScripting.MacroScriptableObject.op_Implicit
 	// Unity.VisualScripting.MacroScriptableObject.op_Equality
 	// Unity.VisualScripting.MacroScriptableObject.op_Inequality
@@ -955,6 +1043,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.UI.Dropdown.op_Implicit
 	// UnityEngine.UI.Dropdown.op_Equality
 	// UnityEngine.UI.Dropdown.op_Inequality
+	// UnityEngine.UI.Graphic.op_Implicit
+	// UnityEngine.UI.Graphic.op_Equality
+	// UnityEngine.UI.Graphic.op_Inequality
 	// UnityEngine.UI.GraphicRaycaster.op_Implicit
 	// UnityEngine.UI.GraphicRaycaster.op_Equality
 	// UnityEngine.UI.GraphicRaycaster.op_Inequality
@@ -979,27 +1070,36 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.UI.HorizontalLayoutGroup.op_Implicit
 	// UnityEngine.UI.HorizontalLayoutGroup.op_Equality
 	// UnityEngine.UI.HorizontalLayoutGroup.op_Inequality
+	// UnityEngine.UI.HorizontalOrVerticalLayoutGroup.op_Implicit
+	// UnityEngine.UI.HorizontalOrVerticalLayoutGroup.op_Equality
+	// UnityEngine.UI.HorizontalOrVerticalLayoutGroup.op_Inequality
 	// UnityEngine.UI.LayoutElement.op_Implicit
 	// UnityEngine.UI.LayoutElement.op_Equality
 	// UnityEngine.UI.LayoutElement.op_Inequality
+	// UnityEngine.UI.LayoutGroup.op_Implicit
+	// UnityEngine.UI.LayoutGroup.op_Equality
+	// UnityEngine.UI.LayoutGroup.op_Inequality
 	// UnityEngine.UI.VerticalLayoutGroup.op_Implicit
 	// UnityEngine.UI.VerticalLayoutGroup.op_Equality
 	// UnityEngine.UI.VerticalLayoutGroup.op_Inequality
 	// UnityEngine.UI.Mask.op_Implicit
 	// UnityEngine.UI.Mask.op_Equality
 	// UnityEngine.UI.Mask.op_Inequality
+	// UnityEngine.UI.MaskableGraphic.op_Implicit
+	// UnityEngine.UI.MaskableGraphic.op_Equality
+	// UnityEngine.UI.MaskableGraphic.op_Inequality
 	// UnityEngine.UI.RawImage.op_Implicit
 	// UnityEngine.UI.RawImage.op_Equality
 	// UnityEngine.UI.RawImage.op_Inequality
 	// UnityEngine.UI.RectMask2D.op_Implicit
 	// UnityEngine.UI.RectMask2D.op_Equality
 	// UnityEngine.UI.RectMask2D.op_Inequality
-	// UnityEngine.UI.Scrollbar.op_Implicit
-	// UnityEngine.UI.Scrollbar.op_Equality
-	// UnityEngine.UI.Scrollbar.op_Inequality
 	// UnityEngine.UI.ScrollRect.op_Implicit
 	// UnityEngine.UI.ScrollRect.op_Equality
 	// UnityEngine.UI.ScrollRect.op_Inequality
+	// UnityEngine.UI.Scrollbar.op_Implicit
+	// UnityEngine.UI.Scrollbar.op_Equality
+	// UnityEngine.UI.Scrollbar.op_Inequality
 	// UnityEngine.UI.Selectable.op_Implicit
 	// UnityEngine.UI.Selectable.op_Equality
 	// UnityEngine.UI.Selectable.op_Inequality
@@ -1015,6 +1115,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.UI.ToggleGroup.op_Implicit
 	// UnityEngine.UI.ToggleGroup.op_Equality
 	// UnityEngine.UI.ToggleGroup.op_Inequality
+	// UnityEngine.UI.BaseMeshEffect.op_Implicit
+	// UnityEngine.UI.BaseMeshEffect.op_Equality
+	// UnityEngine.UI.BaseMeshEffect.op_Inequality
 	// UnityEngine.UI.Outline.op_Implicit
 	// UnityEngine.UI.Outline.op_Equality
 	// UnityEngine.UI.Outline.op_Inequality
@@ -1030,6 +1133,9 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.UIElements.PanelRaycaster.op_Implicit
 	// UnityEngine.UIElements.PanelRaycaster.op_Equality
 	// UnityEngine.UIElements.PanelRaycaster.op_Inequality
+	// UnityEngine.UIElements.WorldDocumentRaycaster.op_Implicit
+	// UnityEngine.UIElements.WorldDocumentRaycaster.op_Equality
+	// UnityEngine.UIElements.WorldDocumentRaycaster.op_Inequality
 	// UnityEngine.EventSystems.EventSystem.op_Implicit
 	// UnityEngine.EventSystems.EventSystem.op_Equality
 	// UnityEngine.EventSystems.EventSystem.op_Inequality
@@ -1039,15 +1145,27 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.EventSystems.BaseInput.op_Implicit
 	// UnityEngine.EventSystems.BaseInput.op_Equality
 	// UnityEngine.EventSystems.BaseInput.op_Inequality
+	// UnityEngine.EventSystems.BaseInputModule.op_Implicit
+	// UnityEngine.EventSystems.BaseInputModule.op_Equality
+	// UnityEngine.EventSystems.BaseInputModule.op_Inequality
+	// UnityEngine.EventSystems.PointerInputModule.op_Implicit
+	// UnityEngine.EventSystems.PointerInputModule.op_Equality
+	// UnityEngine.EventSystems.PointerInputModule.op_Inequality
 	// UnityEngine.EventSystems.StandaloneInputModule.op_Implicit
 	// UnityEngine.EventSystems.StandaloneInputModule.op_Equality
 	// UnityEngine.EventSystems.StandaloneInputModule.op_Inequality
+	// UnityEngine.EventSystems.BaseRaycaster.op_Implicit
+	// UnityEngine.EventSystems.BaseRaycaster.op_Equality
+	// UnityEngine.EventSystems.BaseRaycaster.op_Inequality
 	// UnityEngine.EventSystems.Physics2DRaycaster.op_Implicit
 	// UnityEngine.EventSystems.Physics2DRaycaster.op_Equality
 	// UnityEngine.EventSystems.Physics2DRaycaster.op_Inequality
 	// UnityEngine.EventSystems.PhysicsRaycaster.op_Implicit
 	// UnityEngine.EventSystems.PhysicsRaycaster.op_Equality
 	// UnityEngine.EventSystems.PhysicsRaycaster.op_Inequality
+	// UnityEngine.EventSystems.UIBehaviour.op_Implicit
+	// UnityEngine.EventSystems.UIBehaviour.op_Equality
+	// UnityEngine.EventSystems.UIBehaviour.op_Inequality
 	// Unity.SaveData.BoolArrayContainer.op_Implicit
 	// Unity.SaveData.BoolArrayContainer.op_Equality
 	// Unity.SaveData.BoolArrayContainer.op_Inequality
@@ -1087,12 +1205,18 @@ namespace Unity.VisualScripting.Generated.Aot
 	// Unity.SaveData.FileManager.op_Implicit
 	// Unity.SaveData.FileManager.op_Equality
 	// Unity.SaveData.FileManager.op_Inequality
+	// Unity.SaveData.FileManagerBase.op_Implicit
+	// Unity.SaveData.FileManagerBase.op_Equality
+	// Unity.SaveData.FileManagerBase.op_Inequality
 	// Unity.SaveData.SaveDataControl.op_Implicit
 	// Unity.SaveData.SaveDataControl.op_Equality
 	// Unity.SaveData.SaveDataControl.op_Inequality
 	// Unity.SaveData.SaveLoadManager.op_Implicit
 	// Unity.SaveData.SaveLoadManager.op_Equality
 	// Unity.SaveData.SaveLoadManager.op_Inequality
+	// Unity.SaveData.SaveLoadManagerBase.op_Implicit
+	// Unity.SaveData.SaveLoadManagerBase.op_Equality
+	// Unity.SaveData.SaveLoadManagerBase.op_Inequality
 	// Unity.ScenarioImporter.DialogueScript.op_Implicit
 	// Unity.ScenarioImporter.DialogueScript.op_Equality
 	// Unity.ScenarioImporter.DialogueScript.op_Inequality
@@ -1162,12 +1286,18 @@ namespace Unity.VisualScripting.Generated.Aot
 	// Unity.TinyCharacterController.Components.Utility.CollisionDetectorBase.op_Implicit
 	// Unity.TinyCharacterController.Components.Utility.CollisionDetectorBase.op_Equality
 	// Unity.TinyCharacterController.Components.Utility.CollisionDetectorBase.op_Inequality
+	// Unity.TinyCharacterController.Core.BrainBase.op_Implicit
+	// Unity.TinyCharacterController.Core.BrainBase.op_Equality
+	// Unity.TinyCharacterController.Core.BrainBase.op_Inequality
 	// Unity.TinyCharacterController.Core.EarlyFixedUpdateBrain.op_Implicit
 	// Unity.TinyCharacterController.Core.EarlyFixedUpdateBrain.op_Equality
 	// Unity.TinyCharacterController.Core.EarlyFixedUpdateBrain.op_Inequality
 	// Unity.TinyCharacterController.Core.EarlyUpdateBrain.op_Implicit
 	// Unity.TinyCharacterController.Core.EarlyUpdateBrain.op_Equality
 	// Unity.TinyCharacterController.Core.EarlyUpdateBrain.op_Inequality
+	// Unity.TinyCharacterController.Core.EarlyUpdateBrainBase.op_Implicit
+	// Unity.TinyCharacterController.Core.EarlyUpdateBrainBase.op_Equality
+	// Unity.TinyCharacterController.Core.EarlyUpdateBrainBase.op_Inequality
 	// Unity.TinyCharacterController.Control.AnimatorMoveControl.op_Implicit
 	// Unity.TinyCharacterController.Control.AnimatorMoveControl.op_Equality
 	// Unity.TinyCharacterController.Control.AnimatorMoveControl.op_Inequality
@@ -1404,6 +1534,228 @@ namespace Unity.VisualScripting.Generated.Aot
 	// UnityEngine.InputSystem.Controls.KeyControl.wasPressedThisFrame
 	// UnityEngine.InputSystem.Keyboard.allKeys
 	// --------------- Scene Stubs
+	// float.ToString
+	// UnityEngine.Mathf.Clamp
+	// UnityEngine.UI.Slider.value
+	// UnityEngine.Mathf.Floor
+	// Unity.TinyCharacterController.Control.MoveControl.MoveSpeed
+	// Unity.TinyCharacterController.Utility.GameObjectPool.ReleaseAllInstance
+	// Unity.TinyCharacterController.Utility.GameObjectPool.Get
+	// Unity.TinyCharacterController.Check.HeadContactCheck.IsObjectOverhead
+	// Unity.TinyCharacterController.Check.AnimatorModifierCheck.IsAdded
+	// UnityEngine.GameObject.name
+	// Unity.TinyCharacterController.Check.AnimatorModifierCheck.IsRemoved
+	// Unity.TinyCharacterController.CharacterSettings.Height
+	// Unity.TinyCharacterController.Control.MoveControl.IsMove
+	// Unity.TinyCharacterController.Effect.Gravity.FallSpeed
+	// UnityEngine.Time.timeScale
+	// UnityEngine.InputSystem.PlayerInput.SwitchCurrentActionMap
+	// Unity.TinyCharacterController.Control.LookTargetControl.Priority
+	// Unity.TinyCharacterController.Control.LookTargetControl.Target
+	// Unity.TinyCharacterController.Control.AnimatorMoveControl.TurnPriority
+	// UnityEngine.Vector2..ctor
+	// UnityEngine.Vector3.Scale
+	// Unity.TinyCharacterController.Control.JumpControl.JumpDirection
+	// Unity.TinyCharacterController.Brain.CharacterBrain.Warp
+	// Unity.TinyCharacterController.Check.WallCheck.Normal
+	// UnityEngine.Quaternion.LookRotation
+	// Unity.TinyCharacterController.Effect.Gravity.SetVelocity
+	// Unity.TinyCharacterController.Control.JumpControl.MovePriority
+	// Unity.TinyCharacterController.Control.JumpControl.Jump
+	// Unity.TinyCharacterController.Control.JumpControl.ResetJump
+	// Unity.TinyCharacterController.Control.JumpControl.AerialJumpCount
+	// Unity.TinyCharacterController.Check.GroundCheck.GroundSurfaceNormal
+	// UnityEngine.Transform.localRotation
+	// UnityEngine.Transform.rotation
+	// UnityEngine.Quaternion.FromToRotation
+	// UnityEngine.Quaternion.Lerp
+	// UnityEngine.Quaternion.identity
+	// UnityEngine.Transform.childCount
+	// UnityEngine.Random.Range
+	// UnityEngine.Transform.Rotate
+	// UnityEngine.Vector3.z
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// string.Concat
+	// int.ToString
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Control.StickLookControl.TurnPriority
+	// Unity.TinyCharacterController.Control.CursorPositionControl.TurnPriority
+	// Unity.TinyCharacterController.Control.MoveControl.TurnPriority
+	// Unity.TinyCharacterController.Control.StickLookControl.Look
+	// Unity.TinyCharacterController.Control.CursorPositionControl.LookTargetPoint
+	// Unity.TinyCharacterController.Control.MoveControl.LocalDirection
+	// UnityEngine.Animator.SetFloat
+	// UnityEngine.Time.deltaTime
+	// --------------- Scene Stubs
+	// UnityEngine.Object..ctor
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Cinemachine.CinemachineVirtualCamera..ctor
+	// Unity.TinyCharacterController.Control.TpsCameraControl.TurnPriority
+	// Unity.TinyCharacterController.Control.TpsCameraControl.RotateCamera
+	// UnityEngine.Cursor.visible
+	// UnityEngine.Cursor.lockState
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Control.MoveControl.Direction
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Control.JumpControl.ForceJump
+	// Unity.TinyCharacterController.Interfaces.Components.IWarp.Warp
+	// Unity.TinyCharacterController.Check.GroundCheck.Raycast
+	// Unity.TinyCharacterController.CharacterSettings.Radius
+	// Unity.TinyCharacterController.Brain.CharacterBrain.ControlVelocity
+	// UnityEngine.RaycastHit.point
+	// UnityEngine.Vector3.normalized
+	// UnityEngine.Vector3.up
+	// Unity.TinyCharacterController.Brain.CharacterBrain.LockAxis
+	// UnityEngine.CharacterController.excludeLayers
+	// Unity.TinyCharacterController.Brain.CharacterBrain.Warp
+	// UnityEngine.Quaternion.LookRotation
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Control.TpsCameraControl.TurnSpeed
+	// UnityEngine.Animations.LookAtConstraint.enabled
+	// Unity.TinyCharacterController.Check.AimCheck.Direction
+	// UnityEngine.Animator.SetLayerWeight
+	// UnityEngine.ContactPoint.normal
+	// UnityEngine.Collision.GetContact
+	// UnityEngine.ContactPoint.point
+	// UnityEngine.Collision.gameObject
+	// --------------- Scene Stubs
+	// UnityEngine.Rigidbody.AddForce
+	// UnityEngine.Quaternion.y
+	// UnityEngine.Rigidbody.angularVelocity
+	// UnityEngine.Rigidbody.useGravity
+	// UnityEngine.Animation.Play
+	// Unity.TinyCharacterController.Manager.GameObjectPoolManager.Get
+	// UnityEngine.Rigidbody.velocity
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Check.AimCheck.HitCheck
+	// UnityEngine.Camera.WorldToScreenPoint
+	// UnityEngine.RectTransform.position
+	// UnityEngine.BoxCollider..ctor
+	// --------------- Scene Stubs
+	// UnityEngine.Mathf.Clamp01
+	// Unity.TinyCharacterController.Ik.IKBrain.AdditionalRig
+	// UnityEngine.AudioSource..ctor
+	// TMPro.TextMeshProUGUI..ctor
+	// string.Concat
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Brain.RigidbodyBrain.Warp
+	// --------------- Scene Stubs
+	// object.ToString
+	// string.Compare
+	// UnityEngine.ParticleSystem.Stop
+	// UnityEngine.ParticleSystem.Play
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// UnityEngine.GameObject.GetComponentInChildren
+	// UnityEngine.Camera.main
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// UnityEngine.UI.Slider.maxValue
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// UnityEngine.Color.a
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.UI.Indicator.Target
+	// string.Format
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// UnityEngine.AddressableAssets.Addressables.LoadSceneAsync
+	// --------------- Scene Stubs
+	// Unity.SaveData.SaveDataControl.GetContainer
+	// Unity.SaveData.IntContainer.Value
+	// Unity.TinyCharacterController.Check.RangeTargetCheck.TryGetClosestTarget
+	// Unity.SaveData.SaveDataControl.IsExists
+	// Unity.SaveData.SaveDataControl.Save
+	// Unity.SaveData.SaveDataControl.Load
+	// Unity.TinyCharacterController.Control.MoveControl.MovePriority
+	// Unity.SaveData.SaveDataControl.Remove
+	// --------------- Scene Stubs
+	// Unity.SaveData.BoolContainer.Value
+	// Unity.SaveData.BoolArrayContainer.Value
+	// System.Collections.Generic.List<bool>..ctor
+	// Unity.SaveData.FlagCollectionContainer.SetValue
+	// Unity.SaveData.FlagCollectionContainer..ctor
+	// Unity.SaveData.FlagCollectionContainer.GetValue
+	// Unity.SaveData.Vector3ArrayContainer.Value
+	// Unity.SaveData.FloatContainer.Value
+	// UnityEngine.Mathf.Ceil
+	// Unity.SaveData.StringContainer.Value
+	// TMPro.TMP_InputField.text
+	// Unity.SaveData.InventoryContainer.ItemNames
+	// Unity.SaveData.InventoryContainer.GetItemCount
+	// Unity.SaveData.InventoryContainer.SubtractItem
+	// UnityEngine.Transform.SetAsLastSibling
+	// Unity.TinyCharacterController.Manager.GameObjectPoolManager.GetPool
+	// Unity.SaveData.InventoryContainer.AddItem
+	// System.Collections.Generic.List<float>..ctor
+	// --------------- Scene Stubs
+	// UnityEngine.Quaternion.AngleAxis
+	// Unity.SceneManagement.SceneLoader.IsLoaded
+	// --------------- Scene Stubs
+	// UnityEngine.MaterialPropertyBlock.SetFloat
+	// UnityEngine.Light.intensity
+	// --------------- Scene Stubs
+	// System.Collections.Generic.List<int>..ctor
+	// Unity.SaveData.IntArrayContainer.Value
+	// Unity.SaveData.Vector3Container.Value
+	// Unity.SceneManagement.SceneLoaderExtensions.GetOwner
+	// UnityEngine.Animator.ResetTrigger
+	// UnityEngine.AudioSource.volume
+	// UnityEngine.AudioSource.Play
+	// --------------- Scene Stubs
+	// UnityEngine.Animator.Play
+	// UnityEngine.Physics.IgnoreLayerCollision
+	// UnityEngine.Cursor.SetCursor
+	// UnityEngine.AudioSource.clip
+	// Unity.TinyCharacterController.Check.SightCheck.Angle
+	// Unity.TinyCharacterController.Control.MovePositionControl.SetTargetPosition
+	// Unity.TinyCharacterController.Check.SightCheck.InsightTargets
+	// Unity.TinyCharacterController.Check.SightCheck.enabled
+	// Unity.TinyCharacterController.Brain.CharacterBrain.enabled
+	// UnityEngine.Vector3.magnitude
+	// Unity.TinyCharacterController.Brain.CharacterBrain.LocalVelocity
+	// --------------- Scene Stubs
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Control.MoveNavmeshControl.IsArrived
+	// Unity.TinyCharacterController.Control.MoveNavmeshControl.SetTargetPosition
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Control.DroneFlightControl.MoveHorizontal
+	// Unity.TinyCharacterController.Control.DroneFlightControl.MoveVertical
+	// Unity.TinyCharacterController.Control.DroneFlightControl.Speed
+	// UnityEngine.Quaternion.Euler
+	// UnityEngine.Vector3.Cross
+	// UnityEngine.Transform.right
+	// Unity.TinyCharacterController.Effect.ExtraForce.Velocity
+	// Unity.TinyCharacterController.Effect.ExtraForce.SetVelocity
+	// UnityEngine.ParticleSystem.Stop
+	// UnityEngine.ParticleSystem.Play
+	// --------------- Scene Stubs
+	// Unity.TinyCharacterController.Brain.CharacterBrain.Warp
 	[UnityEngine.Scripting.PreserveAttribute()]
 	public class AotStubs
 	{
@@ -1635,6 +1987,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Animator.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Animator_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.StateMachineBehaviour.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_StateMachineBehaviour_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.StateMachineBehaviour.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_StateMachineBehaviour_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.StateMachineBehaviour.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_StateMachineBehaviour_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -2589,6 +2976,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.Audio.AudioResource.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Audio_AudioResource_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Audio.AudioResource.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Audio_AudioResource_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Audio.AudioResource.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Audio_AudioResource_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.Audio.AudioMixer.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Audio_AudioMixer_op_Implicit()
@@ -2720,6 +3142,76 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Cloth.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Cloth_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpriteRenderer.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpriteRenderer_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpriteRenderer.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpriteRenderer_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpriteRenderer.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpriteRenderer_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Sprite.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Sprite_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Sprite.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Sprite_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Sprite.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Sprite_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -2978,6 +3470,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.BillboardRenderer.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_BillboardRenderer_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.D3D12DeviceFilterLists.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_D3D12DeviceFilterLists_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.D3D12DeviceFilterLists.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_D3D12DeviceFilterLists_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.D3D12DeviceFilterLists.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_D3D12DeviceFilterLists_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -3512,41 +4039,6 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.Light.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Light_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Light.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Light_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Light.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Light_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
 		// UnityEngine.Skybox.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Skybox_op_Implicit()
@@ -3713,6 +4205,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.MeshRenderer.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_MeshRenderer_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Light.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Light_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Light.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Light_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Light.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Light_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -4107,6 +4634,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.VulkanDeviceFilterLists.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_VulkanDeviceFilterLists_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.VulkanDeviceFilterLists.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_VulkanDeviceFilterLists_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.VulkanDeviceFilterLists.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_VulkanDeviceFilterLists_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.Color.op_Addition
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Color_op_Addition()
@@ -4148,6 +4710,18 @@ namespace Unity.VisualScripting.Generated.Aot
 		public static void UnityEngine_Color_op_Multiply_0()
 		{
 			global::UnityEngine.Color arg0 = default(global::UnityEngine.Color);
+			global::UnityEngine.Vector4 arg1 = default(global::UnityEngine.Vector4);
+			UnityEngine.Color @operator = (arg0 * arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Color, UnityEngine.Vector4, UnityEngine.Color> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Color, UnityEngine.Vector4, UnityEngine.Color>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Color.op_Multiply
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Color_op_Multiply_1()
+		{
+			global::UnityEngine.Color arg0 = default(global::UnityEngine.Color);
 			float arg1 = default(float);
 			UnityEngine.Color @operator = (arg0 * arg1);
 			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Color, float, UnityEngine.Color> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Color, float, UnityEngine.Color>(default(global::System.Reflection.MethodInfo));
@@ -4157,7 +4731,7 @@ namespace Unity.VisualScripting.Generated.Aot
 		
 		// UnityEngine.Color.op_Multiply
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Color_op_Multiply_1()
+		public static void UnityEngine_Color_op_Multiply_2()
 		{
 			float arg0 = default(float);
 			global::UnityEngine.Color arg1 = default(global::UnityEngine.Color);
@@ -5135,111 +5709,6 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.SpriteRenderer.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SpriteRenderer_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SpriteRenderer.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SpriteRenderer_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SpriteRenderer.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SpriteRenderer_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Sprite.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Sprite_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Sprite.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Sprite_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Sprite.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Sprite_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.U2D.SpriteAtlas.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_U2D_SpriteAtlas_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.U2D.SpriteAtlas.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_U2D_SpriteAtlas_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.U2D.SpriteAtlas.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_U2D_SpriteAtlas_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
 		// UnityEngine.SceneManagement.Scene.op_Equality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_SceneManagement_Scene_op_Equality()
@@ -5299,6 +5768,76 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.Playables.PlayableAsset.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Playables_PlayableAsset_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Playables.PlayableAsset.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Playables_PlayableAsset_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Playables.PlayableAsset.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Playables_PlayableAsset_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.SortingGroup.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_SortingGroup_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.SortingGroup.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_SortingGroup_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.SortingGroup.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_SortingGroup_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.Rendering.GraphicsSettings.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Rendering_GraphicsSettings_op_Implicit()
@@ -5325,6 +5864,76 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Rendering.GraphicsSettings.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Rendering_GraphicsSettings_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.RenderPipelineAsset.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_RenderPipelineAsset_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.RenderPipelineAsset.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_RenderPipelineAsset_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.RenderPipelineAsset.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_RenderPipelineAsset_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.RenderPipelineGlobalSettings.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_RenderPipelineGlobalSettings_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.RenderPipelineGlobalSettings.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_RenderPipelineGlobalSettings_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rendering.RenderPipelineGlobalSettings.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rendering_RenderPipelineGlobalSettings_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -5369,9 +5978,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.Rendering.SortingGroup.op_Implicit
+		// UnityEngine.Experimental.Rendering.GraphicsStateCollection.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Rendering_SortingGroup_op_Implicit()
+		public static void UnityEngine_Experimental_Rendering_GraphicsStateCollection_op_Implicit()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			bool conversion = ((bool)(arg0));
@@ -5380,9 +5989,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.Rendering.SortingGroup.op_Equality
+		// UnityEngine.Experimental.Rendering.GraphicsStateCollection.op_Equality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Rendering_SortingGroup_op_Equality()
+		public static void UnityEngine_Experimental_Rendering_GraphicsStateCollection_op_Equality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -5392,9 +6001,79 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.Rendering.SortingGroup.op_Inequality
+		// UnityEngine.Experimental.Rendering.GraphicsStateCollection.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Rendering_SortingGroup_op_Inequality()
+		public static void UnityEngine_Experimental_Rendering_GraphicsStateCollection_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.U2D.Light2DBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_U2D_Light2DBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.U2D.Light2DBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_U2D_Light2DBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.U2D.Light2DBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_U2D_Light2DBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.U2D.SpriteAtlas.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_U2D_SpriteAtlas_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.U2D.SpriteAtlas.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_U2D_SpriteAtlas_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.U2D.SpriteAtlas.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_U2D_SpriteAtlas_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -5614,9 +6293,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.PhysicMaterial.op_Implicit
+		// UnityEngine.BoxCollider.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_PhysicMaterial_op_Implicit()
+		public static void UnityEngine_BoxCollider_op_Implicit()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			bool conversion = ((bool)(arg0));
@@ -5625,9 +6304,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.PhysicMaterial.op_Equality
+		// UnityEngine.BoxCollider.op_Equality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_PhysicMaterial_op_Equality()
+		public static void UnityEngine_BoxCollider_op_Equality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -5637,149 +6316,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.PhysicMaterial.op_Inequality
+		// UnityEngine.BoxCollider.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_PhysicMaterial_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Rigidbody.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Rigidbody_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Rigidbody.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Rigidbody_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Rigidbody.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Rigidbody_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Collider.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Collider_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Collider.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Collider_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Collider.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Collider_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.CharacterController.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_CharacterController_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.CharacterController.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_CharacterController_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.CharacterController.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_CharacterController_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.MeshCollider.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_MeshCollider_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.MeshCollider.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_MeshCollider_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.MeshCollider.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_MeshCollider_op_Inequality()
+		public static void UnityEngine_BoxCollider_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -5824,9 +6363,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.BoxCollider.op_Implicit
+		// UnityEngine.CharacterController.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_BoxCollider_op_Implicit()
+		public static void UnityEngine_CharacterController_op_Implicit()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			bool conversion = ((bool)(arg0));
@@ -5835,9 +6374,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.BoxCollider.op_Equality
+		// UnityEngine.CharacterController.op_Equality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_BoxCollider_op_Equality()
+		public static void UnityEngine_CharacterController_op_Equality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -5847,219 +6386,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.BoxCollider.op_Inequality
+		// UnityEngine.CharacterController.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_BoxCollider_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SphereCollider.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SphereCollider_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SphereCollider.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SphereCollider_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SphereCollider.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SphereCollider_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.ConstantForce.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_ConstantForce_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.ConstantForce.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_ConstantForce_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.ConstantForce.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_ConstantForce_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Joint.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Joint_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Joint.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Joint_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Joint.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Joint_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.HingeJoint.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_HingeJoint_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.HingeJoint.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_HingeJoint_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.HingeJoint.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_HingeJoint_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SpringJoint.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SpringJoint_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SpringJoint.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SpringJoint_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.SpringJoint.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_SpringJoint_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.FixedJoint.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_FixedJoint_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.FixedJoint.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_FixedJoint_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.FixedJoint.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_FixedJoint_op_Inequality()
+		public static void UnityEngine_CharacterController_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -6104,6 +6433,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.Collider.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Collider_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Collider.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Collider_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Collider.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Collider_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.ConfigurableJoint.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_ConfigurableJoint_op_Implicit()
@@ -6130,6 +6494,321 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.ConfigurableJoint.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_ConfigurableJoint_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ConstantForce.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ConstantForce_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ConstantForce.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ConstantForce_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ConstantForce.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ConstantForce_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.FixedJoint.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_FixedJoint_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.FixedJoint.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_FixedJoint_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.FixedJoint.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_FixedJoint_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.HingeJoint.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_HingeJoint_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.HingeJoint.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_HingeJoint_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.HingeJoint.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_HingeJoint_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Joint.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Joint_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Joint.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Joint_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Joint.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Joint_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.MeshCollider.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_MeshCollider_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.MeshCollider.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_MeshCollider_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.MeshCollider.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_MeshCollider_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.PhysicsMaterial.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_PhysicsMaterial_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.PhysicsMaterial.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_PhysicsMaterial_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.PhysicsMaterial.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_PhysicsMaterial_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rigidbody.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rigidbody.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rigidbody.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SphereCollider.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SphereCollider_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SphereCollider.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SphereCollider_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SphereCollider.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SphereCollider_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpringJoint.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpringJoint_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpringJoint.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpringJoint_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpringJoint.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpringJoint_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -7165,6 +7844,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.LowLevelPhysics2D.PhysicsLowLevelSettings2D.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_LowLevelPhysics2D_PhysicsLowLevelSettings2D_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.LowLevelPhysics2D.PhysicsLowLevelSettings2D.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_LowLevelPhysics2D_PhysicsLowLevelSettings2D_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.LowLevelPhysics2D.PhysicsLowLevelSettings2D.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_LowLevelPhysics2D_PhysicsLowLevelSettings2D_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.SpriteMask.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_SpriteMask_op_Implicit()
@@ -7261,6 +7975,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Tree.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Tree_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpeedTreeWindAsset.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpeedTreeWindAsset_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpeedTreeWindAsset.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpeedTreeWindAsset_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.SpeedTreeWindAsset.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_SpeedTreeWindAsset_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -7445,6 +8194,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.GridBrushBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_GridBrushBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.GridBrushBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_GridBrushBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.GridBrushBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_GridBrushBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.Tilemaps.Tile.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Tilemaps_Tile_op_Implicit()
@@ -7471,6 +8255,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Tilemaps.Tile.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Tilemaps_Tile_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Tilemaps.TileBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Tilemaps_TileBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Tilemaps.TileBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Tilemaps_TileBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Tilemaps.TileBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Tilemaps_TileBase_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -7681,6 +8500,76 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Canvas.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Canvas_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.FilterFunctionDefinition.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_FilterFunctionDefinition_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.FilterFunctionDefinition.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_FilterFunctionDefinition_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.FilterFunctionDefinition.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_FilterFunctionDefinition_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.PanelInputConfiguration.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_PanelInputConfiguration_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.PanelInputConfiguration.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_PanelInputConfiguration_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.PanelInputConfiguration.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_PanelInputConfiguration_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -7961,41 +8850,6 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.UIElements.VectorImage.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UIElements_VectorImage_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.UIElements.InputSystem.InputSystemEventSystem.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_UIElements_InputSystem_InputSystemEventSystem_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.UIElements.InputSystem.InputSystemEventSystem.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_UIElements_InputSystem_InputSystemEventSystem_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.UIElements.InputSystem.InputSystemEventSystem.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_UIElements_InputSystem_InputSystemEventSystem_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -8731,6 +9585,76 @@ namespace Unity.VisualScripting.Generated.Aot
 		// Unitychan.LockCursor.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Unitychan_LockCursor_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TCC.Demo.DemoSceneNavigationRegistry.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TCC_Demo_DemoSceneNavigationRegistry_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TCC.Demo.DemoSceneNavigationRegistry.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TCC_Demo_DemoSceneNavigationRegistry_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TCC.Demo.DemoSceneNavigationRegistry.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TCC_Demo_DemoSceneNavigationRegistry_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TCC.Demo.DemoSceneNavigator.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TCC_Demo_DemoSceneNavigator_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TCC.Demo.DemoSceneNavigator.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TCC_Demo_DemoSceneNavigator_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TCC.Demo.DemoSceneNavigator.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TCC_Demo_DemoSceneNavigator_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -10070,6 +10994,146 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// Cinemachine.CinemachineComponentBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineComponentBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineComponentBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineComponentBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineComponentBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineComponentBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineExtension.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineExtension_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineExtension.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineExtension_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineExtension.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineExtension_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachinePathBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachinePathBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachinePathBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachinePathBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachinePathBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachinePathBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineVirtualCameraBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineVirtualCameraBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineVirtualCameraBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineVirtualCameraBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.CinemachineVirtualCameraBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineVirtualCameraBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// Cinemachine.NoiseSettings.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Cinemachine_NoiseSettings_op_Implicit()
@@ -10096,6 +11160,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// Cinemachine.NoiseSettings.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Cinemachine_NoiseSettings_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.SignalSourceAsset.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_SignalSourceAsset_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.SignalSourceAsset.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_SignalSourceAsset_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Cinemachine.SignalSourceAsset.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_SignalSourceAsset_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -10851,6 +11950,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.InputSystem.OnScreen.OnScreenControl.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_InputSystem_OnScreen_OnScreenControl_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.InputSystem.OnScreen.OnScreenControl.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_InputSystem_OnScreen_OnScreenControl_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.InputSystem.OnScreen.OnScreenControl.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_InputSystem_OnScreen_OnScreenControl_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.InputSystem.OnScreen.OnScreenStick.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_InputSystem_OnScreen_OnScreenStick_op_Implicit()
@@ -10921,9 +12055,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// TMPro.TextContainer.op_Implicit
+		// TMPro.TMP_Asset.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextContainer_op_Implicit()
+		public static void TMPro_TMP_Asset_op_Implicit()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			bool conversion = ((bool)(arg0));
@@ -10932,9 +12066,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// TMPro.TextContainer.op_Equality
+		// TMPro.TMP_Asset.op_Equality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextContainer_op_Equality()
+		public static void TMPro_TMP_Asset_op_Equality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -10944,79 +12078,9 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// TMPro.TextContainer.op_Inequality
+		// TMPro.TMP_Asset.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextContainer_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// TMPro.TextMeshPro.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextMeshPro_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// TMPro.TextMeshPro.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextMeshPro_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// TMPro.TextMeshPro.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextMeshPro_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// TMPro.TextMeshProUGUI.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextMeshProUGUI_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// TMPro.TextMeshProUGUI.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextMeshProUGUI_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// TMPro.TextMeshProUGUI.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void TMPro_TextMeshProUGUI_op_Inequality()
+		public static void TMPro_TMP_Asset_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -11157,6 +12221,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// TMPro.TMP_InputField.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void TMPro_TMP_InputField_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TMP_InputValidator.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_InputValidator_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TMP_InputValidator.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_InputValidator_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TMP_InputValidator.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_InputValidator_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -11481,6 +12580,146 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// TMPro.TMP_Text.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_Text_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TMP_Text.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_Text_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TMP_Text.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_Text_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextContainer.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextContainer_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextContainer.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextContainer_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextContainer.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextContainer_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextMeshPro.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshPro_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextMeshPro.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshPro_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextMeshPro.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshPro_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextMeshProUGUI.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshProUGUI_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextMeshProUGUI.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshProUGUI_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// TMPro.TextMeshProUGUI.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshProUGUI_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.Timeline.ActivationTrack.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Timeline_ActivationTrack_op_Implicit()
@@ -11612,6 +12851,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Timeline.TimelineAsset.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Timeline_TimelineAsset_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.TrackAsset.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_TrackAsset_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.TrackAsset.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_TrackAsset_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.TrackAsset.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_TrackAsset_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -11761,6 +13035,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.Timeline.Marker.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_Marker_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.Marker.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_Marker_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.Marker.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_Marker_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.Timeline.MarkerTrack.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Timeline_MarkerTrack_op_Implicit()
@@ -11787,6 +13096,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Timeline.MarkerTrack.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Timeline_MarkerTrack_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.SignalTrack.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_SignalTrack_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.SignalTrack.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_SignalTrack_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Timeline.SignalTrack.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Timeline_SignalTrack_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -11892,41 +13236,6 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.Timeline.SignalReceiver.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_Timeline_SignalReceiver_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Timeline.SignalTrack.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Timeline_SignalTrack_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Timeline.SignalTrack.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Timeline_SignalTrack_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.Timeline.SignalTrack.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_Timeline_SignalTrack_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -12102,6 +13411,76 @@ namespace Unity.VisualScripting.Generated.Aot
 		// Unity.VisualScripting.AnimatorMessageListener.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Unity_VisualScripting_AnimatorMessageListener_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.VisualScripting.LudiqBehaviour.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_VisualScripting_LudiqBehaviour_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.VisualScripting.LudiqBehaviour.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_VisualScripting_LudiqBehaviour_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.VisualScripting.LudiqBehaviour.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_VisualScripting_LudiqBehaviour_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.VisualScripting.LudiqScriptableObject.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_VisualScripting_LudiqScriptableObject_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.VisualScripting.LudiqScriptableObject.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_VisualScripting_LudiqScriptableObject_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.VisualScripting.LudiqScriptableObject.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_VisualScripting_LudiqScriptableObject_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -12391,6 +13770,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.UI.Graphic.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Graphic_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.Graphic.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Graphic_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.Graphic.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Graphic_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.UI.GraphicRaycaster.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_GraphicRaycaster_op_Implicit()
@@ -12671,6 +14085,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.UI.HorizontalOrVerticalLayoutGroup.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_HorizontalOrVerticalLayoutGroup_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.HorizontalOrVerticalLayoutGroup.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_HorizontalOrVerticalLayoutGroup_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.HorizontalOrVerticalLayoutGroup.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_HorizontalOrVerticalLayoutGroup_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.UI.LayoutElement.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_LayoutElement_op_Implicit()
@@ -12697,6 +14146,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.UI.LayoutElement.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_LayoutElement_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.LayoutGroup.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_LayoutGroup_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.LayoutGroup.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_LayoutGroup_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.LayoutGroup.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_LayoutGroup_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -12776,6 +14260,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.UI.MaskableGraphic.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_MaskableGraphic_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.MaskableGraphic.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_MaskableGraphic_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.MaskableGraphic.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_MaskableGraphic_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.UI.RawImage.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_RawImage_op_Implicit()
@@ -12846,41 +14365,6 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
-		// UnityEngine.UI.Scrollbar.op_Implicit
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_UI_Scrollbar_op_Implicit()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			bool conversion = ((bool)(arg0));
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.UI.Scrollbar.op_Equality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_UI_Scrollbar_op_Equality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 == arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
-		// UnityEngine.UI.Scrollbar.op_Inequality
-		[global::UnityEngine.Scripting.PreserveAttribute()]
-		public static void UnityEngine_UI_Scrollbar_op_Inequality()
-		{
-			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
-			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
-			bool @operator = (arg0 != arg1);
-			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
-			optimized.Invoke(null, arg0, arg1);
-			optimized.Invoke(default(object[]));
-		}
-		
 		// UnityEngine.UI.ScrollRect.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_ScrollRect_op_Implicit()
@@ -12907,6 +14391,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.UI.ScrollRect.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_ScrollRect_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.Scrollbar.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Scrollbar_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.Scrollbar.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Scrollbar_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.Scrollbar.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Scrollbar_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -13091,6 +14610,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.UI.BaseMeshEffect.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_BaseMeshEffect_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.BaseMeshEffect.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_BaseMeshEffect_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.BaseMeshEffect.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_BaseMeshEffect_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.UI.Outline.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_UI_Outline_op_Implicit()
@@ -13266,6 +14820,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.UIElements.WorldDocumentRaycaster.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_WorldDocumentRaycaster_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.WorldDocumentRaycaster.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_WorldDocumentRaycaster_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UIElements.WorldDocumentRaycaster.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UIElements_WorldDocumentRaycaster_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.EventSystems.EventSystem.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_EventSystems_EventSystem_op_Implicit()
@@ -13371,6 +14960,76 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// UnityEngine.EventSystems.BaseInputModule.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_BaseInputModule_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.BaseInputModule.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_BaseInputModule_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.BaseInputModule.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_BaseInputModule_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.PointerInputModule.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_PointerInputModule_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.PointerInputModule.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_PointerInputModule_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.PointerInputModule.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_PointerInputModule_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// UnityEngine.EventSystems.StandaloneInputModule.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_EventSystems_StandaloneInputModule_op_Implicit()
@@ -13397,6 +15056,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.EventSystems.StandaloneInputModule.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_EventSystems_StandaloneInputModule_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.BaseRaycaster.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_BaseRaycaster_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.BaseRaycaster.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_BaseRaycaster_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.BaseRaycaster.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_BaseRaycaster_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -13467,6 +15161,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// UnityEngine.EventSystems.PhysicsRaycaster.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void UnityEngine_EventSystems_PhysicsRaycaster_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.UIBehaviour.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_UIBehaviour_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.UIBehaviour.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_UIBehaviour_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.EventSystems.UIBehaviour.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_EventSystems_UIBehaviour_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -13931,6 +15660,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// Unity.SaveData.FileManagerBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FileManagerBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.FileManagerBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FileManagerBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.FileManagerBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FileManagerBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// Unity.SaveData.SaveDataControl.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Unity_SaveData_SaveDataControl_op_Implicit()
@@ -13992,6 +15756,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// Unity.SaveData.SaveLoadManager.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Unity_SaveData_SaveLoadManager_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveLoadManagerBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveLoadManagerBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveLoadManagerBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveLoadManagerBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveLoadManagerBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveLoadManagerBase_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -14806,6 +16605,41 @@ namespace Unity.VisualScripting.Generated.Aot
 			optimized.Invoke(default(object[]));
 		}
 		
+		// Unity.TinyCharacterController.Core.BrainBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Core_BrainBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Core.BrainBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Core_BrainBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Core.BrainBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Core_BrainBase_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
 		// Unity.TinyCharacterController.Core.EarlyFixedUpdateBrain.op_Implicit
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Unity_TinyCharacterController_Core_EarlyFixedUpdateBrain_op_Implicit()
@@ -14867,6 +16701,41 @@ namespace Unity.VisualScripting.Generated.Aot
 		// Unity.TinyCharacterController.Core.EarlyUpdateBrain.op_Inequality
 		[global::UnityEngine.Scripting.PreserveAttribute()]
 		public static void Unity_TinyCharacterController_Core_EarlyUpdateBrain_op_Inequality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 != arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Core.EarlyUpdateBrainBase.op_Implicit
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Core_EarlyUpdateBrainBase_op_Implicit()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			bool conversion = ((bool)(arg0));
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Core.EarlyUpdateBrainBase.op_Equality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Core_EarlyUpdateBrainBase_op_Equality()
+		{
+			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
+			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
+			bool @operator = (arg0 == arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Object, UnityEngine.Object, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Core.EarlyUpdateBrainBase.op_Inequality
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Core_EarlyUpdateBrainBase_op_Inequality()
 		{
 			global::UnityEngine.Object arg0 = default(global::UnityEngine.Object);
 			global::UnityEngine.Object arg1 = default(global::UnityEngine.Object);
@@ -17563,6 +19432,1911 @@ namespace Unity.VisualScripting.Generated.Aot
 			global::UnityEngine.InputSystem.Utilities.ReadOnlyArray<UnityEngine.InputSystem.Controls.KeyControl> accessor = target.allKeys;
 			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.InputSystem.Keyboard, UnityEngine.InputSystem.Utilities.ReadOnlyArray<UnityEngine.InputSystem.Controls.KeyControl>> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.InputSystem.Keyboard, UnityEngine.InputSystem.Utilities.ReadOnlyArray<UnityEngine.InputSystem.Controls.KeyControl>>(default(global::System.Reflection.PropertyInfo));
 			optimized.GetValue(default(global::UnityEngine.InputSystem.Keyboard));
+		}
+		
+		// float.ToString
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void float_ToString()
+		{
+			float target = default(float);
+			target.ToString();
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(float));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Mathf.Clamp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Mathf_Clamp()
+		{
+			float arg0 = default(float);
+			float arg1 = default(float);
+			float arg2 = default(float);
+			global::UnityEngine.Mathf.Clamp(arg0, arg1, arg2);
+			global::Unity.VisualScripting.StaticFunctionInvoker<float, float, float, float> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<float, float, float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.UI.Slider.value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Slider_value()
+		{
+			global::UnityEngine.UI.Slider target = default(global::UnityEngine.UI.Slider);
+			float accessor = target.value;
+			target.value = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.UI.Slider, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.UI.Slider, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.UI.Slider));
+			optimized.SetValue(default(global::UnityEngine.UI.Slider), default(float));
+		}
+		
+		// UnityEngine.Mathf.Floor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Mathf_Floor()
+		{
+			float arg0 = default(float);
+			global::UnityEngine.Mathf.Floor(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<float, float> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveControl.MoveSpeed
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveControl_MoveSpeed()
+		{
+			global::Unity.TinyCharacterController.Control.MoveControl target = default(global::Unity.TinyCharacterController.Control.MoveControl);
+			float accessor = target.MoveSpeed;
+			target.MoveSpeed = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.MoveControl), default(float));
+		}
+		
+		// Unity.TinyCharacterController.Utility.GameObjectPool.ReleaseAllInstance
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Utility_GameObjectPool_ReleaseAllInstance()
+		{
+			global::Unity.TinyCharacterController.Utility.GameObjectPool target = default(global::Unity.TinyCharacterController.Utility.GameObjectPool);
+			target.ReleaseAllInstance();
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Utility.GameObjectPool> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Utility.GameObjectPool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Utility.GameObjectPool));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Utility.GameObjectPool.Get
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Utility_GameObjectPool_Get()
+		{
+			global::Unity.TinyCharacterController.Utility.GameObjectPool target = default(global::Unity.TinyCharacterController.Utility.GameObjectPool);
+			target.Get();
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.TinyCharacterController.Utility.GameObjectPool, UnityEngine.GameObject> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.TinyCharacterController.Utility.GameObjectPool, UnityEngine.GameObject>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Utility.GameObjectPool));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Check.HeadContactCheck.IsObjectOverhead
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_HeadContactCheck_IsObjectOverhead()
+		{
+			global::Unity.TinyCharacterController.Check.HeadContactCheck target = default(global::Unity.TinyCharacterController.Check.HeadContactCheck);
+			bool accessor = target.IsObjectOverhead;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.HeadContactCheck, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.HeadContactCheck, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Check.HeadContactCheck));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Check.HeadContactCheck), default(bool));
+		}
+		
+		// Unity.TinyCharacterController.Check.AnimatorModifierCheck.IsAdded
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_AnimatorModifierCheck_IsAdded()
+		{
+			global::Unity.TinyCharacterController.Check.AnimatorModifierCheck target = default(global::Unity.TinyCharacterController.Check.AnimatorModifierCheck);
+			string arg0 = default(string);
+			target.IsAdded(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.TinyCharacterController.Check.AnimatorModifierCheck, string, bool> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.TinyCharacterController.Check.AnimatorModifierCheck, string, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Check.AnimatorModifierCheck), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.GameObject.name
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_GameObject_name()
+		{
+			global::UnityEngine.Object target = default(global::UnityEngine.Object);
+			string accessor = target.name;
+			target.name = default(string);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Object, string> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Object, string>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Object));
+			optimized.SetValue(default(global::UnityEngine.Object), default(string));
+		}
+		
+		// Unity.TinyCharacterController.Check.AnimatorModifierCheck.IsRemoved
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_AnimatorModifierCheck_IsRemoved()
+		{
+			global::Unity.TinyCharacterController.Check.AnimatorModifierCheck target = default(global::Unity.TinyCharacterController.Check.AnimatorModifierCheck);
+			string arg0 = default(string);
+			target.IsRemoved(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.TinyCharacterController.Check.AnimatorModifierCheck, string, bool> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.TinyCharacterController.Check.AnimatorModifierCheck, string, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Check.AnimatorModifierCheck), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.CharacterSettings.Height
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_CharacterSettings_Height()
+		{
+			global::Unity.TinyCharacterController.CharacterSettings target = default(global::Unity.TinyCharacterController.CharacterSettings);
+			float accessor = target.Height;
+			target.Height = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.CharacterSettings, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.CharacterSettings, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.CharacterSettings));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.CharacterSettings), default(float));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveControl.IsMove
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveControl_IsMove()
+		{
+			global::Unity.TinyCharacterController.Control.MoveControl target = default(global::Unity.TinyCharacterController.Control.MoveControl);
+			bool accessor = target.IsMove;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.MoveControl), default(bool));
+		}
+		
+		// Unity.TinyCharacterController.Effect.Gravity.FallSpeed
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Effect_Gravity_FallSpeed()
+		{
+			global::Unity.TinyCharacterController.Effect.Gravity target = default(global::Unity.TinyCharacterController.Effect.Gravity);
+			float accessor = target.FallSpeed;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Effect.Gravity, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Effect.Gravity, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Effect.Gravity));
+		}
+		
+		// UnityEngine.Time.timeScale
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Time_timeScale()
+		{
+			float accessor = global::UnityEngine.Time.timeScale;
+			global::UnityEngine.Time.timeScale = default(float);
+			global::Unity.VisualScripting.StaticPropertyAccessor<float> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+			optimized.SetValue(null, default(float));
+		}
+		
+		// UnityEngine.InputSystem.PlayerInput.SwitchCurrentActionMap
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_InputSystem_PlayerInput_SwitchCurrentActionMap()
+		{
+			global::UnityEngine.InputSystem.PlayerInput target = default(global::UnityEngine.InputSystem.PlayerInput);
+			string arg0 = default(string);
+			target.SwitchCurrentActionMap(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.InputSystem.PlayerInput, string> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.InputSystem.PlayerInput, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.InputSystem.PlayerInput), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.LookTargetControl.Priority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_LookTargetControl_Priority()
+		{
+			global::Unity.TinyCharacterController.Control.LookTargetControl target = default(global::Unity.TinyCharacterController.Control.LookTargetControl);
+			int accessor = target.Priority;
+			target.Priority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.LookTargetControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.LookTargetControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.LookTargetControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.LookTargetControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.LookTargetControl.Target
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_LookTargetControl_Target()
+		{
+			global::Unity.TinyCharacterController.Control.LookTargetControl target = default(global::Unity.TinyCharacterController.Control.LookTargetControl);
+			global::UnityEngine.Transform accessor = target.Target;
+			target.Target = default(global::UnityEngine.Transform);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.LookTargetControl, UnityEngine.Transform> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.LookTargetControl, UnityEngine.Transform>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.LookTargetControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.LookTargetControl), default(global::UnityEngine.Transform));
+		}
+		
+		// Unity.TinyCharacterController.Control.AnimatorMoveControl.TurnPriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_AnimatorMoveControl_TurnPriority()
+		{
+			global::Unity.TinyCharacterController.Control.AnimatorMoveControl target = default(global::Unity.TinyCharacterController.Control.AnimatorMoveControl);
+			int accessor = target.TurnPriority;
+			target.TurnPriority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.AnimatorMoveControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.AnimatorMoveControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.AnimatorMoveControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.AnimatorMoveControl), default(int));
+		}
+		
+		// UnityEngine.Vector2..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector2_ctor()
+		{
+			float arg0 = default(float);
+			float arg1 = default(float);
+			new UnityEngine.Vector2(arg0, arg1);
+		}
+		
+		// UnityEngine.Vector3.Scale
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector3_Scale()
+		{
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3.Scale(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.JumpControl.JumpDirection
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_JumpControl_JumpDirection()
+		{
+			global::Unity.TinyCharacterController.Control.JumpControl target = default(global::Unity.TinyCharacterController.Control.JumpControl);
+			global::UnityEngine.Vector3 accessor = target.JumpDirection;
+			target.JumpDirection = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.JumpControl, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.JumpControl, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.JumpControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.JumpControl), default(global::UnityEngine.Vector3));
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.Warp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_Warp_0()
+		{
+			global::Unity.TinyCharacterController.Core.BrainBase target = default(global::Unity.TinyCharacterController.Core.BrainBase);
+			global::UnityEngine.Quaternion arg0 = default(global::UnityEngine.Quaternion);
+			target.Warp(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Core.BrainBase), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Check.WallCheck.Normal
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_WallCheck_Normal()
+		{
+			global::Unity.TinyCharacterController.Check.WallCheck target = default(global::Unity.TinyCharacterController.Check.WallCheck);
+			global::UnityEngine.Vector3 accessor = target.Normal;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.WallCheck, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.WallCheck, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Check.WallCheck));
+		}
+		
+		// UnityEngine.Quaternion.LookRotation
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_LookRotation()
+		{
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Quaternion.LookRotation(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Effect.Gravity.SetVelocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Effect_Gravity_SetVelocity()
+		{
+			global::Unity.TinyCharacterController.Effect.Gravity target = default(global::Unity.TinyCharacterController.Effect.Gravity);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			target.SetVelocity(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Effect.Gravity, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Effect.Gravity, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Effect.Gravity), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.JumpControl.MovePriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_JumpControl_MovePriority()
+		{
+			global::Unity.TinyCharacterController.Control.JumpControl target = default(global::Unity.TinyCharacterController.Control.JumpControl);
+			int accessor = target.MovePriority;
+			target.MovePriority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.JumpControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.JumpControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.JumpControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.JumpControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.JumpControl.Jump
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_JumpControl_Jump()
+		{
+			global::Unity.TinyCharacterController.Control.JumpControl target = default(global::Unity.TinyCharacterController.Control.JumpControl);
+			bool arg0 = default(bool);
+			target.Jump(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.JumpControl, bool> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.JumpControl, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.JumpControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.JumpControl.ResetJump
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_JumpControl_ResetJump()
+		{
+			global::Unity.TinyCharacterController.Control.JumpControl target = default(global::Unity.TinyCharacterController.Control.JumpControl);
+			target.ResetJump();
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.JumpControl> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.JumpControl>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.JumpControl));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.JumpControl.AerialJumpCount
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_JumpControl_AerialJumpCount()
+		{
+			global::Unity.TinyCharacterController.Control.JumpControl target = default(global::Unity.TinyCharacterController.Control.JumpControl);
+			int accessor = target.AerialJumpCount;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.JumpControl, int> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.JumpControl, int>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.JumpControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.JumpControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Check.GroundCheck.GroundSurfaceNormal
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_GroundCheck_GroundSurfaceNormal()
+		{
+			global::Unity.TinyCharacterController.Check.GroundCheck target = default(global::Unity.TinyCharacterController.Check.GroundCheck);
+			global::UnityEngine.Vector3 accessor = target.GroundSurfaceNormal;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.GroundCheck, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.GroundCheck, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Check.GroundCheck));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Check.GroundCheck), default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.Transform.localRotation
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Transform_localRotation()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			global::UnityEngine.Quaternion accessor = target.localRotation;
+			target.localRotation = default(global::UnityEngine.Quaternion);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Quaternion>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Transform));
+			optimized.SetValue(default(global::UnityEngine.Transform), default(global::UnityEngine.Quaternion));
+		}
+		
+		// UnityEngine.Transform.rotation
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Transform_rotation()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			global::UnityEngine.Quaternion accessor = target.rotation;
+			target.rotation = default(global::UnityEngine.Quaternion);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Quaternion>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Transform));
+			optimized.SetValue(default(global::UnityEngine.Transform), default(global::UnityEngine.Quaternion));
+		}
+		
+		// UnityEngine.Quaternion.FromToRotation
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_FromToRotation()
+		{
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Quaternion.FromToRotation(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Quaternion.Lerp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_Lerp()
+		{
+			global::UnityEngine.Quaternion arg0 = default(global::UnityEngine.Quaternion);
+			global::UnityEngine.Quaternion arg1 = default(global::UnityEngine.Quaternion);
+			float arg2 = default(float);
+			global::UnityEngine.Quaternion.Lerp(arg0, arg1, arg2);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Quaternion, UnityEngine.Quaternion, float, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Quaternion, UnityEngine.Quaternion, float, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Quaternion.identity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_identity()
+		{
+			global::UnityEngine.Quaternion accessor = global::UnityEngine.Quaternion.identity;
+			global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.Quaternion>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+		}
+		
+		// UnityEngine.Transform.childCount
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Transform_childCount()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			int accessor = target.childCount;
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, int> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, int>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Transform));
+		}
+		
+		// UnityEngine.Random.Range
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Random_Range_0()
+		{
+			float arg0 = default(float);
+			float arg1 = default(float);
+			global::UnityEngine.Random.Range(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<float, float, float> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<float, float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Transform.Rotate
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Transform_Rotate()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			float arg0 = default(float);
+			float arg1 = default(float);
+			float arg2 = default(float);
+			target.Rotate(arg0, arg1, arg2);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Transform, float, float, float> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Transform, float, float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Transform), arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Vector3.z
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector3_z()
+		{
+			global::UnityEngine.Vector3 target = default(global::UnityEngine.Vector3);
+			float accessor = target.z;
+			target.z = default(float);
+			global::Unity.VisualScripting.ReflectionFieldAccessor optimized = new global::Unity.VisualScripting.ReflectionFieldAccessor(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::UnityEngine.Vector3));
+			optimized.SetValue(default(global::UnityEngine.Vector3), default(float));
+		}
+		
+		// string.Concat
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void string_Concat()
+		{
+			string arg0 = default(string);
+			string arg1 = default(string);
+			string.Concat(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<string, string, string> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<string, string, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// int.ToString
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void int_ToString()
+		{
+			int target = default(int);
+			target.ToString();
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(int));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.StickLookControl.TurnPriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_StickLookControl_TurnPriority()
+		{
+			global::Unity.TinyCharacterController.Control.StickLookControl target = default(global::Unity.TinyCharacterController.Control.StickLookControl);
+			int accessor = target.TurnPriority;
+			target.TurnPriority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.StickLookControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.StickLookControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.StickLookControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.StickLookControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.CursorPositionControl.TurnPriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_CursorPositionControl_TurnPriority()
+		{
+			global::Unity.TinyCharacterController.Control.CursorPositionControl target = default(global::Unity.TinyCharacterController.Control.CursorPositionControl);
+			int accessor = target.TurnPriority;
+			target.TurnPriority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.CursorPositionControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.CursorPositionControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.CursorPositionControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.CursorPositionControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveControl.TurnPriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveControl_TurnPriority()
+		{
+			global::Unity.TinyCharacterController.Control.MoveControl target = default(global::Unity.TinyCharacterController.Control.MoveControl);
+			int accessor = target.TurnPriority;
+			target.TurnPriority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.MoveControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.MoveControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.MoveControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.StickLookControl.Look
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_StickLookControl_Look()
+		{
+			global::Unity.TinyCharacterController.Control.StickLookControl target = default(global::Unity.TinyCharacterController.Control.StickLookControl);
+			global::UnityEngine.Vector2 arg0 = default(global::UnityEngine.Vector2);
+			target.Look(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.StickLookControl, UnityEngine.Vector2> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.StickLookControl, UnityEngine.Vector2>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.StickLookControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.CursorPositionControl.LookTargetPoint
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_CursorPositionControl_LookTargetPoint()
+		{
+			global::Unity.TinyCharacterController.Control.CursorPositionControl target = default(global::Unity.TinyCharacterController.Control.CursorPositionControl);
+			global::UnityEngine.Vector2 arg0 = default(global::UnityEngine.Vector2);
+			target.LookTargetPoint(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.CursorPositionControl, UnityEngine.Vector2> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.CursorPositionControl, UnityEngine.Vector2>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.CursorPositionControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveControl.LocalDirection
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveControl_LocalDirection()
+		{
+			global::Unity.TinyCharacterController.Control.MoveControl target = default(global::Unity.TinyCharacterController.Control.MoveControl);
+			global::UnityEngine.Vector3 accessor = target.LocalDirection;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveControl));
+		}
+		
+		// UnityEngine.Animator.SetFloat
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Animator_SetFloat_0()
+		{
+			global::UnityEngine.Animator target = default(global::UnityEngine.Animator);
+			string arg0 = default(string);
+			float arg1 = default(float);
+			float arg2 = default(float);
+			float arg3 = default(float);
+			target.SetFloat(arg0, arg1, arg2, arg3);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, string, float, float, float> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, string, float, float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Animator), arg0, arg1, arg2, arg3);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Time.deltaTime
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Time_deltaTime()
+		{
+			float accessor = global::UnityEngine.Time.deltaTime;
+			global::Unity.VisualScripting.StaticPropertyAccessor<float> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+		}
+		
+		// UnityEngine.Object..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Object_ctor()
+		{
+			new UnityEngine.Object();
+		}
+		
+		// Cinemachine.CinemachineVirtualCamera..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Cinemachine_CinemachineVirtualCamera_ctor()
+		{
+			new Cinemachine.CinemachineVirtualCamera();
+		}
+		
+		// Unity.TinyCharacterController.Control.TpsCameraControl.TurnPriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_TpsCameraControl_TurnPriority()
+		{
+			global::Unity.TinyCharacterController.Control.TpsCameraControl target = default(global::Unity.TinyCharacterController.Control.TpsCameraControl);
+			int accessor = target.TurnPriority;
+			target.TurnPriority = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.TpsCameraControl, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.TpsCameraControl, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.TpsCameraControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.TpsCameraControl), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.TpsCameraControl.RotateCamera
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_TpsCameraControl_RotateCamera()
+		{
+			global::Unity.TinyCharacterController.Control.TpsCameraControl target = default(global::Unity.TinyCharacterController.Control.TpsCameraControl);
+			global::UnityEngine.Vector2 arg0 = default(global::UnityEngine.Vector2);
+			target.RotateCamera(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.TpsCameraControl, UnityEngine.Vector2> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.TpsCameraControl, UnityEngine.Vector2>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.TpsCameraControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Cursor.visible
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Cursor_visible()
+		{
+			bool accessor = global::UnityEngine.Cursor.visible;
+			global::UnityEngine.Cursor.visible = default(bool);
+			global::Unity.VisualScripting.StaticPropertyAccessor<bool> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+			optimized.SetValue(null, default(bool));
+		}
+		
+		// UnityEngine.Cursor.lockState
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Cursor_lockState()
+		{
+			global::UnityEngine.CursorLockMode accessor = global::UnityEngine.Cursor.lockState;
+			global::UnityEngine.Cursor.lockState = default(global::UnityEngine.CursorLockMode);
+			global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.CursorLockMode> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.CursorLockMode>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+			optimized.SetValue(null, default(global::UnityEngine.CursorLockMode));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveControl.Direction
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveControl_Direction()
+		{
+			global::Unity.TinyCharacterController.Control.MoveControl target = default(global::Unity.TinyCharacterController.Control.MoveControl);
+			global::UnityEngine.Vector3 accessor = target.Direction;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.MoveControl), default(global::UnityEngine.Vector3));
+		}
+		
+		// Unity.TinyCharacterController.Control.JumpControl.ForceJump
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_JumpControl_ForceJump()
+		{
+			global::Unity.TinyCharacterController.Control.JumpControl target = default(global::Unity.TinyCharacterController.Control.JumpControl);
+			bool arg0 = default(bool);
+			target.ForceJump(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.JumpControl, bool> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.JumpControl, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.JumpControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Interfaces.Components.IWarp.Warp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Interfaces_Components_IWarp_Warp()
+		{
+			global::Unity.TinyCharacterController.Interfaces.Components.IWarp target = default(global::Unity.TinyCharacterController.Interfaces.Components.IWarp);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			target.Warp(arg0, arg1);
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Interfaces.Components.IWarp), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Check.GroundCheck.Raycast
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_GroundCheck_Raycast()
+		{
+			global::Unity.TinyCharacterController.Check.GroundCheck target = default(global::Unity.TinyCharacterController.Check.GroundCheck);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			float arg1 = default(float);
+			global::UnityEngine.RaycastHit arg2 = default(global::UnityEngine.RaycastHit);
+			target.Raycast(arg0, arg1, out arg2);
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.CharacterSettings.Radius
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_CharacterSettings_Radius()
+		{
+			global::Unity.TinyCharacterController.CharacterSettings target = default(global::Unity.TinyCharacterController.CharacterSettings);
+			float accessor = target.Radius;
+			target.Radius = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.CharacterSettings, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.CharacterSettings, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.CharacterSettings));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.CharacterSettings), default(float));
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.ControlVelocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_ControlVelocity()
+		{
+			global::Unity.TinyCharacterController.Core.BrainBase target = default(global::Unity.TinyCharacterController.Core.BrainBase);
+			global::UnityEngine.Vector3 accessor = target.ControlVelocity;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Core.BrainBase));
+		}
+		
+		// UnityEngine.RaycastHit.point
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_RaycastHit_point()
+		{
+			global::UnityEngine.RaycastHit target = default(global::UnityEngine.RaycastHit);
+			global::UnityEngine.Vector3 accessor = target.point;
+			target.point = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.ReflectionPropertyAccessor optimized = new global::Unity.VisualScripting.ReflectionPropertyAccessor(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.RaycastHit));
+			optimized.SetValue(default(global::UnityEngine.RaycastHit), default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.Vector3.normalized
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector3_normalized()
+		{
+			global::UnityEngine.Vector3 target = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 accessor = target.normalized;
+			global::Unity.VisualScripting.ReflectionPropertyAccessor optimized = new global::Unity.VisualScripting.ReflectionPropertyAccessor(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.Vector3.up
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector3_up()
+		{
+			global::UnityEngine.Vector3 accessor = global::UnityEngine.Vector3.up;
+			global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.LockAxis
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_LockAxis()
+		{
+			global::Unity.TinyCharacterController.Brain.CharacterBrain target = default(global::Unity.TinyCharacterController.Brain.CharacterBrain);
+			global::UnityEngine.Vector3 accessor = target.LockAxis;
+			target.LockAxis = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Brain.CharacterBrain, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Brain.CharacterBrain, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Brain.CharacterBrain));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Brain.CharacterBrain), default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.CharacterController.excludeLayers
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_CharacterController_excludeLayers()
+		{
+			global::UnityEngine.Collider target = default(global::UnityEngine.Collider);
+			global::UnityEngine.LayerMask accessor = target.excludeLayers;
+			target.excludeLayers = default(global::UnityEngine.LayerMask);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Collider, UnityEngine.LayerMask> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Collider, UnityEngine.LayerMask>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Collider));
+			optimized.SetValue(default(global::UnityEngine.Collider), default(global::UnityEngine.LayerMask));
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.Warp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_Warp_1()
+		{
+			global::Unity.TinyCharacterController.Core.BrainBase target = default(global::Unity.TinyCharacterController.Core.BrainBase);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Quaternion arg1 = default(global::UnityEngine.Quaternion);
+			target.Warp(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Core.BrainBase), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Quaternion.LookRotation
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_LookRotation_0()
+		{
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Quaternion.LookRotation(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.TpsCameraControl.TurnSpeed
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_TpsCameraControl_TurnSpeed()
+		{
+			global::Unity.TinyCharacterController.Control.TpsCameraControl target = default(global::Unity.TinyCharacterController.Control.TpsCameraControl);
+			int accessor = target.TurnSpeed;
+			target.TurnSpeed = default(int);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.TpsCameraControl, int> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.TpsCameraControl, int>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.TpsCameraControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.TpsCameraControl), default(int));
+		}
+		
+		// UnityEngine.Animations.LookAtConstraint.enabled
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Animations_LookAtConstraint_enabled()
+		{
+			global::UnityEngine.Behaviour target = default(global::UnityEngine.Behaviour);
+			bool accessor = target.enabled;
+			target.enabled = default(bool);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Behaviour));
+			optimized.SetValue(default(global::UnityEngine.Behaviour), default(bool));
+		}
+		
+		// Unity.TinyCharacterController.Check.AimCheck.Direction
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_AimCheck_Direction()
+		{
+			global::Unity.TinyCharacterController.Check.AimCheck target = default(global::Unity.TinyCharacterController.Check.AimCheck);
+			global::UnityEngine.Vector3 accessor = target.Direction;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.AimCheck, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.AimCheck, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Check.AimCheck));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Check.AimCheck), default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.Animator.SetLayerWeight
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Animator_SetLayerWeight()
+		{
+			global::UnityEngine.Animator target = default(global::UnityEngine.Animator);
+			int arg0 = default(int);
+			float arg1 = default(float);
+			target.SetLayerWeight(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, int, float> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, int, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Animator), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ContactPoint.normal
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ContactPoint_normal()
+		{
+			global::UnityEngine.ContactPoint target = default(global::UnityEngine.ContactPoint);
+			global::UnityEngine.Vector3 accessor = target.normal;
+			global::Unity.VisualScripting.ReflectionPropertyAccessor optimized = new global::Unity.VisualScripting.ReflectionPropertyAccessor(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.ContactPoint));
+		}
+		
+		// UnityEngine.Collision.GetContact
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Collision_GetContact()
+		{
+			global::UnityEngine.Collision target = default(global::UnityEngine.Collision);
+			int arg0 = default(int);
+			target.GetContact(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.Collision, int, UnityEngine.ContactPoint> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.Collision, int, UnityEngine.ContactPoint>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Collision), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ContactPoint.point
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ContactPoint_point()
+		{
+			global::UnityEngine.ContactPoint target = default(global::UnityEngine.ContactPoint);
+			global::UnityEngine.Vector3 accessor = target.point;
+			global::Unity.VisualScripting.ReflectionPropertyAccessor optimized = new global::Unity.VisualScripting.ReflectionPropertyAccessor(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.ContactPoint));
+		}
+		
+		// UnityEngine.Collision.gameObject
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Collision_gameObject()
+		{
+			global::UnityEngine.Collision target = default(global::UnityEngine.Collision);
+			global::UnityEngine.GameObject accessor = target.gameObject;
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Collision, UnityEngine.GameObject> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Collision, UnityEngine.GameObject>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Collision));
+		}
+		
+		// UnityEngine.Rigidbody.AddForce
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_AddForce_0()
+		{
+			global::UnityEngine.Rigidbody target = default(global::UnityEngine.Rigidbody);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			target.AddForce(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Rigidbody, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Rigidbody, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Rigidbody), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Quaternion.y
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_y()
+		{
+			global::UnityEngine.Quaternion target = default(global::UnityEngine.Quaternion);
+			float accessor = target.y;
+			target.y = default(float);
+			global::Unity.VisualScripting.ReflectionFieldAccessor optimized = new global::Unity.VisualScripting.ReflectionFieldAccessor(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::UnityEngine.Quaternion));
+			optimized.SetValue(default(global::UnityEngine.Quaternion), default(float));
+		}
+		
+		// UnityEngine.Rigidbody.angularVelocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_angularVelocity()
+		{
+			global::UnityEngine.Rigidbody target = default(global::UnityEngine.Rigidbody);
+			global::UnityEngine.Vector3 accessor = target.angularVelocity;
+			target.angularVelocity = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Rigidbody));
+			optimized.SetValue(default(global::UnityEngine.Rigidbody), default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.Rigidbody.useGravity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_useGravity()
+		{
+			global::UnityEngine.Rigidbody target = default(global::UnityEngine.Rigidbody);
+			bool accessor = target.useGravity;
+			target.useGravity = default(bool);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Rigidbody));
+			optimized.SetValue(default(global::UnityEngine.Rigidbody), default(bool));
+		}
+		
+		// UnityEngine.Animation.Play
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Animation_Play()
+		{
+			global::UnityEngine.Animation target = default(global::UnityEngine.Animation);
+			target.Play();
+			global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.Animation, bool> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.Animation, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Animation));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Manager.GameObjectPoolManager.Get
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Manager_GameObjectPoolManager_Get_0()
+		{
+			global::Unity.TinyCharacterController.Utility.PooledGameObject arg0 = default(global::Unity.TinyCharacterController.Utility.PooledGameObject);
+			global::UnityEngine.Transform arg1 = default(global::UnityEngine.Transform);
+			global::Unity.TinyCharacterController.Manager.GameObjectPoolManager.Get(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<Unity.TinyCharacterController.Utility.PooledGameObject, UnityEngine.Transform, UnityEngine.GameObject> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<Unity.TinyCharacterController.Utility.PooledGameObject, UnityEngine.Transform, UnityEngine.GameObject>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Rigidbody.velocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Rigidbody_velocity()
+		{
+			global::UnityEngine.Rigidbody target = default(global::UnityEngine.Rigidbody);
+			global::UnityEngine.Vector3 accessor = target.velocity;
+			target.velocity = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Rigidbody));
+			optimized.SetValue(default(global::UnityEngine.Rigidbody), default(global::UnityEngine.Vector3));
+		}
+		
+		// Unity.TinyCharacterController.Check.AimCheck.HitCheck
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_AimCheck_HitCheck()
+		{
+			global::Unity.TinyCharacterController.Check.AimCheck target = default(global::Unity.TinyCharacterController.Check.AimCheck);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			float arg2 = default(float);
+			global::UnityEngine.GameObject arg3 = default(global::UnityEngine.GameObject);
+			global::UnityEngine.Vector3 arg4 = default(global::UnityEngine.Vector3);
+			target.HitCheck(out arg0, out arg1, out arg2, out arg3, out arg4);
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Camera.WorldToScreenPoint
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Camera_WorldToScreenPoint()
+		{
+			global::UnityEngine.Camera target = default(global::UnityEngine.Camera);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			target.WorldToScreenPoint(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.Camera, UnityEngine.Vector3, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.Camera, UnityEngine.Vector3, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Camera), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.RectTransform.position
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_RectTransform_position()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			global::UnityEngine.Vector3 accessor = target.position;
+			target.position = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Transform));
+			optimized.SetValue(default(global::UnityEngine.Transform), default(global::UnityEngine.Vector3));
+		}
+		
+		// UnityEngine.BoxCollider..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_BoxCollider_ctor()
+		{
+			new UnityEngine.BoxCollider();
+		}
+		
+		// UnityEngine.Mathf.Clamp01
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Mathf_Clamp01()
+		{
+			float arg0 = default(float);
+			global::UnityEngine.Mathf.Clamp01(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<float, float> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Ik.IKBrain.AdditionalRig
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Ik_IKBrain_AdditionalRig()
+		{
+			global::Unity.TinyCharacterController.Ik.IKBrain target = default(global::Unity.TinyCharacterController.Ik.IKBrain);
+			global::UnityEngine.GameObject accessor = target.AdditionalRig;
+			target.AdditionalRig = default(global::UnityEngine.GameObject);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Ik.IKBrain, UnityEngine.GameObject> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Ik.IKBrain, UnityEngine.GameObject>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Ik.IKBrain));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Ik.IKBrain), default(global::UnityEngine.GameObject));
+		}
+		
+		// UnityEngine.AudioSource..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_AudioSource_ctor()
+		{
+			new UnityEngine.AudioSource();
+		}
+		
+		// TMPro.TextMeshProUGUI..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TextMeshProUGUI_ctor()
+		{
+			new TMPro.TextMeshProUGUI();
+		}
+		
+		// string.Concat
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void string_Concat_0()
+		{
+			string arg0 = default(string);
+			string arg1 = default(string);
+			string arg2 = default(string);
+			string.Concat(arg0, arg1, arg2);
+			global::Unity.VisualScripting.StaticFunctionInvoker<string, string, string, string> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<string, string, string, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Brain.RigidbodyBrain.Warp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_RigidbodyBrain_Warp()
+		{
+			global::Unity.TinyCharacterController.Core.BrainBase target = default(global::Unity.TinyCharacterController.Core.BrainBase);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			target.Warp(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Core.BrainBase), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// object.ToString
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void object_ToString()
+		{
+			object target = default(object);
+			target.ToString();
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(object));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// string.Compare
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void string_Compare()
+		{
+			string arg0 = default(string);
+			string arg1 = default(string);
+			string.Compare(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<string, string, int> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<string, string, int>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ParticleSystem.Stop
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ParticleSystem_Stop()
+		{
+			global::UnityEngine.ParticleSystem target = default(global::UnityEngine.ParticleSystem);
+			target.Stop();
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.ParticleSystem));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ParticleSystem.Play
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ParticleSystem_Play()
+		{
+			global::UnityEngine.ParticleSystem target = default(global::UnityEngine.ParticleSystem);
+			target.Play();
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.ParticleSystem));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.GameObject.GetComponentInChildren
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_GameObject_GetComponentInChildren()
+		{
+			global::UnityEngine.GameObject target = default(global::UnityEngine.GameObject);
+			global::System.Type arg0 = default(global::System.Type);
+			target.GetComponentInChildren(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.GameObject, System.Type, UnityEngine.Component> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<UnityEngine.GameObject, System.Type, UnityEngine.Component>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.GameObject), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Camera.main
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Camera_main()
+		{
+			global::UnityEngine.Camera accessor = global::UnityEngine.Camera.main;
+			global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.Camera> optimized = new global::Unity.VisualScripting.StaticPropertyAccessor<UnityEngine.Camera>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(null);
+		}
+		
+		// UnityEngine.UI.Slider.maxValue
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_UI_Slider_maxValue()
+		{
+			global::UnityEngine.UI.Slider target = default(global::UnityEngine.UI.Slider);
+			float accessor = target.maxValue;
+			target.maxValue = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.UI.Slider, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.UI.Slider, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.UI.Slider));
+			optimized.SetValue(default(global::UnityEngine.UI.Slider), default(float));
+		}
+		
+		// UnityEngine.Color.a
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Color_a()
+		{
+			global::UnityEngine.Color target = default(global::UnityEngine.Color);
+			float accessor = target.a;
+			target.a = default(float);
+			global::Unity.VisualScripting.ReflectionFieldAccessor optimized = new global::Unity.VisualScripting.ReflectionFieldAccessor(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::UnityEngine.Color));
+			optimized.SetValue(default(global::UnityEngine.Color), default(float));
+		}
+		
+		// Unity.TinyCharacterController.UI.Indicator.Target
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_UI_Indicator_Target()
+		{
+			global::Unity.TinyCharacterController.UI.Indicator target = default(global::Unity.TinyCharacterController.UI.Indicator);
+			global::UnityEngine.Transform accessor = target.Target;
+			target.Target = default(global::UnityEngine.Transform);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.UI.Indicator, UnityEngine.Transform> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.UI.Indicator, UnityEngine.Transform>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.UI.Indicator));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.UI.Indicator), default(global::UnityEngine.Transform));
+		}
+		
+		// string.Format
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void string_Format()
+		{
+			string arg0 = default(string);
+			object arg1 = default(object);
+			object arg2 = default(object);
+			string.Format(arg0, arg1, arg2);
+			global::Unity.VisualScripting.StaticFunctionInvoker<string, object, object, string> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<string, object, object, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.AddressableAssets.Addressables.LoadSceneAsync
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_AddressableAssets_Addressables_LoadSceneAsync()
+		{
+			object arg0 = default(object);
+			global::UnityEngine.SceneManagement.LoadSceneMode arg1 = default(global::UnityEngine.SceneManagement.LoadSceneMode);
+			bool arg2 = default(bool);
+			int arg3 = default(int);
+			global::UnityEngine.ResourceManagement.ResourceProviders.SceneReleaseMode arg4 = default(global::UnityEngine.ResourceManagement.ResourceProviders.SceneReleaseMode);
+			global::UnityEngine.AddressableAssets.Addressables.LoadSceneAsync(arg0, arg1, arg2, arg3, arg4);
+			global::Unity.VisualScripting.StaticFunctionInvoker<object, UnityEngine.SceneManagement.LoadSceneMode, bool, int, UnityEngine.ResourceManagement.ResourceProviders.SceneReleaseMode, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<UnityEngine.ResourceManagement.ResourceProviders.SceneInstance>> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<object, UnityEngine.SceneManagement.LoadSceneMode, bool, int, UnityEngine.ResourceManagement.ResourceProviders.SceneReleaseMode, UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<UnityEngine.ResourceManagement.ResourceProviders.SceneInstance>>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2, arg3, arg4);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveDataControl.GetContainer
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveDataControl_GetContainer()
+		{
+			global::Unity.SaveData.SaveDataControl target = default(global::Unity.SaveData.SaveDataControl);
+			string arg0 = default(string);
+			target.GetContainer(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.SaveDataControl, string, UnityEngine.Component> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.SaveDataControl, string, UnityEngine.Component>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.SaveDataControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.IntContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_IntContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<int> target = default(global::Unity.SaveData.Core.DataContainerBase<int>);
+			int accessor = target.Value;
+			target.Value = default(int);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<int>, int> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<int>, int>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<int>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<int>), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Check.RangeTargetCheck.TryGetClosestTarget
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_RangeTargetCheck_TryGetClosestTarget()
+		{
+			global::Unity.TinyCharacterController.Check.RangeTargetCheck target = default(global::Unity.TinyCharacterController.Check.RangeTargetCheck);
+			string arg0 = default(string);
+			global::UnityEngine.Transform arg1 = default(global::UnityEngine.Transform);
+			global::UnityEngine.Transform arg2 = default(global::UnityEngine.Transform);
+			target.TryGetClosestTarget(arg0, out arg1, out arg2);
+			global::Unity.VisualScripting.ReflectionInvoker optimized = new global::Unity.VisualScripting.ReflectionInvoker(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveDataControl.IsExists
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveDataControl_IsExists()
+		{
+			global::Unity.SaveData.SaveDataControl target = default(global::Unity.SaveData.SaveDataControl);
+			string arg0 = default(string);
+			target.IsExists(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.SaveDataControl, string, bool> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.SaveDataControl, string, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.SaveDataControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveDataControl.Save
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveDataControl_Save()
+		{
+			global::Unity.SaveData.SaveDataControl target = default(global::Unity.SaveData.SaveDataControl);
+			string arg0 = default(string);
+			target.Save(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.SaveDataControl, string> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.SaveDataControl, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.SaveDataControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.SaveDataControl.Load
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveDataControl_Load()
+		{
+			global::Unity.SaveData.SaveDataControl target = default(global::Unity.SaveData.SaveDataControl);
+			string arg0 = default(string);
+			target.Load(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.SaveDataControl, string> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.SaveDataControl, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.SaveDataControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveControl.MovePriority
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveControl_MovePriority()
+		{
+			global::Unity.TinyCharacterController.Control.MoveControl target = default(global::Unity.TinyCharacterController.Control.MoveControl);
+			int accessor = target.MovePriority;
+			target.MovePriority = default(int);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, int> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveControl, int>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.MoveControl), default(int));
+		}
+		
+		// Unity.SaveData.SaveDataControl.Remove
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_SaveDataControl_Remove()
+		{
+			global::Unity.SaveData.SaveDataControl target = default(global::Unity.SaveData.SaveDataControl);
+			string arg0 = default(string);
+			target.Remove(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.SaveDataControl, string> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.SaveDataControl, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.SaveDataControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.BoolContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_BoolContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<bool> target = default(global::Unity.SaveData.Core.DataContainerBase<bool>);
+			bool accessor = target.Value;
+			target.Value = default(bool);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<bool>, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<bool>, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<bool>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<bool>), default(bool));
+		}
+		
+		// Unity.SaveData.BoolArrayContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_BoolArrayContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<bool[]> target = default(global::Unity.SaveData.Core.DataContainerBase<bool[]>);
+			bool[] accessor = target.Value;
+			target.Value = default(bool[]);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<bool[]>, bool[]> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<bool[]>, bool[]>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<bool[]>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<bool[]>), default(bool[]));
+		}
+		
+		// System.Collections.Generic.List<bool>..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void System_Collections_Generic_List_bool_ctor()
+		{
+			new System.Collections.Generic.List<bool>();
+		}
+		
+		// Unity.SaveData.FlagCollectionContainer.SetValue
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FlagCollectionContainer_SetValue()
+		{
+			global::Unity.SaveData.FlagCollectionContainer target = default(global::Unity.SaveData.FlagCollectionContainer);
+			string arg0 = default(string);
+			bool arg1 = default(bool);
+			target.SetValue(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.FlagCollectionContainer, string, bool> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.FlagCollectionContainer, string, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.FlagCollectionContainer), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.FlagCollectionContainer..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FlagCollectionContainer_ctor()
+		{
+			new Unity.SaveData.FlagCollectionContainer();
+		}
+		
+		// Unity.SaveData.FlagCollectionContainer.GetValue
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FlagCollectionContainer_GetValue()
+		{
+			global::Unity.SaveData.FlagCollectionContainer target = default(global::Unity.SaveData.FlagCollectionContainer);
+			string arg0 = default(string);
+			target.GetValue(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.FlagCollectionContainer, string, bool> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.FlagCollectionContainer, string, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.FlagCollectionContainer), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.Vector3ArrayContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_Vector3ArrayContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3[]> target = default(global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3[]>);
+			UnityEngine.Vector3[] accessor = target.Value;
+			target.Value = default(UnityEngine.Vector3[]);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3[]>, UnityEngine.Vector3[]> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3[]>, UnityEngine.Vector3[]>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3[]>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3[]>), default(UnityEngine.Vector3[]));
+		}
+		
+		// Unity.SaveData.FloatContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_FloatContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<float> target = default(global::Unity.SaveData.Core.DataContainerBase<float>);
+			float accessor = target.Value;
+			target.Value = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<float>, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<float>, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<float>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<float>), default(float));
+		}
+		
+		// UnityEngine.Mathf.Ceil
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Mathf_Ceil()
+		{
+			float arg0 = default(float);
+			global::UnityEngine.Mathf.Ceil(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<float, float> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<float, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.StringContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_StringContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<string> target = default(global::Unity.SaveData.Core.DataContainerBase<string>);
+			string accessor = target.Value;
+			target.Value = default(string);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<string>, string> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<string>, string>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<string>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<string>), default(string));
+		}
+		
+		// TMPro.TMP_InputField.text
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void TMPro_TMP_InputField_text()
+		{
+			global::TMPro.TMP_InputField target = default(global::TMPro.TMP_InputField);
+			string accessor = target.text;
+			target.text = default(string);
+			global::Unity.VisualScripting.InstancePropertyAccessor<TMPro.TMP_InputField, string> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<TMPro.TMP_InputField, string>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::TMPro.TMP_InputField));
+			optimized.SetValue(default(global::TMPro.TMP_InputField), default(string));
+		}
+		
+		// Unity.SaveData.InventoryContainer.ItemNames
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_InventoryContainer_ItemNames()
+		{
+			global::Unity.SaveData.InventoryContainer target = default(global::Unity.SaveData.InventoryContainer);
+			global::System.Collections.Generic.IEnumerable<string> accessor = target.ItemNames;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.InventoryContainer, System.Collections.Generic.IEnumerable<string>> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.InventoryContainer, System.Collections.Generic.IEnumerable<string>>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.InventoryContainer));
+		}
+		
+		// Unity.SaveData.InventoryContainer.GetItemCount
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_InventoryContainer_GetItemCount()
+		{
+			global::Unity.SaveData.InventoryContainer target = default(global::Unity.SaveData.InventoryContainer);
+			string arg0 = default(string);
+			target.GetItemCount(arg0);
+			global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.InventoryContainer, string, int> optimized = new global::Unity.VisualScripting.InstanceFunctionInvoker<Unity.SaveData.InventoryContainer, string, int>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.InventoryContainer), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.InventoryContainer.SubtractItem
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_InventoryContainer_SubtractItem()
+		{
+			global::Unity.SaveData.InventoryContainer target = default(global::Unity.SaveData.InventoryContainer);
+			string arg0 = default(string);
+			int arg1 = default(int);
+			target.SubtractItem(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.InventoryContainer, string, int> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.InventoryContainer, string, int>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.InventoryContainer), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Transform.SetAsLastSibling
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Transform_SetAsLastSibling()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			target.SetAsLastSibling();
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Transform> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Transform>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Transform));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Manager.GameObjectPoolManager.GetPool
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Manager_GameObjectPoolManager_GetPool()
+		{
+			global::Unity.TinyCharacterController.Interfaces.Components.IPooledObject arg0 = default(global::Unity.TinyCharacterController.Interfaces.Components.IPooledObject);
+			global::Unity.TinyCharacterController.Manager.GameObjectPoolManager.GetPool(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<Unity.TinyCharacterController.Interfaces.Components.IPooledObject, Unity.TinyCharacterController.Interfaces.Components.IGameObjectPool> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<Unity.TinyCharacterController.Interfaces.Components.IPooledObject, Unity.TinyCharacterController.Interfaces.Components.IGameObjectPool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SaveData.InventoryContainer.AddItem
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_InventoryContainer_AddItem()
+		{
+			global::Unity.SaveData.InventoryContainer target = default(global::Unity.SaveData.InventoryContainer);
+			string arg0 = default(string);
+			int arg1 = default(int);
+			target.AddItem(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.InventoryContainer, string, int> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.SaveData.InventoryContainer, string, int>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.SaveData.InventoryContainer), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// System.Collections.Generic.List<float>..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void System_Collections_Generic_List_float_ctor()
+		{
+			new System.Collections.Generic.List<float>();
+		}
+		
+		// UnityEngine.Quaternion.AngleAxis
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_AngleAxis()
+		{
+			float arg0 = default(float);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Quaternion.AngleAxis(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<float, UnityEngine.Vector3, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<float, UnityEngine.Vector3, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.SceneManagement.SceneLoader.IsLoaded
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SceneManagement_SceneLoader_IsLoaded()
+		{
+			global::Unity.SceneManagement.SceneLoader target = default(global::Unity.SceneManagement.SceneLoader);
+			bool accessor = target.IsLoaded;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SceneManagement.SceneLoader, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SceneManagement.SceneLoader, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SceneManagement.SceneLoader));
+			optimized.SetValue(default(global::Unity.SceneManagement.SceneLoader), default(bool));
+		}
+		
+		// UnityEngine.MaterialPropertyBlock.SetFloat
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_MaterialPropertyBlock_SetFloat()
+		{
+			global::UnityEngine.MaterialPropertyBlock target = default(global::UnityEngine.MaterialPropertyBlock);
+			string arg0 = default(string);
+			float arg1 = default(float);
+			target.SetFloat(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.MaterialPropertyBlock, string, float> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.MaterialPropertyBlock, string, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.MaterialPropertyBlock), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Light.intensity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Light_intensity()
+		{
+			global::UnityEngine.Light target = default(global::UnityEngine.Light);
+			float accessor = target.intensity;
+			target.intensity = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Light, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Light, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Light));
+			optimized.SetValue(default(global::UnityEngine.Light), default(float));
+		}
+		
+		// System.Collections.Generic.List<int>..ctor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void System_Collections_Generic_List_int_ctor()
+		{
+			new System.Collections.Generic.List<int>();
+		}
+		
+		// Unity.SaveData.IntArrayContainer.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_IntArrayContainer_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<int[]> target = default(global::Unity.SaveData.Core.DataContainerBase<int[]>);
+			int[] accessor = target.Value;
+			target.Value = default(int[]);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<int[]>, int[]> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<int[]>, int[]>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<int[]>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<int[]>), default(int[]));
+		}
+		
+		// Unity.SaveData.Vector3Container.Value
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SaveData_Vector3Container_Value()
+		{
+			global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3> target = default(global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3>);
+			global::UnityEngine.Vector3 accessor = target.Value;
+			target.Value = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3>, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3>, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3>));
+			optimized.SetValue(default(global::Unity.SaveData.Core.DataContainerBase<UnityEngine.Vector3>), default(global::UnityEngine.Vector3));
+		}
+		
+		// Unity.SceneManagement.SceneLoaderExtensions.GetOwner
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_SceneManagement_SceneLoaderExtensions_GetOwner()
+		{
+			global::UnityEngine.GameObject arg0 = default(global::UnityEngine.GameObject);
+			global::Unity.SceneManagement.SceneLoaderExtensions.GetOwner(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.GameObject, UnityEngine.GameObject> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.GameObject, UnityEngine.GameObject>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Animator.ResetTrigger
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Animator_ResetTrigger()
+		{
+			global::UnityEngine.Animator target = default(global::UnityEngine.Animator);
+			string arg0 = default(string);
+			target.ResetTrigger(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, string> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, string>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Animator), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.AudioSource.volume
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_AudioSource_volume()
+		{
+			global::UnityEngine.AudioSource target = default(global::UnityEngine.AudioSource);
+			float accessor = target.volume;
+			target.volume = default(float);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.AudioSource, float> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.AudioSource, float>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.AudioSource));
+			optimized.SetValue(default(global::UnityEngine.AudioSource), default(float));
+		}
+		
+		// UnityEngine.AudioSource.Play
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_AudioSource_Play()
+		{
+			global::UnityEngine.AudioSource target = default(global::UnityEngine.AudioSource);
+			target.Play();
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.AudioSource> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.AudioSource>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.AudioSource));
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Animator.Play
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Animator_Play_0()
+		{
+			global::UnityEngine.Animator target = default(global::UnityEngine.Animator);
+			string arg0 = default(string);
+			int arg1 = default(int);
+			target.Play(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, string, int> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.Animator, string, int>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.Animator), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Physics.IgnoreLayerCollision
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Physics_IgnoreLayerCollision()
+		{
+			int arg0 = default(int);
+			int arg1 = default(int);
+			bool arg2 = default(bool);
+			global::UnityEngine.Physics.IgnoreLayerCollision(arg0, arg1, arg2);
+			global::Unity.VisualScripting.StaticActionInvoker<int, int, bool> optimized = new global::Unity.VisualScripting.StaticActionInvoker<int, int, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Cursor.SetCursor
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Cursor_SetCursor()
+		{
+			global::UnityEngine.Texture2D arg0 = default(global::UnityEngine.Texture2D);
+			global::UnityEngine.Vector2 arg1 = default(global::UnityEngine.Vector2);
+			global::UnityEngine.CursorMode arg2 = default(global::UnityEngine.CursorMode);
+			global::UnityEngine.Cursor.SetCursor(arg0, arg1, arg2);
+			global::Unity.VisualScripting.StaticActionInvoker<UnityEngine.Texture2D, UnityEngine.Vector2, UnityEngine.CursorMode> optimized = new global::Unity.VisualScripting.StaticActionInvoker<UnityEngine.Texture2D, UnityEngine.Vector2, UnityEngine.CursorMode>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1, arg2);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.AudioSource.clip
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_AudioSource_clip()
+		{
+			global::UnityEngine.AudioSource target = default(global::UnityEngine.AudioSource);
+			global::UnityEngine.AudioClip accessor = target.clip;
+			target.clip = default(global::UnityEngine.AudioClip);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.AudioSource, UnityEngine.AudioClip> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.AudioSource, UnityEngine.AudioClip>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.AudioSource));
+			optimized.SetValue(default(global::UnityEngine.AudioSource), default(global::UnityEngine.AudioClip));
+		}
+		
+		// Unity.TinyCharacterController.Check.SightCheck.Angle
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_SightCheck_Angle()
+		{
+			global::Unity.TinyCharacterController.Check.SightCheck target = default(global::Unity.TinyCharacterController.Check.SightCheck);
+			int accessor = target.Angle;
+			target.Angle = default(int);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Check.SightCheck, int> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Check.SightCheck, int>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Check.SightCheck));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Check.SightCheck), default(int));
+		}
+		
+		// Unity.TinyCharacterController.Control.MovePositionControl.SetTargetPosition
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MovePositionControl_SetTargetPosition_0()
+		{
+			global::Unity.TinyCharacterController.Control.MovePositionControl target = default(global::Unity.TinyCharacterController.Control.MovePositionControl);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			float arg1 = default(float);
+			target.SetTargetPosition(arg0, arg1);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.MovePositionControl, UnityEngine.Vector3, float> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.MovePositionControl, UnityEngine.Vector3, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.MovePositionControl), arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Check.SightCheck.InsightTargets
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_SightCheck_InsightTargets()
+		{
+			global::Unity.TinyCharacterController.Check.SightCheck target = default(global::Unity.TinyCharacterController.Check.SightCheck);
+			global::System.Collections.Generic.List<UnityEngine.GameObject> accessor = target.InsightTargets;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.SightCheck, System.Collections.Generic.List<UnityEngine.GameObject>> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Check.SightCheck, System.Collections.Generic.List<UnityEngine.GameObject>>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Check.SightCheck));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Check.SightCheck), default(global::System.Collections.Generic.List<UnityEngine.GameObject>));
+		}
+		
+		// Unity.TinyCharacterController.Check.SightCheck.enabled
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Check_SightCheck_enabled()
+		{
+			global::UnityEngine.Behaviour target = default(global::UnityEngine.Behaviour);
+			bool accessor = target.enabled;
+			target.enabled = default(bool);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Behaviour));
+			optimized.SetValue(default(global::UnityEngine.Behaviour), default(bool));
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.enabled
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_enabled()
+		{
+			global::UnityEngine.Behaviour target = default(global::UnityEngine.Behaviour);
+			bool accessor = target.enabled;
+			target.enabled = default(bool);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Behaviour, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Behaviour));
+			optimized.SetValue(default(global::UnityEngine.Behaviour), default(bool));
+		}
+		
+		// UnityEngine.Vector3.magnitude
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector3_magnitude()
+		{
+			global::UnityEngine.Vector3 target = default(global::UnityEngine.Vector3);
+			float accessor = target.magnitude;
+			global::Unity.VisualScripting.ReflectionPropertyAccessor optimized = new global::Unity.VisualScripting.ReflectionPropertyAccessor(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Vector3));
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.LocalVelocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_LocalVelocity()
+		{
+			global::Unity.TinyCharacterController.Core.BrainBase target = default(global::Unity.TinyCharacterController.Core.BrainBase);
+			global::UnityEngine.Vector3 accessor = target.LocalVelocity;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Core.BrainBase));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveNavmeshControl.IsArrived
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveNavmeshControl_IsArrived()
+		{
+			global::Unity.TinyCharacterController.Control.MoveNavmeshControl target = default(global::Unity.TinyCharacterController.Control.MoveNavmeshControl);
+			bool accessor = target.IsArrived;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveNavmeshControl, bool> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Control.MoveNavmeshControl, bool>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.MoveNavmeshControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.MoveNavmeshControl), default(bool));
+		}
+		
+		// Unity.TinyCharacterController.Control.MoveNavmeshControl.SetTargetPosition
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_MoveNavmeshControl_SetTargetPosition()
+		{
+			global::Unity.TinyCharacterController.Control.MoveNavmeshControl target = default(global::Unity.TinyCharacterController.Control.MoveNavmeshControl);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			target.SetTargetPosition(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.MoveNavmeshControl, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.MoveNavmeshControl, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.MoveNavmeshControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.DroneFlightControl.MoveHorizontal
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_DroneFlightControl_MoveHorizontal()
+		{
+			global::Unity.TinyCharacterController.Control.DroneFlightControl target = default(global::Unity.TinyCharacterController.Control.DroneFlightControl);
+			global::UnityEngine.Vector2 arg0 = default(global::UnityEngine.Vector2);
+			target.MoveHorizontal(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.DroneFlightControl, UnityEngine.Vector2> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.DroneFlightControl, UnityEngine.Vector2>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.DroneFlightControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.DroneFlightControl.MoveVertical
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_DroneFlightControl_MoveVertical()
+		{
+			global::Unity.TinyCharacterController.Control.DroneFlightControl target = default(global::Unity.TinyCharacterController.Control.DroneFlightControl);
+			float arg0 = default(float);
+			target.MoveVertical(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.DroneFlightControl, float> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Control.DroneFlightControl, float>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Control.DroneFlightControl), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Control.DroneFlightControl.Speed
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Control_DroneFlightControl_Speed()
+		{
+			global::Unity.TinyCharacterController.Control.DroneFlightControl target = default(global::Unity.TinyCharacterController.Control.DroneFlightControl);
+			float accessor = target.Speed;
+			target.Speed = default(float);
+			global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.DroneFlightControl, float> optimized = new global::Unity.VisualScripting.InstanceFieldAccessor<Unity.TinyCharacterController.Control.DroneFlightControl, float>(default(global::System.Reflection.FieldInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Control.DroneFlightControl));
+			optimized.SetValue(default(global::Unity.TinyCharacterController.Control.DroneFlightControl), default(float));
+		}
+		
+		// UnityEngine.Quaternion.Euler
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Quaternion_Euler()
+		{
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Quaternion.Euler(arg0);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Quaternion> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Quaternion>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Vector3.Cross
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Vector3_Cross()
+		{
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 arg1 = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3.Cross(arg0, arg1);
+			global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.StaticFunctionInvoker<UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(null, arg0, arg1);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.Transform.right
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_Transform_right()
+		{
+			global::UnityEngine.Transform target = default(global::UnityEngine.Transform);
+			global::UnityEngine.Vector3 accessor = target.right;
+			target.right = default(global::UnityEngine.Vector3);
+			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Transform, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::UnityEngine.Transform));
+			optimized.SetValue(default(global::UnityEngine.Transform), default(global::UnityEngine.Vector3));
+		}
+		
+		// Unity.TinyCharacterController.Effect.ExtraForce.Velocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Effect_ExtraForce_Velocity()
+		{
+			global::Unity.TinyCharacterController.Effect.ExtraForce target = default(global::Unity.TinyCharacterController.Effect.ExtraForce);
+			global::UnityEngine.Vector3 accessor = target.Velocity;
+			global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Effect.ExtraForce, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<Unity.TinyCharacterController.Effect.ExtraForce, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
+			optimized.GetValue(default(global::Unity.TinyCharacterController.Effect.ExtraForce));
+		}
+		
+		// Unity.TinyCharacterController.Effect.ExtraForce.SetVelocity
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Effect_ExtraForce_SetVelocity()
+		{
+			global::Unity.TinyCharacterController.Effect.ExtraForce target = default(global::Unity.TinyCharacterController.Effect.ExtraForce);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			target.SetVelocity(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Effect.ExtraForce, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Effect.ExtraForce, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Effect.ExtraForce), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ParticleSystem.Stop
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ParticleSystem_Stop_0()
+		{
+			global::UnityEngine.ParticleSystem target = default(global::UnityEngine.ParticleSystem);
+			bool arg0 = default(bool);
+			target.Stop(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem, bool> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.ParticleSystem), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// UnityEngine.ParticleSystem.Play
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void UnityEngine_ParticleSystem_Play_0()
+		{
+			global::UnityEngine.ParticleSystem target = default(global::UnityEngine.ParticleSystem);
+			bool arg0 = default(bool);
+			target.Play(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem, bool> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<UnityEngine.ParticleSystem, bool>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::UnityEngine.ParticleSystem), arg0);
+			optimized.Invoke(default(object[]));
+		}
+		
+		// Unity.TinyCharacterController.Brain.CharacterBrain.Warp
+		[global::UnityEngine.Scripting.PreserveAttribute()]
+		public static void Unity_TinyCharacterController_Brain_CharacterBrain_Warp_2()
+		{
+			global::Unity.TinyCharacterController.Core.BrainBase target = default(global::Unity.TinyCharacterController.Core.BrainBase);
+			global::UnityEngine.Vector3 arg0 = default(global::UnityEngine.Vector3);
+			target.Warp(arg0);
+			global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstanceActionInvoker<Unity.TinyCharacterController.Core.BrainBase, UnityEngine.Vector3>(default(global::System.Reflection.MethodInfo));
+			optimized.Invoke(default(global::Unity.TinyCharacterController.Core.BrainBase), arg0);
+			optimized.Invoke(default(object[]));
 		}
 	}
 }
