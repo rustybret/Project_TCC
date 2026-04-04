@@ -58,7 +58,7 @@ MonoBehaviour:
   m_ContentStateBuildPathProfileVariableName: <default settings path>
   m_CustomContentStateBuildPath: 
   m_ContentStateBuildPath: 
-  m_BuildAddressablesWithPlayerBuild: 0
+  m_BuildAddressablesWithPlayerBuild: 2
   m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
   m_GroupAssets:
   - {fileID: 11400000, guid: d69e310ef52e88948aaca1622cded789, type: 2}
@@ -66,8 +66,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 0742712b7ed15ac4ba4f0161d691121e, type: 2}
   - {fileID: 11400000, guid: 9a95b9123c93d4127939693d68b4fd9e, type: 2}
   - {fileID: 11400000, guid: 9f430320eaaeb4bb49e976539d7894ce, type: 2}
-  - {fileID: 11400000, guid: dae34dfc780ee412296dab6046fe4964, type: 2}
-  - {fileID: 11400000, guid: 954f69df9bc1449c2b0c5d1695c88e78, type: 2}
   - {fileID: 11400000, guid: e5e1af5e014c94496b5ecb77775f9786, type: 2}
   - {fileID: 11400000, guid: e5359c35cd0d45044ae6ce98701669ef, type: 2}
   m_BuildSettings:
