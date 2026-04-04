@@ -20389,8 +20389,8 @@ namespace Unity.VisualScripting.Generated.Aot
 		public static void UnityEngine_Rigidbody_velocity()
 		{
 			global::UnityEngine.Rigidbody target = default(global::UnityEngine.Rigidbody);
-			global::UnityEngine.Vector3 accessor = target.velocity;
-			target.velocity = default(global::UnityEngine.Vector3);
+			global::UnityEngine.Vector3 accessor = target.linearVelocity;
+			target.linearVelocity = default(global::UnityEngine.Vector3);
 			global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, UnityEngine.Vector3> optimized = new global::Unity.VisualScripting.InstancePropertyAccessor<UnityEngine.Rigidbody, UnityEngine.Vector3>(default(global::System.Reflection.PropertyInfo));
 			optimized.GetValue(default(global::UnityEngine.Rigidbody));
 			optimized.SetValue(default(global::UnityEngine.Rigidbody), default(global::UnityEngine.Vector3));
